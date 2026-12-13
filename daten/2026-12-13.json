@@ -1,0 +1,816 @@
+{
+ "schema": 2,
+ "date": "2026-12-13",
+ "edition": "Sonntagsausgabe · Meldungen seit Freitag",
+ "brief": [
+  {
+   "cat": "tech",
+   "text": "SpaceX hat den Super-Heavy-Booster 23 vollständig statisch gezündet, frühestmöglicher Termin für Starship-Flug 16 ist der 16. Dezember."
+  },
+  {
+   "cat": "tech",
+   "text": "Das Start-up Karman sammelt 320 Mio. Dollar für CO₂-Wärmepumpen, die Rechenzentren ohne Wasser kühlen sollen."
+  },
+  {
+   "cat": "tech",
+   "text": "Der chinesische HTS-Tokamak HH70 hielt ein Plasma rund drei Stunden stabil, auch Zap Energy und Realta melden Fusions-Meilensteine."
+  },
+  {
+   "cat": "tech",
+   "text": "OpenAI bringt GPT-6.3 Astra, während Nvidia ein Mietmodell vorstellt, das den Abfluss von KI-Chips nach China verhindern soll."
+  },
+  {
+   "cat": "agrar",
+   "text": "CLAAS steigert den Umsatz im Geschäftsjahr 2026 um 8 Prozent auf 5,3 Mrd. Euro und investiert so viel in Forschung wie nie."
+  },
+  {
+   "cat": "agrar",
+   "text": "Ein Cyberangriff legt Teile von AGCOs Präzisionstechnik-Sparte PTx lahm und belastet das vierte Quartal."
+  },
+  {
+   "cat": "markt",
+   "text": "Sorgen um die Schuldenfinanzierung von KI-Projekten bescheren Wall Street und DAX eine verlustreiche Woche, Brent fällt auf 84,77 Dollar."
+  },
+  {
+   "cat": "welt",
+   "text": "In Israel ist die Regierung von Gadi Eisenkot vereidigt, die Ära Netanjahu endet."
+  }
+ ],
+ "markets": {
+  "asOf": "Schlusskurse Freitag, 11.12.2026; Bitcoin Stand Sonntag, 13.12., ca. 15 Uhr MEZ (24-Stunden-Änderung)",
+  "quotes": [
+   {
+    "name": "DAX",
+    "value": "25.315,60",
+    "chg": -1.13,
+    "sub": "Woche rund −2,3 %"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7.066,17",
+    "chg": 0.28,
+    "sub": "Woche −3,2 %"
+   },
+   {
+    "name": "Nasdaq Comp.",
+    "value": "23.587,96",
+    "chg": 1.09,
+    "sub": "Woche −2,5 %"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "48.993,88",
+    "chg": -0.31,
+    "sub": "Woche −3,5 %"
+   },
+   {
+    "name": "Brent",
+    "value": "84,77 $",
+    "chg": -6.0,
+    "sub": "Woche −7,5 %, tiefster Stand seit August"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "ca. 47.900 $",
+    "chg": 0.67,
+    "sub": "Freitag zeitweise bei rund 45.600 $"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": [
+      "Raumfahrt",
+      "SpaceX"
+     ],
+     "title": "Starship: Booster 23 besteht Standzündung, Flug 16 frühestens am 16. Dezember",
+     "text": "SpaceX hat am Samstag gemeldet, dass der Super-Heavy-Booster 23 einen Static Fire über die volle Dauer absolviert hat. Bereits eine Woche zuvor hatte die Oberstufe Ship 43 alle sechs Triebwerke gezündet. Einen offiziellen Starttermin gibt es nicht, eine Luftraumplanung nennt den 16. Dezember als frühestes Datum. Parallel ist Booster 24 per Schiff in Florida eingetroffen, wo am Startplatz LC-39A Countdown-Proben für den ersten Starship-Start von der Ostküste vorbereitet werden.",
+     "how": "Beim Static Fire wird die Rakete fest am Boden verankert und betankt, dann laufen die Triebwerke wie beim Start, nur ohne abzuheben. Die 33 Raptor-Triebwerke des Boosters verbrennen flüssiges Methan mit flüssigem Sauerstoff; Ingenieure prüfen dabei Zündfolge, Schubaufbau, Ventile und die Strukturbelastung unter realem Schub.",
+     "why": "Bei Flug 15 im November wurde erstmals auch die Oberstufe vom Turm gefangen. Ein zweiter Startplatz in Florida würde die Startrate deutlich erhöhen und ist Voraussetzung für die Artemis-Mondlandefähre und große Starlink-Ausbaustufen.",
+     "single": true,
+     "sources": [
+      {
+       "label": "TeslaNorth",
+       "url": "https://teslanorth.com/2026/12/12/spacex-starship-flight-16-booster-static-fire"
+      },
+      {
+       "label": "New Space Economy",
+       "url": "https://newspaceeconomy.ca/2026/12/12/space-company-news-2026-12-12/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rechenzentren",
+      "Kältetechnik"
+     ],
+     "title": "Karman sammelt 320 Mio. Dollar für CO₂-Wärmepumpen zur Kühlung von KI-Rechenzentren",
+     "text": "Das kalifornische Start-up Karman Industries hat in einer Series-B-Runde 320 Mio. Dollar bei einer Bewertung von 1,6 Mrd. Dollar eingesammelt, beteiligt sind unter anderem Google, Microsoft und Jane Street. Seine „Heat Processing Unit“ soll 10 Megawatt Wärme bewegen, fünf herkömmliche Kältemaschinen ersetzen und dabei 10 Prozent weniger Strom sowie 80 Prozent weniger Fläche brauchen. Erste Serienanlagen sollen im Sommer 2027 aus einem Werk bei Los Angeles kommen; Kunden haben laut Karman Bedarf für mehr als 3 Gigawatt angemeldet.",
+     "how": "Das Gerät ist eine Wärmepumpe mit Kohlendioxid als Kältemittel und einem Turbokompressor, der mit zehntausenden Umdrehungen pro Minute läuft – Technik, die aus dem Raketentriebwerksbau stammt. Der hohe Drehzahlbereich erlaubt einen kleinen Verdichter für große Massenströme. Wasser zum Verdunsten braucht das System nicht.",
+     "why": "Ein einzelnes KI-Rack der nächsten Nvidia-Generation soll rund 600 Kilowatt aufnehmen, fast alles wird zu Wärme. Kühlung wird damit zum Engpass beim Rechenzentrumsbau; CO₂ ist zudem nicht brennbar, PFAS-frei und hat ein viel geringeres Treibhauspotenzial als übliche Kältemittel wie R-134a.",
+     "note": "Leistungsangaben sind Unternehmensangaben",
+     "single": true,
+     "sources": [
+      {
+       "label": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Fusion",
+      "Energie"
+     ],
+     "title": "Fusions-Woche: Drei Stunden Plasma in China, neue Meilensteine in den USA",
+     "text": "Der private chinesische Fusionsentwickler Energy Singularity meldet, sein vollständig mit Hochtemperatur-Supraleitern gebauter Tokamak HH70 habe ein Plasma 11.339 Sekunden lang stabil gehalten, rund drei Stunden bei etwa 10 Millionen Grad. In den USA hat das Energieministerium Meilensteine von Zap Energy und Realta Fusion bestätigt.",
+     "points": [
+      "Energy Singularity, HH70: 11.339 s Dauerbetrieb bei 0,9 keV Elektronentemperatur; bisheriger Bestwert 1.337 s.",
+      "Zap Energy: FuZE-3 erreichte 2,4 Gigapascal Plasmadruck und über 1 keV Elektronentemperatur.",
+      "Realta Fusion: Die Spiegelmaschine WHAM erreichte Ionenenergien über 2 keV, etwa 23 Millionen Grad.",
+      "Inertia und LLNL: Konzept für den Laser „Thunderwall“ steht – 10 kJ pro Puls, 10 Schuss pro Sekunde, fertig bis 2029."
+     ],
+     "how": "Ein Tokamak schließt das Plasma in einem ringförmigen Magnetfeld ein. Hochtemperatur-Supraleiter erlauben stärkere Felder bei kleineren Spulen und werden mit Flüssigstickstoff-nahen Temperaturen statt mit flüssigem Helium betrieben. Zap setzt dagegen auf den Z-Pinch: Ein starker Strom durch das Plasma erzeugt selbst das einschließende Magnetfeld.",
+     "note": "Unternehmensangaben",
+     "sources": [
+      {
+       "label": "The Fusion Report",
+       "url": "https://thefusionreport.substack.com/p/this-weeks-fusion-news-december-11"
+      },
+      {
+       "label": "Energy Singularity",
+       "url": "https://energysingularity.cn/en/news/index.php/2026/12/08/hh70-achieves-steady-state-plasma-operation-at-10-million-degrees-celsius-for-more-than-10000-seconds/"
+      },
+      {
+       "label": "Zap Energy",
+       "url": "https://www.zapenergy.com/updates/2026/12/zap-energy-clears-two-milestones-for-fusion-plasma-performance"
+      },
+      {
+       "label": "Inertia",
+       "url": "https://inertia.com/press/inertia-llnl-doe-design-review-most-powerful-semiconductor-laser"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI & Chips",
+      "Nvidia"
+     ],
+     "title": "Nvidia will KI-Systeme nur noch vermieten, um Chip-Schmuggel zu stoppen",
+     "text": "Nvidia-Chef Jensen Huang hat vor dem US-Kongress ein „End-to-End-Compliance-Modell“ vorgestellt: Cloud-Anbieter sollen komplette Systeme statt Einzelteile erhalten, Nvidia bleibt über die gesamte Nutzungsdauer Eigentümer. Die Anbieter müssen alle Endkunden offenlegen, wo nötig eine Lizenz des Handelsministeriums einholen und Vor-Ort-Inspektionen zulassen. „Ein Cloud-Anbieter kann keine Systeme weiterverkaufen, die ihm nicht gehören“, sagte Huang.",
+     "why": "Der Fall des Singapurer Unternehmens Megaspeed, das Chips nach China umgeleitet haben soll, hat den politischen Druck massiv erhöht. Das Modell würde Nvidias Geschäft von einem Hardwareverkäufer zu einem Infrastrukturbetreiber verschieben.",
+     "sources": [
+      {
+       "label": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI",
+      "Software"
+     ],
+     "title": "OpenAI veröffentlicht GPT-6.3 Astra",
+     "text": "OpenAI hat am Freitag sein neues Spitzenmodell GPT-6.3 Astra vorgestellt, den Nachfolger von GPT-6.2 Astra. Es ist sofort in GitHub Copilot und auf Amazon Bedrock allgemein verfügbar. GitHub berichtet aus eigenen Tests, das Modell löse Terminal-Aufgaben mindestens so gut wie der Vorgänger, brauche dafür aber deutlich weniger Tokens und Schritte, und finde im Code-Review fast doppelt so viele echte Fehler wie GPT-6.1 Sol.",
+     "sources": [
+      {
+       "label": "GitHub Changelog",
+       "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+      },
+      {
+       "label": "AWS",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rechenzentren",
+      "Umwelt"
+     ],
+     "title": "Stickoxide eines KI-Rechenzentrums vom All aus gemessen",
+     "text": "Forschende des MIT und von Carbon Mapper haben mit dem NASA-Satelliten TEMPO die Stickoxid-Emissionen des Rechenzentrums Colossus 2 in Memphis bestimmt, das überwiegend mit mobilen Gasturbinen versorgt wird. Im Mittel kamen sie auf rund 870 Kilogramm NOx pro Stunde, in der Spitze auf 1.250 kg/h – etwa das 19-Fache dessen, was Turbinen mit üblicher Abgasreinigung ausstoßen würden. Im Juli hatten nur 14 von 69 Turbinen eine Entstickung.",
+     "how": "TEMPO misst stündlich aus dem geostationären Orbit, wie stark Stickstoffdioxid das Sonnenlicht in bestimmten Wellenlängen absorbiert. Die Forscher mittelten die Daten über zwei Wochen, korrigierten sie um die Windrichtung und kalibrierten die Methode an sieben Kraftwerken mit bekannten Schornsteinmesswerten.",
+     "why": "In den USA sind bis zu 150 GW Gasturbinen direkt an Rechenzentren in Planung. Selektive katalytische Reduktion (SCR) kann über 90 Prozent der Stickoxide entfernen – dieselbe Technik, die mit AdBlue auch in modernen Traktoren steckt.",
+     "sources": [
+      {
+       "label": "MIT News",
+       "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Wasserstoff",
+      "Anlagenbau"
+     ],
+     "title": "thyssenkrupp nucera liefert 150-MW-Elektrolyseur nach Tarragona",
+     "text": "thyssenkrupp nucera hat den Auftrag erhalten, alkalische Elektrolysemodule der Baureihe scalum mit zusammen 150 Megawatt für Repsol und Enagás Renovable im spanischen Tarragona zu planen, zu fertigen und zu liefern. Die Anlage soll mehr als 22.000 Tonnen erneuerbaren Wasserstoff pro Jahr erzeugen und bis zu 250.000 Tonnen CO₂ einsparen; der Wasserstoff geht in die Raffinerie und eine Anlage, die aus Abfall Methanol macht.",
+     "how": "Bei der alkalischen Elektrolyse spaltet Gleichstrom Wasser in einer Kalilauge in Wasserstoff und Sauerstoff, getrennt durch eine Membran. Die Technik kommt ohne Edelmetalle wie Iridium aus und gilt als robust und gut skalierbar.",
+     "why": "Raffinerien sind einer der wenigen Abnehmer, die grünen Wasserstoff sofort in großer Menge brauchen. Die Investitionsentscheidung fiel bereits im November, es ist also ein fester Auftrag.",
+     "note": "Unternehmensangabe",
+     "sources": [
+      {
+       "label": "onvista / EQS",
+       "url": "https://www.onvista.de/news/2026/12-11-thyssenkrupp-nucera-liefert-scalum-elektrolyseurmodule-mit-insgesamt-150-mw-fuer-repsol-und-enags-renovable-in-tarragona-0-37-26590861"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Robotik",
+      "Industrie"
+     ],
+     "title": "Humanoider Roboter Calvin bewegt zwei Tonnen Fracht ohne Fehlgriff",
+     "text": "Das Pariser Unternehmen Wandercraft hat seinen kopflosen, zweibeinigen Roboter Calvin zwei Stunden lang Kisten mit Kupferspulen von einem Wagen auf ein Förderband heben lassen: insgesamt rund 2.000 Kilogramm in Gebinden zu etwa 25 Kilogramm, ohne einen einzigen fehlgeschlagenen Zyklus und mit Platzierungsgenauigkeit unter einem Zentimeter. Der Ablauf war laut Firma vollständig autonom. Bei Renault im Werk Douai wird Calvin bereits für das Handling von Reifen erprobt.",
+     "how": "Calvin orientiert sich mit einer RGB-D-Kamera, die Farbbild und Tiefe liefert, sowie Inertialsensoren in den Gliedmaßen und Kraftsensoren unter den Füßen. Die Kraftmessung an den Füßen ist entscheidend, damit der Roboter beim Heben das Gleichgewicht hält.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Interesting Engineering",
+       "url": "https://interestingengineering.com/ai-robotics/wandercraft-calvin-humanoid-robot-video"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Raumfahrt",
+      "Satelliten"
+     ],
+     "title": "Raumfahrt kurz notiert",
+     "points": [
+      "Amazon hat 28 Starts mit der künftigen Rakete Terran R von Relativity Space für sein Satellitennetz Amazon Leo gebucht, erste Missionen ab 2028.",
+      "Kepler hat eine 15-minütige bidirektionale Laserverbindung zwischen einem eigenen Relaissatelliten und einer SES-Nutzlast auf einem K2-Space-Satelliten hergestellt."
+     ],
+     "sources": [
+      {
+       "label": "New Space Economy",
+       "url": "https://newspaceeconomy.ca/2026/12/12/space-company-news-2026-12-12/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {
+      "label": "KI & Chips",
+      "text": "Huawei meldet, 2026 mehr als eine Million Ascend-KI-Chips ausgeliefert zu haben. Meta und Nvidia berichten von bis zu vierfach schnellerem Training pro GPU auf Vera Rubin NVL72 gegenüber GB300.",
+      "sources": [
+       {
+        "label": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations"
+       },
+       {
+        "label": "Metarix",
+        "url": "https://metarix.io/news/2026-12-12"
+       }
+      ]
+     },
+     {
+      "label": "Rechenzentren",
+      "text": "Ein Konsortium um H2 Powercell testet im Projekt H2Datacenter ein Container-Kraftwerk aus Elektrolyseur, Wasserstoffspeicher und Batterie, das Diesel-Notstromaggregate in Rechenzentren ersetzen soll.",
+      "sources": [
+       {
+        "label": "h2-news",
+        "url": "https://h2-news.de/foerderprogramme/h2-containerkraftwerk-soll-diesel-notstromgeneratoren-ersetzen/"
+       }
+      ]
+     },
+     {
+      "label": "E-Mobilität",
+      "text": "CATL und Changan wollen gemeinsam eine Million Elektroautos mit Wechselakku auf die Straße bringen; CATL plant für 2027 rund 6.000 Akkuwechselstationen in China.",
+      "sources": [
+       {
+        "label": "CnEVPost",
+        "url": "https://cnevpost.com/2026/12/11/catl-changan-deal-million-vehicle-battery-swap"
+       }
+      ]
+     },
+     {
+      "label": "Robotik & Industrie",
+      "text": "Das Londoner Start-up Humanoid erwartet, dass Roboter auf Rädern früher in der Industrie ankommen als zweibeinige; die Firma hat eine Vereinbarung mit Schaeffler über tausende Humanoide.",
+      "sources": [
+       {
+        "label": "Robotics & Automation News",
+        "url": "https://roboticsandautomationnews.com/2026/12/11/humanoid-ceo-outlines-five-predictions-for-humanoid-robotics-in-2027/108571/"
+       }
+      ]
+     },
+     {
+      "label": "Wasserstoff & Energie",
+      "text": "Am Freiburger Energieberg versorgt ein 1-MW-Elektrolyseur jetzt 22 Müllfahrzeuge mit Wasserstoff. Im Rotterdamer Hafen brannte ein Leck an einer Wasserstoffleitung, das mit Stickstoff gelöscht wurde.",
+      "sources": [
+       {
+        "label": "h2-news",
+        "url": "https://h2-news.de/wirtschaft-unternehmen/elektrolyseur-auf-freiburger-energieberg-versorgt-22-muellfahrzeuge-mit-wasserstoff/"
+       },
+       {
+        "label": "h2-news",
+        "url": "https://h2-news.de/sonstiges/maasvlakte-brand-an-wasserstoffleitung-legt-hafen-rotterdam-zeitweise-lahm/"
+       }
+      ]
+     },
+     {
+      "label": "Luft- & Raumfahrt",
+      "text": "FedEx bestellt je acht Boeing 777F und 777-8F. Dassault stellt Wasserstoff bei Business-Jets zurück und setzt auf nachhaltigen Flugkraftstoff (SAF).",
+      "sources": [
+       {
+        "label": "Flying in Ireland",
+        "url": "https://flyinginireland.com/2026/12/daily-aviation-brief-11-12-2026/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": [
+      "CLAAS",
+      "Bilanz"
+     ],
+     "title": "CLAAS wächst gegen den Trend: 5,3 Mrd. Euro Umsatz",
+     "text": "CLAAS hat im Geschäftsjahr 2026 den Umsatz um 8 Prozent auf 5,3 Mrd. Euro gesteigert, das EBITDA stieg um 2,2 Prozent auf 534,8 Mio. Euro, der Konzernjahresüberschuss lag bei 209,8 Mio. Euro und damit unter Vorjahr. Wachstumstreiber war das Neumaschinengeschäft, vor allem Traktoren, dazu Mähdrescher und Feldhäcksler wie der Jaguar 1000; Gebrauchtmaschinen und Service blieben etwa stabil. Die Ausgaben für Forschung und Entwicklung erreichten mit 335,9 Mio. Euro einen Höchstwert, in Sachanlagen flossen 233,3 Mio. Euro, die Eigenkapitalquote beträgt 48,8 Prozent. „CLAAS hat sich im Geschäftsjahr 2026 in einem schwierigen Marktumfeld behauptet und seine Marktposition gestärkt“, sagte CEO Jan-Hendrik Mohr. Für 2027 erwartet das Unternehmen einen Markt auf stabilem Niveau.",
+     "why": "Während John Deere für das Geschäftsjahr 2026 einen Umsatzrückgang von 2 Prozent meldete und AGCO mit einem Cyberangriff kämpft, gewinnt CLAAS Marktanteile. Die Auszeichnungen für AXION 9 CMATIC (Traktor des Jahres 2026) und ARION 4 CMATIC (Traktor des Jahres 2027) zeigen, dass die Traktorenoffensive greift.",
+     "sources": [
+      {
+       "label": "top agrar",
+       "url": "https://www.topagrar.com/technik/news/claas-vermeldet-umsatzanstieg-auf-53-mrd-eur-20032157.html"
+      },
+      {
+       "label": "EQS / FinanzNachrichten",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70365320-eqs-media-claas-staerkt-globale-marktposition-022.htm"
+      },
+      {
+       "label": "agrarzeitung",
+       "url": "https://www.agrarzeitung.de/technik/nachrichten/geschaeftsjahr-2026-claas-waechst-gegen-den-trend-160654"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "AGCO",
+      "Cybersicherheit"
+     ],
+     "title": "Cyberangriff trifft AGCOs Präzisionssparte PTx",
+     "text": "AGCO, Mutterkonzern von Fendt, Massey Ferguson und Valtra, hat in einer Pflichtmitteilung an die US-Börsenaufsicht einen unbefugten Zugriff auf Geschäfts- und Fertigungssysteme der Sparte PTx gemeldet, entdeckt am 15. November. Einige PTx-Standorte sind vorübergehend nicht arbeitsfähig, Aufträge können nur eingeschränkt erfüllt werden. Der Konzern hält es für „hinreichend wahrscheinlich“, dass das Ergebnis 2026 wesentlich belastet wird, vor allem im vierten Quartal. Persönliche Daten von Kunden, Händlern oder Mitarbeitern seien bislang nicht betroffen, eine Tätergruppe hat sich nicht bekannt.",
+     "why": "PTx bündelt AGCOs Präzisionstechnik und Nachrüstlösungen. Der Fall zeigt, wie verwundbar vernetzte Produktion und digitale Landtechnik sind – AGCO war schon 2022 Ziel eines Ransomware-Angriffs.",
+     "single": true,
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "John Deere",
+      "Digitalisierung"
+     ],
+     "title": "John Deere: 1,3 Millionen vernetzte Maschinen und ein Datenversprechen für 2027",
+     "text": "John Deere geht mit fast 1,3 Millionen vernetzten Maschinen ins Jahr 2027. Technikchef Matt Percy kündigt ein „Farmer Data Commitment“ an, wonach Landwirte die Kontrolle über ihre Daten behalten und die Weitergabe an Dritte jederzeit stoppen können, dazu Selbstbedienung beim Kauf von Softwarelizenzen in den USA und Kanada sowie Präzisions-Nachrüstungen für ältere Maschinen. Die Satellitenanbindung JDLink Boost wurde in Brasilien doppelt so stark genutzt und ist jetzt auch in Kanada und Australien erhältlich. Zum Jahresende hatte Deere das KI-Start-up Orchard Robotics übernommen, das Obstkulturen per Kamera erfasst.",
+     "how": "Orchards Kameras sitzen auf ohnehin fahrenden Maschinen und zählen per Bildverarbeitung Knospen, Blüten und Früchte einzelner Bäume. Daraus entstehen Ertragsprognosen und Karten für gezielte Ausdünnung oder Düngung.",
+     "why": "Datenhoheit ist ein Dauerstreitpunkt mit Landwirten und Werkstätten. Wer hier Vertrauen schafft, verkauft leichter Abonnements für Automatisierung – das Kerngeschäftsmodell aller großen Hersteller.",
+     "sources": [
+      {
+       "label": "AgNavigator",
+       "url": "https://www.agnavigator.com/Article/2026/12/01/john-deeres-innovation-agenda-for-2027-insights-from-matt-percy/"
+      },
+      {
+       "label": "top agrar",
+       "url": "https://www.topagrar.com/technik/news/john-deere-ubernimmt-orchard-ai-zur-ausweitung-der-prazisionslandwirtschaft-20031648.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Feldrobotik",
+      "Start-ups"
+     ],
+     "title": "Feldroboter: Kapital für Burro, Herbizid-Einsparung bei FarmDroid",
+     "text": "Der US-Hersteller Burro, dessen kollaborative Roboter Erntehelfer in Sonderkulturen begleiten, hat eine Series-C-Runde über 30 Mio. Dollar abgeschlossen; mehr als 830 Roboter laufen in 17 Ländern. Der dänische Hersteller FarmDroid gibt für sein Spritzmodul +Spray eine Herbizid-Einsparung von bis zu 94 Prozent an, mehr als 550 FD20-Roboter haben zusammen über 950.000 Betriebsstunden gesammelt. Das Berliner Start-up hexafarms will seine Feldsensoren AgNode ab dem ersten Quartal 2027 international ausliefern.",
+     "how": "Der solarbetriebene FarmDroid merkt sich per RTK-GPS die Position jedes gesäten Korns. Beim Hacken und Spritzen weiß er daher, wo Kulturpflanzen stehen, und behandelt nur die Flächen dazwischen.",
+     "why": "Kleine, leichte Autonomie-Einheiten erobern zuerst Nischen wie Gemüse, Zuckerrüben und Obst. Für die großen Hersteller sind sie Wettbewerber und potenzielle Übernahmeziele zugleich.",
+     "note": "Unternehmensangaben",
+     "single": true,
+     "sources": [
+      {
+       "label": "GrowinAgri",
+       "url": "https://growinagri.substack.com/p/9th-december-2026-growinagri-daily"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Neuheiten",
+      "Zulieferer"
+     ],
+     "title": "Landtechnik-Neuheiten der Woche",
+     "points": [
+      "b-plus stellt das b-ISOBUS IO Gateway Plus vor, mit dem Anbaugeräte ohne eigene Steuerung ISOBUS-fähig werden.",
+      "Deutz bringt mit dem D 1.6 und dem TCD 1.6 seinen ersten Motor unter 2,2 Litern Hubraum für kompakte Landmaschinen.",
+      "Antonio Carraro überarbeitet ein Jahr nach Marktstart die kompakte Traktorbaureihe Panther.",
+      "Strautmann bietet für Verti-Mix-Futtermischwagen eine „Hay Edition“ für heureiche Rationen an.",
+      "Vredestein ergänzt die Anhängerreifen-Serie Endurion Trailer um neue Größen, darunter 560/45 R 22,5."
+     ],
+     "sources": [
+      {
+       "label": "landtechnikmagazin",
+       "url": "https://www.landtechnikmagazin.de/sonstige-landtechnik/b-plus-stellt-neues-b-isobus-io-gateway-plus-fuer-anbaugeraete-ohne-eigene-steuerung-vor-11147"
+      },
+      {
+       "label": "Deutz",
+       "url": "https://www.landtechnikmagazin.de/sonstige-landtechnik/deutz-stellt-neuen-motor-tcd-d-1-6-fuer-kompakte-landmaschinen-vor-11127"
+      },
+      {
+       "label": "Antonio Carraro",
+       "url": "https://www.landtechnikmagazin.de/traktoren/facelift-fuer-antonio-carraro-panther-baureihe-11141"
+      },
+      {
+       "label": "Strautmann",
+       "url": "https://www.landtechnikmagazin.de/hof-stalltechnik/strautmann-hay-edition-verti-mix-futtermischwagen-11149"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {
+      "label": "John Deere",
+      "text": "Innovationsagenda 2027 mit Datenversprechen und Lizenz-Selbstbedienung; Übernahme von Orchard Robotics für Sonderkulturen (siehe oben).",
+      "sources": [
+       {
+        "label": "AgNavigator",
+        "url": "https://www.agnavigator.com/Article/2026/12/01/john-deeres-innovation-agenda-for-2027-insights-from-matt-percy/"
+       }
+      ]
+     },
+     {
+      "label": "CNH · Case IH · New Holland · STEYR",
+      "text": "CNH verkauft 70 Prozent seines Baumaschinengeschäfts an Kobelco und konzentriert sich auf Landtechnik; der Abschluss ist bis Ende 2027 geplant. Der STEYR Cervus CVT erhielt Gold beim German Design Award.",
+      "sources": [
+       {
+        "label": "Equipment World",
+        "url": "https://www.equipmentworld.com/manufacturer-news/article/16424892/kobelco-to-acquire-cnhs-construction-equipment-business"
+       },
+       {
+        "label": "landtechnikmagazin",
+        "url": "https://www.landtechnikmagazin.de/traktoren/steyr-cervus-cvt-mit-gold-bei-den-german-design-awards-ausgezeichnet-11131"
+       }
+      ]
+     },
+     {
+      "label": "AGCO · Fendt · Massey Ferguson · Valtra",
+      "text": "Cyberangriff auf die Präzisionssparte PTx belastet das vierte Quartal (siehe oben).",
+      "sources": [
+       {
+        "label": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders"
+       }
+      ]
+     },
+     {
+      "label": "Kubota",
+      "text": "Umsatz Januar bis September +12,4 Prozent, operativer Gewinn +40,9 Prozent; in Europa sanken die Traktorverkäufe an Endkunden.",
+      "sources": [
+       {
+        "label": "TractorEvolution",
+        "url": "https://tractorevolution.com/tractor-news/kubota-revenue-surges-12-4-as-european-tractor-sales-decline/"
+       }
+      ]
+     },
+     {
+      "label": "Krone",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     }
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": [
+      "Wall Street",
+      "KI"
+     ],
+     "title": "KI-Finanzierungssorgen: Wall Street mit schwächster Woche seit Langem",
+     "text": "Der S&P 500 verlor in der Woche 3,2 Prozent, der Dow Jones 3,5 Prozent und die Nasdaq 2,5 Prozent; am Donnerstag allein fiel der S&P 500 um 2,9 Prozent. Am Freitag stabilisierten sich Werte rund um den Rechenzentrumsausbau, die Nasdaq schloss 1,1 Prozent höher bei 23.587,96 Punkten. Auslöser sind Zweifel an der stark schuldenfinanzierten Expansion vieler KI-Firmen und die Sorge, dass kleinere Rechenzentrumsentwickler in Schwierigkeiten geraten. Zusätzlich drückt die US-Notenbank: Sie hat die Zinsen in dieser Woche angehoben, an den Terminmärkten wird eine weitere Erhöhung im Januar eingepreist.",
+     "why": "Für Zulieferer von Rechenzentren – von Kühlung bis Energietechnik – hängt viel davon ab, ob die Finanzierung der KI-Projekte hält.",
+     "sources": [
+      {
+       "label": "AP / Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+      },
+      {
+       "label": "AND Magazine",
+       "url": "https://andmagazine.substack.com/p/morning-brief-12-december-2026"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "DAX",
+      "Börse Frankfurt"
+     ],
+     "title": "DAX mit Wochenverlust von rund 2,3 Prozent",
+     "text": "Der DAX schloss am Freitag 1,13 Prozent tiefer bei 25.315,60 Punkten und liegt damit gut 6 Prozent unter seinem Rekord von 27.001,67 Punkten vom 12. November. Schwächster Wert war Deutsche Börse mit minus 2,8 Prozent nach einer gestrichenen Kaufempfehlung, Siemens Energy verlor 1,9 Prozent. Gewinner waren BMW mit plus 2,8 Prozent und MTU mit plus 2 Prozent; im MDax profitierten Lufthansa und TUI vom gefallenen Ölpreis.",
+     "sources": [
+      {
+       "label": "ARIVA / dpa-AFX",
+       "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-12239006"
+      },
+      {
+       "label": "aktiencheck",
+       "url": "https://aktiencheck.de/artikel/dax-wochenbilanz-minus-23-prozent-200-tage-linie-gehalten-was-entscheidet-in-der"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rohstoffe",
+      "Öl"
+     ],
+     "title": "Ölpreis bricht ein: Brent fällt um 6 Prozent",
+     "text": "Brent verbilligte sich am Freitag um 5,41 Dollar auf 84,77 Dollar je Barrel, der tiefste Stand seit August, auf Wochensicht ein Minus von 7,5 Prozent. Hintergrund sind Hoffnungen auf eine Entspannung im Iran-Krieg nach dem Machtwechsel in Israel und einer Abstimmung im US-Repräsentantenhaus, die den Militäreinsatz begrenzen soll. Dazu kamen höhere US-Lagerbestände. Ein normaler Schiffsverkehr durch die Straße von Hormus ist damit aber nicht in Sicht.",
+     "why": "Diesel ist einer der größten Kostenblöcke in Landwirtschaft und Logistik; fällt der Ölpreis dauerhaft, entlastet das auch die Agrarbetriebe.",
+     "sources": [
+      {
+       "label": "EnergyNow",
+       "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Maschinenbau",
+      "VDMA"
+     ],
+     "title": "VDMA warnt vor Reformstau: Investitionen wandern ins Ausland",
+     "text": "Laut einer Umfrage des Maschinenbauverbands VDMA unter 800 Mitgliedern wollen fast 65 Prozent der Unternehmen ihre Investitionen außerhalb Europas erhöhen, im Inland plant nur ein kleiner Teil mehr Kapazität. Die Aufträge lagen in den ersten zehn Monaten 2026 real 5 Prozent über Vorjahr, für 2026 rechnet der Verband dennoch mit einem Produktionsminus von 2 Prozent und für 2027 mit plus 3 Prozent. Die Exporte in die USA stiegen um 8 Prozent, nach China fielen sie um 12 Prozent. „Wir brauchen jetzt sofort Reformen“, sagte VDMA-Präsident Bertram Kawlath.",
+     "why": "Die Landtechnik ist Teil des Maschinenbaus; Standortkosten und Bürokratie treffen Hersteller in Ostwestfalen genauso wie Werkzeugmaschinenbauer.",
+     "sources": [
+      {
+       "label": "fertigungstechnik.de",
+       "url": "https://www.fertigungstechnik.de/2026/12/13/reformstau-gefaehrdet-industriestandort-deutschland/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": [
+      "Israel"
+     ],
+     "title": "Eisenkot löst Netanjahu ab",
+     "text": "Die Knesset hat am Donnerstagabend mit 58 zu 50 Stimmen die Regierung von Gadi Eisenkot bestätigt und damit die Amtszeit von Benjamin Netanjahu beendet. Am Freitag übernahm Eisenkot nach einem zweistündigen Übergabegespräch die Amtsgeschäfte, leitete seine erste Kabinettssitzung und setzte ein achtköpfiges Sicherheitskabinett ein. Der US-Botschafter erwartet einen Besuch im Weißen Haus innerhalb weniger Wochen.",
+     "sources": [
+      {
+       "label": "Zhudong World News",
+       "url": "https://today.zhudong.net/en/2026-12-12.html"
+      },
+      {
+       "label": "Euronews",
+       "url": "https://de.euronews.com/video/2026/12/12/nachrichten-des-tages-12-dezember-2026-abendausgabe"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Iran",
+      "Hormus"
+     ],
+     "title": "Straße von Hormus bleibt gefährlich",
+     "text": "Am Freitag traf laut der britischen Seefahrtsbehörde UKMTO ein Geschoss einen ausfahrenden Tanker rund 15 Seemeilen nordöstlich von Khasab im Oman, die Besatzung blieb unverletzt. Der Schiffsverkehr lag zuletzt etwa 80 Prozent unter dem Vorkriegsniveau. Im US-Repräsentantenhaus fand eine Resolution, die den Präsidenten zum Rückzug aus den Kampfhandlungen auffordert, knapp eine Mehrheit von 213 zu 208, der Senat wird sie voraussichtlich nicht aufgreifen.",
+     "note": "Angaben aus Sammelberichten",
+     "sources": [
+      {
+       "label": "AND Magazine",
+       "url": "https://andmagazine.substack.com/p/morning-brief-12-december-2026"
+      },
+      {
+       "label": "Zhudong World News",
+       "url": "https://today.zhudong.net/en/2026-12-12.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Ukraine",
+      "Russland"
+     ],
+     "title": "Feiertags-Waffenruhen angekündigt, Gefangenenaustausch geplant",
+     "text": "US-Präsident Trump sagte am Freitag, Russlands Präsident Putin habe Waffenruhen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar zugestimmt; die Ukraine unterstützt dies. Ein Austausch von 3.404 Gefangenen soll laut Kreml am 15. und 16. Dezember stattfinden. Zugleich ging die Gewalt weiter: Eine Autobombe tötete im Zentrum Kiews vier Menschen, darunter einen ehemaligen Korpskommandeur, bei russischen Angriffen auf Busse in Saporischschja starben 25 Menschen.",
+     "note": "Angaben aus Sammelberichten",
+     "sources": [
+      {
+       "label": "Zhudong World News",
+       "url": "https://today.zhudong.net/en/2026-12-12.html"
+      },
+      {
+       "label": "AND Magazine",
+       "url": "https://andmagazine.substack.com/p/morning-brief-12-december-2026"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Außerdem"
+     ],
+     "title": "Außerdem",
+     "points": [
+      "G20-Gipfel in Miami vom 13. bis 16. Dezember, erwartet wird ein Treffen von Trump und Xi Jinping.",
+      "Belgiens Regierung ist gestürzt, der König nahm den Rücktritt von Premier Bart De Wever an.",
+      "Ursula von der Leyen will 2029 nicht erneut als Kommissionspräsidentin antreten.",
+      "Frankreichs Premier Lecornu überstand zwei Misstrauensvoten."
+     ],
+     "sources": [
+      {
+       "label": "Euronews",
+       "url": "https://de.euronews.com/video/2026/12/12/nachrichten-des-tages-12-dezember-2026-abendausgabe"
+      },
+      {
+       "label": "AND Magazine",
+       "url": "https://andmagazine.substack.com/p/morning-brief-12-december-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": [
+      "Bundesregierung"
+     ],
+     "title": "Merz: „Ich kann mit der Regierung nicht zufrieden sein“",
+     "text": "Bundeskanzler Friedrich Merz hat im Fernsehen Selbstkritik geübt: Die Koalition müsse besser werden und die Wirtschaft in Gang bringen. Die große Rentenreform wird anders als angekündigt nicht mehr vor Weihnachten im Kabinett beschlossen. In der Regierungsbefragung im Bundestag verteidigte Merz die Senkung der Spritsteuer über die Energiesteuer, verwies auf einen Rückgang der Zuwanderung um 40 Prozent und machte die SPD für verzögerte Entlastungen kleiner und mittlerer Einkommen verantwortlich.",
+     "sources": [
+      {
+       "label": "onvista / dpa-AFX",
+       "url": "https://www.onvista.de/news/2026/12-08-merz-bundesregierung-muss-besser-werden-0-10-26589000"
+      },
+      {
+       "label": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/deutschland/liveblog-regierungsbefragung-kanzler-merz-bundestag-100.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Länder",
+      "AfD"
+     ],
+     "title": "Sachsen-Anhalt: AfD stellt erstmals einen Ministerpräsidenten",
+     "text": "Der Landtag von Sachsen-Anhalt hat den AfD-Politiker Ulrich Siegmund am 8. Dezember im zweiten Wahlgang zum Ministerpräsidenten gewählt – erstmals führt die Partei damit eine Landesregierung. Siegmund hat inzwischen seine Minister ernannt. Die Wahl prägt die bundespolitische Debatte; in Berlin demonstrierten Tausende gegen die extreme Rechte.",
+     "sources": [
+      {
+       "label": "ZDFheute",
+       "url": "https://zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
+      },
+      {
+       "label": "ORF",
+       "url": "https://orf.at/stories/3450440/"
+      },
+      {
+       "label": "inFranken",
+       "url": "https://www.infranken.de/deutschland/wahl-in-sachsen-anhalt-siegmund-ernennt-minister-art-6416907"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": [
+   "Thermodynamik",
+   "Kältetechnik"
+  ],
+  "title": "Die Wärmepumpe: Wie man Wärme bergauf pumpt",
+  "lede": "Wärme fließt von selbst nur von warm nach kalt. Kühlschrank, Klimaanlage, Rechenzentrumskühler und Heizungswärmepumpe drehen diese Richtung um – mit einem Trick aus Verdampfen, Verdichten und Verflüssigen. Warum das funktioniert, wo die physikalische Grenze liegt und warum gerade CO₂ als Kältemittel ein Comeback erlebt, zeigt dieser Beitrag.",
+  "numbers": [
+   {
+    "value": "≈ 14,7",
+    "label": "Carnot-Leistungszahl beim Kühlen von 20 °C auf 40 °C Rückkühltemperatur – die theoretische Obergrenze"
+   },
+   {
+    "value": "31 °C / 73,8 bar",
+    "label": "kritischer Punkt von CO₂; darüber arbeitet der Kreislauf „transkritisch“"
+   },
+   {
+    "value": "1.430",
+    "label": "Treibhauspotenzial von R-134a, bezogen auf CO₂ = 1"
+   },
+   {
+    "value": "≈ 34 kWh",
+    "label": "Wärme, die beim Kühlen von 1.000 Litern Milch von 35 °C auf 4 °C abgeführt werden muss"
+   }
+  ],
+  "parts": [
+   {
+    "heading": "Der zweite Hauptsatz und das Schlupfloch",
+    "text": "Der zweite Hauptsatz der Thermodynamik sagt: Wärme geht nicht von selbst vom kälteren zum wärmeren Körper über. Das Wort „von selbst“ ist entscheidend. Wenn man Arbeit aufwendet, lässt sich Wärme sehr wohl aus einem kalten Raum herausholen und an eine wärmere Umgebung abgeben. Genau das tut jede Kältemaschine und jede Wärmepumpe. Physikalisch sind beide dasselbe Gerät; der Unterschied liegt nur darin, ob man sich für die kalte Seite (Kühlen) oder die warme Seite (Heizen) interessiert."
+   },
+   {
+    "heading": "Vier Stationen eines Kreislaufs",
+    "text": "Im Verdampfer siedet ein Kältemittel bei niedrigem Druck und damit niedriger Temperatur. Zum Verdampfen braucht es Energie, die es der Umgebung entzieht – deshalb wird es dort kalt. Der Verdichter saugt den Dampf an und presst ihn auf hohen Druck; dabei steigt seine Temperatur deutlich über die der Umgebung. Im Verflüssiger, auch Kondensator genannt, gibt der heiße Dampf seine Wärme ab und wird wieder flüssig. Schließlich entspannt ein Expansionsventil die Flüssigkeit auf den niedrigen Druck, sie kühlt dabei stark ab, und der Kreis beginnt von vorn. Der Kern des Tricks: Die Siedetemperatur hängt vom Druck ab. Mit dem Druck verschiebt man also, bei welcher Temperatur das Kältemittel Wärme aufnimmt und abgibt."
+   },
+   {
+    "heading": "Die Leistungszahl und ihre Grenze",
+    "text": "Die Güte einer Kältemaschine misst die Leistungszahl, englisch Coefficient of Performance (COP): abgeführte Wärme geteilt durch aufgewendete Antriebsleistung. Anders als ein Wirkungsgrad kann sie deutlich größer als eins sein, denn die Maschine erzeugt die Wärme ja nicht, sie verschiebt sie nur. Die theoretische Obergrenze liefert der Carnot-Prozess und hängt allein von den beiden absoluten Temperaturen ab. Wer Wasser bei 20 °C kühlt und die Wärme bei 40 °C abgibt, kommt theoretisch auf eine Leistungszahl von etwa 14,7. Reale Anlagen erreichen grob die Hälfte davon, also rund 7. Daraus folgt eine wichtige Faustregel: Je kleiner der Temperaturhub, desto effizienter die Maschine. Jedes Grad, um das die warme Seite kühler sein darf, spart Strom."
+   },
+   {
+    "heading": "Energiebilanz: Was hinten herauskommt",
+    "text": "Der erste Hauptsatz verlangt, dass nichts verloren geht. Am Verflüssiger muss deshalb die Wärme aus dem Verdampfer plus die gesamte Antriebsleistung abgegeben werden. Eine Anlage, die 10 Megawatt aus GPU-Racks abführt und eine Leistungszahl von gut 7 hat, braucht knapp 1,4 Megawatt Strom und gibt rund 11,4 Megawatt an die Umgebung ab. Diese Abwärme ist unvermeidlich – deshalb gelten Rechenzentren zunehmend als Wärmequelle für Fernwärmenetze."
+   },
+   {
+    "heading": "Warum CO₂ als Kältemittel zurückkehrt",
+    "text": "Kohlendioxid, in der Kältetechnik R744 genannt, war schon im 19. Jahrhundert in Gebrauch, wurde aber von synthetischen Kältemitteln verdrängt. Diese schädigten zunächst die Ozonschicht, ihre Nachfolger wie R-134a sind starke Treibhausgase. CO₂ hat dagegen per Definition das Treibhauspotenzial 1, ist nicht brennbar und ungiftig in normalen Konzentrationen. Die Besonderheit: Sein kritischer Punkt liegt bei nur 31 °C und 73,8 bar. Oberhalb davon gibt es keine Verflüssigung mehr, das Gas kühlt im „Gaskühler“ gleitend ab. Diese transkritischen Kreisläufe arbeiten mit Drücken von oft über 100 bar. Das erfordert robuste Bauteile, erlaubt aber sehr kompakte Verdichter, weil CO₂ eine hohe volumetrische Kälteleistung hat. Turboverdichter mit sehr hoher Drehzahl, wie sie aus Raketentriebwerken bekannt sind, passen dazu besonders gut."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Leistungszahl beim Kühlen",
+    "expr": "COP_{K} = Q̇_{0} / P_{el}",
+    "legend": "Q̇₀: im Verdampfer aufgenommener Wärmestrom, P_el: elektrische Antriebsleistung"
+   },
+   {
+    "label": "Carnot-Grenze beim Kühlen",
+    "expr": "COP_{K,Carnot} = T_{0} / (T_{c} − T_{0})",
+    "legend": "T₀: Temperatur der kalten Seite, T_c: Temperatur der warmen Seite, beide in Kelvin. Beispiel: 293,15 K / 20 K ≈ 14,7"
+   },
+   {
+    "label": "Energiebilanz und Heizen",
+    "expr": "Q̇_{c} = Q̇_{0} + P_{el}  ⇒  COP_{WP} = COP_{K} + 1",
+    "legend": "Q̇_c: am Verflüssiger bzw. Gaskühler abgegebener Wärmestrom. Als Heizung genutzt, ist die Leistungszahl immer um genau eins größer."
+   },
+   {
+    "label": "Fühlbare Wärme",
+    "expr": "Q = m · c_{p} · ΔT",
+    "legend": "m: Masse, c_p: spezifische Wärmekapazität (Milch ≈ 3,93 kJ/(kg·K)), ΔT: Temperaturänderung"
+   }
+  ],
+  "practice": {
+   "heading": "Auf dem Hof: Milchkühlung mit Wärmerückgewinnung",
+   "text": "Ein Milchviehbetrieb, der täglich 1.000 Liter Milch von 35 °C auf 4 °C kühlt, muss rund 122 Megajoule abführen, also etwa 34 Kilowattstunden. Bei einer realistischen Leistungszahl von 3 braucht die Kühlanlage dafür rund 11 kWh Strom und gibt am Verflüssiger etwa 45 kWh Wärme ab. Rechnerisch reicht das, um fast 1.000 Liter Wasser von 10 auf 50 °C zu erwärmen; praktisch nutzt man einen Teil davon über einen Wärmetauscher für Reinigungs- und Brauchwasser. Dasselbe Prinzip steckt in der Kabinenklimaanlage jedes Traktors und Mähdreschers – und in Getreidetrocknern mit Wärmepumpe, die die Luft entfeuchten, statt sie nur zu heizen."
+  },
+  "takeaway": "Eine Wärmepumpe erzeugt keine Wärme, sie hebt sie mit Arbeit auf ein höheres Temperaturniveau – je kleiner dieser Hub, desto mehr Wärme pro Kilowattstunde Strom.",
+  "sources": [
+   {
+    "label": "TechCrunch zu Karman",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "when": "So 13.12.",
+   "cat": "welt",
+   "text": "Beginn des G20-Gipfels in Miami (bis 16.12.), erwartet wird ein Treffen von Trump und Xi."
+  },
+  {
+   "when": "Mo 14.12.",
+   "cat": "tech",
+   "text": "Falcon 9 startet von Vandenberg die Space-Force-Mission USSF-321, Rocket Lab fliegt am Abend die suborbitale HASTE-Mission „Blizzard“ von Wallops Island."
+  },
+  {
+   "when": "Di 15.12.",
+   "cat": "welt",
+   "text": "Geplanter Gefangenenaustausch zwischen Russland und der Ukraine (bis 16.12., laut Kreml)."
+  },
+  {
+   "when": "Mi 16.12.",
+   "cat": "tech",
+   "text": "Frühestmöglicher Termin für Starship-Flug 16 (noch nicht offiziell bestätigt)."
+  },
+  {
+   "when": "Do 17.12.",
+   "cat": "markt",
+   "text": "Zinsentscheid der Europäischen Zentralbank; Volkswirte rechnen mit einer Anhebung des Einlagensatzes."
+  },
+  {
+   "when": "Fr 18.12.",
+   "cat": "tech",
+   "text": "Ariane 6 soll um 1:36 Uhr MEZ den europäischen Wettersatelliten Metop-SG B1 aus Kourou starten."
+  },
+  {
+   "when": "So 27.12.",
+   "cat": "agrar",
+   "text": "Oehler Brennholztage in Offenburg-Windschläg mit Forsttechnik-Vorführungen (bis 29.12.)."
+  }
+ ]
+}
