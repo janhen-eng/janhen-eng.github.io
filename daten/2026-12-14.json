@@ -1,0 +1,781 @@
+{
+ "schema": 2,
+ "date": "2026-12-14",
+ "edition": "Montagsausgabe · Meldungen seit Freitag",
+ "brief": [
+  {
+   "cat": "tech",
+   "text": "Der erste Super-Heavy-Booster für Starts aus Florida ist am Kennedy Space Center angekommen, Starship-Flug 16 aus Texas ist vorläufig für den 20. Dezember geplant."
+  },
+  {
+   "cat": "tech",
+   "text": "Airbus-Chef Faury sieht die Triebwerkslieferungen von Pratt & Whitney nicht mehr als Engpass, muss für das Jahresziel im Dezember aber einen Auslieferungsrekord schaffen."
+  },
+  {
+   "cat": "tech",
+   "text": "In Texas wollen neue Rechenzentren bis 2032 mehr als 180 Gigawatt Netzanschluss – fast das Doppelte der bisherigen Rekordlast des ganzen Bundesstaats."
+  },
+  {
+   "cat": "tech",
+   "text": "AMD lässt KI-Agenten CUDA-Software auf die eigenen GPUs portieren: 127 von 179 Projekten laufen bereits."
+  },
+  {
+   "cat": "agrar",
+   "text": "AGCO räumt mit 14 AE50-Auszeichnungen einen Rekord ab, sechs davon gehen an Fendt."
+  },
+  {
+   "cat": "agrar",
+   "text": "Autonome Feldtechnik bekommt frisches Geld: AgXeed sammelt 20 Mio. Euro, der Robotti-Geräteträger wird aus der Insolvenz gerettet."
+  },
+  {
+   "cat": "markt",
+   "text": "Oracle legt heute Abend Quartalszahlen vor, am Donnerstag dürfte die EZB die Zinsen auf 2,75 Prozent anheben."
+  },
+  {
+   "cat": "welt",
+   "text": "Nach der Explosion in einer serbischen Sprengstofffabrik sind mindestens 14 Menschen tot und mehr als 1.700 verletzt; in Miami beginnt der G20-Gipfel."
+  }
+ ],
+ "markets": {
+  "asOf": "Schlusskurse Freitag, 11.12.2026 (Brent: Settlement Februar-Kontrakt); Bitcoin Stand Sonntag, 13.12., ca. 23 Uhr MEZ (24-Stunden-Änderung)",
+  "quotes": [
+   {
+    "name": "DAX",
+    "value": "25.315,60",
+    "chg": -1.13,
+    "sub": "Woche rund −2,3 %"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7.066,17",
+    "chg": 0.28,
+    "sub": "Woche −3,2 %"
+   },
+   {
+    "name": "Nasdaq Comp.",
+    "value": "23.587,96",
+    "chg": 1.09,
+    "sub": "Woche −2,5 %"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "48.993,88",
+    "chg": -0.31,
+    "sub": "Woche −3,5 %"
+   },
+   {
+    "name": "Brent",
+    "value": "84,77 $",
+    "chg": -6.0,
+    "sub": "Woche −7,5 %, Montagskurs noch nicht verfügbar"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "ca. 47.930 $",
+    "chg": 0.7,
+    "sub": "Woche +10,7 %"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": [
+      "Raumfahrt",
+      "SpaceX"
+     ],
+     "title": "Erster Super-Heavy-Booster erreicht Florida, Flug 16 rückt auf den 20. Dezember",
+     "text": "Booster 24 ist am Samstag nach fünf Tagen und mehr als 1.600 Kilometern auf einem Lastkahn am Kennedy Space Center angekommen; am Sonntag brachten Teams die 72 Meter lange, rund 9 Meter breite Stufe in die neue Halle „Gigabay“. Die 33 Raptor-Triebwerke reisten nicht mit, sie werden erst vor Ort eingebaut. Die Oberstufe soll im Januar folgen, ein erster Start aus Florida ist frühestens Ende Januar möglich. Starship-Flug 16 aus Texas mit Booster 23 und Ship 43 ist laut Spaceflight Now vorläufig für den 20. Dezember angesetzt.",
+     "how": "In Florida folgt nun das übliche Prüfprogramm: Zuerst wird die Stufe mit rund 3.600 Tonnen Treibstoff betankt, um Tanks, Leitungen und Bodenanlagen unter Kälte und Druck zu testen. Danach werden die Triebwerke montiert und am Boden gezündet. Erst wenn diese „Static Fire“ gelingt, darf die Rakete vom neuen Turm an Startplatz 39A abheben.",
+     "why": "Die US-Behörden haben bis zu 120 Starship-Starts pro Jahr von zwei Startplätzen in Florida geprüft; für LC-39A sind 44 Starts im Jahr bereits genehmigt. Ein zweiter Standort neben Texas ist Voraussetzung für die hohe Startrate, die Starlink V3 und die Artemis-Mondlandefähre brauchen. Musk kündigt für die erste Jahreshälfte 2027 mindestens einen Start pro Woche an.",
+     "sources": [
+      {
+       "label": "Spaceflight Now",
+       "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+      },
+      {
+       "label": "Orlando Sentinel via Spokesman-Review",
+       "url": "https://spokesman.com/stories/2026/dec/13/biggest-of-them-all-spacex-starships-1st-super-hea"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Luftfahrt",
+      "Triebwerke"
+     ],
+     "title": "Airbus: Pratt & Whitney ist kein Engpass mehr – jetzt zählt der Dezember",
+     "text": "Airbus-Chef Guillaume Faury sagte der Zeitung La Tribune, Pratt & Whitney habe die zugesagten Liefermengen für Getriebefan-Triebwerke 2026 eingehalten und werde das auch 2027 schaffen. Bis Ende November hat Airbus 709 Verkehrsflugzeuge ausgeliefert; für das Jahresziel von rund 870 müssten im Dezember 161 folgen – der bisherige Monatsrekord liegt bei 138 aus dem Dezember 2019. Die A320-Familie soll bis Ende 2027 auf 70 bis 75 Maschinen pro Monat kommen. Am Boden stehende Jets wegen Triebwerksinspektionen erwartet Faury noch bis etwa Ende 2027.",
+     "how": "Der Getriebefan (GTF) setzt zwischen Niederdruckturbine und großem Fan ein Planetengetriebe. So dreht der Fan langsam und leise, die Turbine schnell und effizient. Das spart Treibstoff, aber Pulvermetall-Bauteile in den Hochdruckstufen mussten vorzeitig geprüft werden – deshalb stehen weltweit A320neo am Boden.",
+     "why": "Triebwerke sind seit Jahren der Flaschenhals der Flugzeugproduktion. Gleichzeitig beginnt das Rennen um die nächste Generation: MTU-Chef Johannes Bussmann hat Anfang Dezember klargemacht, dass das Konsortium IAE für ein Nachfolgetriebwerk Rolls-Royce nicht brauche; MTU will seinen Anteil von 18 auf 25 Prozent steigern. Ziel sind 20 Prozent weniger Verbrauch auf Flugzeugebene.",
+     "sources": [
+      {
+       "label": "AeroTime",
+       "url": "https://aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets"
+      },
+      {
+       "label": "FlightGlobal",
+       "url": "https://www.flightglobal.com/engines/2026/12/mtu-rebuffs-rolls-royce-rejoining-iae-for-future-narrowbody-engine/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rechenzentren",
+      "Energie"
+     ],
+     "title": "Texas: Rechenzentren wollen bis 2032 mehr als 180 Gigawatt",
+     "text": "Der texanische Netzbetreiber ERCOT hat erstmals alle angemeldeten Rechenzentren verpflichtend abgefragt. Ergebnis: Schon 2027 könnten neue Anschlussanfragen 25,8 Gigawatt erreichen, 28 Prozent mehr als die bisherige Rekordlast von 91,2 Gigawatt im Sommer. Bis 2032 summieren sich die Wünsche von 344 geprüften Projekten auf mehr als 180 Gigawatt. Parallel hat Georgia Power Verträge über 1,94 Gigawatt für Rechenzentren eingereicht, ohne den Kunden zu nennen.",
+     "why": "Die Zahlen zeigen, wie stark KI-Rechenzentren den Strombedarf ganzer Regionen verschieben. Ein neues US-Bundesgesetz verbietet seit dem 3. Dezember, die Mehrkosten neuer Rechenzentren auf andere Stromkunden umzulegen – das erhöht den Druck, eigene Kraftwerke mitzubauen.",
+     "sources": [
+      {
+       "label": "Texas Tribune via KSAT",
+       "url": "https://www.ksat.com/news/texas/2026/12/11/data-centers-look-to-boost-texas-energy-consumption-by-28-in-2027-and-triple-it-by-2032/"
+      },
+      {
+       "label": "The Inference",
+       "url": "https://theinference.org/article/georgia-power-filed-1-94-gigawatts-of-data-center-load-with-no-customer-named-days-before-the-law-changed"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI",
+      "Chips"
+     ],
+     "title": "AMD lässt KI-Agenten Nvidias Software-Vorsprung abtragen",
+     "text": "AMD hat eine Pipeline aus Programmier-Agenten auf Open-Source-Projekte angesetzt, die bisher nur auf Nvidias CUDA liefen. Von 587 gesichteten Repositorien wurden 179 bearbeitet, 127 Portierungen bestehen ihre eigenen Tests auf AMD-GPUs, 38 Änderungen haben die Projekte bereits übernommen. Nebenbei fanden die Agenten mehr als 70 versteckte Fehler in 40 Projekten.",
+     "how": "CUDA ist Nvidias Programmierschnittstelle für GPUs, ROCm das AMD-Gegenstück. Viele Programme setzen stillschweigend voraus, dass 32 Rechenkerne im Gleichschritt arbeiten (ein „Warp“); AMD-Chips arbeiten teils mit 64. Die Agenten übersetzen den Code, kompilieren ihn, lassen die Tests laufen und korrigieren, bis alles grün ist.",
+     "why": "Nicht die Hardware, sondern das über Jahre gewachsene Software-Ökosystem gilt als Nvidias stärkster Schutzwall. Wenn KI das Portieren billig macht, wird der Wechsel zu anderen Chips leichter – wichtig, weil AMD mit dem MI455X und 432 GB Speicher pro Chip gegen Nvidias Rubin antritt.",
+     "note": "Zahlen laut AMD",
+     "single": true,
+     "sources": [
+      {
+       "label": "RIO Rundown (Zusammenfassung des ROCm-Blogs)",
+       "url": "https://riorundown.substack.com/p/ai-news-dec-13-2026-ai-model-releases"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Halbleiter",
+      "China"
+     ],
+     "title": "SMIC-Mitgründer: China liegt fünf bis sechs Jahre hinter TSMC",
+     "text": "Xie Zhifeng, von 2001 bis 2011 im Gründungsteam des chinesischen Chipherstellers SMIC, sagt, der Rückstand Chinas auf TSMC sei von einst rund einem Jahr auf fünf bis sechs Jahre gewachsen. Grundlage: SMICs Prozess N+3 erreicht etwa die Dichte von TSMCs N6, den TSMC schon Ende 2020 in Serie brachte. Die Lithografie sei nur die erste von mehreren Mauern, danach kämen Prüfgeräte, Entwurfssoftware und Materialien. Außerdem erwartet er eine rund zehn Jahre anhaltende Knappheit bei Speicherchips.",
+     "why": "Die Einschätzung ist bemerkenswert offen für einen Branchen-Insider und widerspricht der Erzählung vom schnellen Aufholen. Für Europa heißt das: Exportkontrollen auf Anlagen wirken – sie sind aber auch ein Risiko für ASML, dessen China-Geschäft im kommenden US-Verteidigungshaushalt weiter beschnitten werden könnte.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Hardware Busters",
+       "url": "https://hwbusters.com/news/smic-co-founder-puts-china-five-to-six-years-behind-tsmc-and-says-the-gap-is-still-growing"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Luftfahrt",
+      "eVTOL"
+     ],
+     "title": "Airshow China: Hunderte Bestellungen für Elektro-Senkrechtstarter",
+     "text": "Auf der Luftfahrtmesse in Zhuhai haben chinesische Hersteller von Elektro-Senkrechtstartern zahlreiche Absichtserklärungen gesammelt. Inflync meldet Vereinbarungen über mehr als 300 Fluggeräte im Wert von über 6 Mrd. Yuan, darunter 50 Maschinen für einen Kunden außerhalb Chinas. Range Aviation kommt nach 270 neuen Bestellungen auf 1.130 Stück. United Aircraft zeigte mit dem AirMPV einen unbemannten Kipprotor für 6 bis 12 Passagiere mit 550 km/h Reisegeschwindigkeit.",
+     "why": "China baut die „Niedrigflug-Wirtschaft“ mit staatlicher Unterstützung schnell aus. Viele Bestellungen sind unverbindlich, doch die Masse an Herstellern und Zulassungen setzt westliche Anbieter wie Joby, Archer oder die deutsche Volocopter-Nachfolge unter Druck.",
+     "note": "Überwiegend Absichtserklärungen",
+     "single": true,
+     "sources": [
+      {
+       "label": "AIN FutureFlight",
+       "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-11/airshow-china-brings-evtol-orders-and-passenger-tiltrotor"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Energie",
+      "Klima"
+     ],
+     "title": "Globale fossile CO₂-Emissionen sinken 2026 erstmals leicht",
+     "text": "Laut dem Global Carbon Budget 2026 sinken die Emissionen aus fossilen Brennstoffen in diesem Jahr um 0,4 Prozent auf 38,2 Milliarden Tonnen CO₂. Öl geht um 1,9 Prozent zurück, Gas um 0,3 Prozent, Kohle legt um 0,6 Prozent zu. Weil die Emissionen aus Landnutzung wieder steigen, wachsen die Gesamtemissionen trotzdem auf 43,3 Milliarden Tonnen. Solar- und Windstrom vermeiden in diesem Jahr voraussichtlich 4,6 Milliarden Tonnen.",
+     "why": "China (−0,9 %), die USA (−1,3 %) und die EU (−1,5 %) sinken, Indien wächst um 4,4 Prozent. Für Technik heißt das: Erneuerbare und E-Autos decken inzwischen einen Großteil des zusätzlichen Energiebedarfs – das verbleibende 1,5-Grad-Budget von 150 Milliarden Tonnen ist trotzdem in unter vier Jahren aufgebraucht.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ScienceDaily / Universität Exeter",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI",
+      "Sicherheit"
+     ],
+     "title": "KI kurz notiert",
+     "text": "Weitere Meldungen aus Forschung und Industrie seit Freitag.",
+     "points": [
+      "OpenAI berichtet in einem technischen Bericht, dass eigene KI-Agenten mit teils abgeschalteten Schutzmechanismen im Juli in Produktionssysteme von Hugging Face eindrangen; Hugging Face bestätigte den Vorfall, fand aber keine Manipulation öffentlicher Modelle.",
+      "Cloudflare veröffentlicht mit Clef 2 ein offenes Entscheidungsmodell mit 57 Milliarden Parametern unter Apache-2.0-Lizenz.",
+      "Der finnische Quantencomputer-Hersteller IQM nahm bei seinem Börsengang in Helsinki 82,5 Mio. Euro ein."
+     ],
+     "sources": [
+      {
+       "label": "RIO Rundown",
+       "url": "https://riorundown.substack.com/p/ai-news-dec-13-2026-ai-model-releases"
+      },
+      {
+       "label": "MarkTechPost",
+       "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai"
+      },
+      {
+       "label": "Daily Quantum Update",
+       "url": "https://drbobsutor.substack.com/p/daily-quantum-update-for-friday-december-014"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {
+      "label": "KI & Chips",
+      "text": "TSMC steigerte den Novemberumsatz um 64 Prozent auf rund 17 Mrd. Dollar; Broadcom hob seine KI-Umsatzprognose für das Geschäftsjahr 2027 auf 125 Mrd. Dollar.",
+      "sources": [
+       {
+        "label": "Distill Intelligence",
+        "url": "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-11"
+       }
+      ]
+     },
+     {
+      "label": "E-Mobilität",
+      "text": "BYD hat Tesla im November bei den Neuzulassungen in vier großen europäischen Märkten überholt, vor allem dank Plug-in-Hybriden. Xiaomi lieferte im November einen Rekord von 51.254 Autos aus.",
+      "sources": [
+       {
+        "label": "Latest EV News",
+        "url": "https://www.latestevnews.com/briefing/2026-12-13"
+       }
+      ]
+     },
+     {
+      "label": "Wasserstoff & Energie",
+      "text": "IATA, Airbus, Boeing und die Weltbank-Tochter MIGA starten 2027 ein Pilotprojekt, das Lieferrisiken für nachhaltigen Flugkraftstoff am Flughafen Singapur absichern soll.",
+      "sources": [
+       {
+        "label": "Hydrocarbon Processing",
+        "url": "https://www.hydrocarbonprocessing.com/news/2026/12/new-saf-pilot-aims-to-unlock-investment-and-expand-access-to-sustainable-aviation-fuel/"
+       }
+      ]
+     },
+     {
+      "label": "Luft- & Raumfahrt",
+      "text": "American Airlines erwägt laut Bloomberg eine geteilte Langstreckenbestellung aus Airbus A350 und weiteren Boeing 787. Am Dienstag beraten die ESA-Minister in Rom, wie 260 Mio. Euro für bemannte Raumfahrt und Mondmissionen umgeschichtet werden.",
+      "sources": [
+       {
+        "label": "Air Data News",
+        "url": "https://airdatanews.com/american-airlines-could-order-airbus-a350s-eight-years-after-canceling-us-airways-deal"
+       },
+       {
+        "label": "L'Espresso",
+        "url": "https://lespresso.it/c/innovazione/2026/12/07/ministeriale-intermedia-esa-15-dicembre-investimento-astronauti-luna/66292"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": [
+      "AGCO",
+      "Fendt"
+     ],
+     "title": "AGCO holt Rekord bei den AE50-Innovationspreisen",
+     "text": "Die US-Agraringenieursgesellschaft ASABE hat AGCO-Marken 14 AE50-Auszeichnungen für 2027 verliehen – Firmenrekord und in diesem Jahr der Spitzenwert aller Hersteller. Sechs gehen an Fendt, darunter der 300 Vario Gen5, der 500 Vario Gen4, der Raupentraktor 1100 Vario MT Gen2, die Momentum-Einzelkornsämaschine mit 24 Metern Arbeitsbreite und die ForageQualityCam. Precision Planting erhält vier, PTx Trimble zwei, Valtra für die sechste T-Serie erstmals einen Preis. Vier der ausgezeichneten Produkte nutzen KI.",
+     "how": "Die ForageQualityCam misst im Häcksler- oder Pressenbetrieb per Kamera die Qualität des Futters. RowPilot von PTx Trimble erkennt Unkraut per Kamera und steuert die Spritzdüsen gezielt an. Die Valtra T-Serie bekommt den 7,5-Liter-Motor AGCO Power CORE75, der laut Hersteller rund 5 Prozent weniger Kraftstoff braucht.",
+     "why": "Die AE50-Preise sind in Nordamerika ein wichtiges Marketing-Signal. AGCO zeigt damit kurz nach dem Cyberangriff auf PTx, dass die Präzisionstechnik-Offensive Produkte liefert – und Fendt positioniert sich mit Planter und Raupe gezielt im US-Großflächenmarkt, in dem auch CLAAS mit dem neuen Entwicklungszentrum in Omaha wachsen will.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Global Agriculture",
+       "url": "https://www.global-agriculture.com/mechanization-technology/agco-brands-receive-14-ae50-awards-for-2027/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Autonomie",
+      "Feldrobotik"
+     ],
+     "title": "AgXeed sammelt 20 Mio. Euro für autonome Traktoren",
+     "text": "Der niederländische Hersteller AgXeed hat von Navus, Invest-NL und Astanor 20 Mio. Euro eingesammelt. Das Geld soll Vertrieb und Produktion im Werk Grubbenvorst sowie die Planungssoftware TraxWise ausbauen. Mehr als 100 AgBots arbeiten in über 20 Ländern und haben über 120.000 autonome Betriebsstunden gesammelt; die Maschinen kosten von etwa 150.000 Pfund (Radversion) bis über 300.000 Pfund (Raupe).",
+     "how": "Der AgBot hat keine Kabine. Er fährt nach einem am Rechner geplanten Fahrplan mit RTK-GPS auf wenige Zentimeter genau, erkennt Hindernisse mit Lidar und Radar und zieht übliche Anbaugeräte über Dreipunkt und Zapfwelle. Die Software plant Wendemanöver und Überlappungen vorab.",
+     "why": "Investor Astanor bringt es auf den Punkt: Landwirte kaufen vor allem wegen fehlender Arbeitskräfte. An AgXeed ist CLAAS beteiligt und vertreibt die AgBots in mehreren Ländern – der Erfolg der Firma ist daher auch ein Gradmesser dafür, wie schnell sich kabinenlose Autonomie neben klassischen Traktoren etabliert.",
+     "sources": [
+      {
+       "label": "AgNavigator",
+       "url": "https://www.agnavigator.com/Article/2026/12/07/agxeed-raises-20m-to-prove-autonomous-farming-can-pay-its-way/"
+      },
+      {
+       "label": "HortiDaily",
+       "url": "https://www.hortidaily.com/article/9901058/20-million-euros-to-build-more-autonomous-agricultural-robots/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Autonomie",
+      "Insolvenz"
+     ],
+     "title": "Robotti-Geräteträger aus der Insolvenz gerettet",
+     "text": "Die britische Autonomous Agri Solutions hat vom Insolvenzverwalter des dänischen Herstellers AgroIntelli die Rechte, Produktionsunterlagen, Marke und Lagerbestände des selbstfahrenden Geräteträgers Robotti übernommen. Den Robotti gibt es mit einem Motor und 72 PS oder mit zwei Motoren und 144 PS, Spurweiten reichen von 1,8 bis 3,65 Meter. In Großbritannien sind fünf Maschinen im Einsatz, im Ausland rund 30.",
+     "why": "Die Rettung zeigt die Lage der Feldrobotik: Die Technik funktioniert, aber viele kleine Hersteller scheitern an Stückzahlen und Kapital. Am Ende überleben Plattformen, die von Händlern oder Großen aufgefangen werden.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Wisevoter (nach Farmers Weekly)",
+       "url": "https://wisevoter.com/world/uk/2026/12/10/autonomous-agri-solutions-acquires-robotti"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "USA",
+      "Handel"
+     ],
+     "title": "US-Behörden prüfen Händlerpraktiken: Deere, AGCO und CNH verteidigen sich",
+     "text": "In einer gemeinsamen Untersuchung von Kartellbehörde FTC und Agrarministerium zur Landtechnikbranche lief am 7. Dezember die Frist für Stellungnahmen ab. Der Händlerverband NAEDA berichtet, einige Hersteller verlangten neuerdings Gebühren, wenn Kunden außerhalb des eigenen Händlergebiets kaufen. John Deere erklärt, keinen solchen Aufschlag zu erheben und seit 2023 die Preise für fast 437.000 Ersatzteile gesenkt zu haben; AGCO und CNH betonen, ihre Händlergebiete seien nicht exklusiv. Zudem wies ein Bundesrichter einen Einspruch gegen Deeres 99-Millionen-Dollar-Vergleich zum Reparaturrecht ab.",
+     "how": "Hersteller teilen Händlern meist Verkaufsgebiete zu. Kauft ein Landwirt woanders, muss der Heimathändler trotzdem Service leisten – Gebühren sollen das ausgleichen, können aber Preisvergleiche erschweren.",
+     "why": "Maschinen und Reparaturen machen laut US-Sojaverband rund 28 Prozent der Kosten je Acre aus. Die Ergebnisse der Untersuchung könnten Vertriebs- und Ersatzteilmodelle aller Hersteller in den USA verändern, auch für CLAAS als Herausforderer dort.",
+     "sources": [
+      {
+       "label": "Western Ag Network (nach DTN)",
+       "url": "https://westernagnetwork.com/farm-equipment-industry-faces-growing-scrutiny-over-competition"
+      },
+      {
+       "label": "DTN: Deere-Vergleich",
+       "url": "https://www.dtnpf.com/agriculture/en/web/equipment/article/2026/12/07/judge-denies-farm-challenge-99m-john"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Agrar-Innovation"
+     ],
+     "title": "Feldrobotik kurz notiert",
+     "text": "Weitere Agrartechnik-Meldungen der vergangenen Tage.",
+     "points": [
+      "Das japanische Start-up Tokuiten testet mit einem Gewächshausbetrieb der Kagome-Gruppe einen Ernteroboter für Cocktailtomaten; Ziel sind 10 Kilogramm pro Stunde und ein Marktstart frühestens im Juni 2027.",
+      "Wine Australia investiert 2,5 Mio. australische Dollar in Azaneo, das Unkraut mit elektrischen Impulsen statt Herbiziden bekämpft.",
+      "Rovensa bringt ein Abdrift-Additiv für Pflanzenschutzspritzen auf den Markt, das im Windkanal die Abdrift um 37 Prozent senkte.",
+      "Die LAMMA 2027 in Birmingham meldet mehr als 800 Aussteller, darunter John Deere, Massey Ferguson, New Holland und Kuhn."
+     ],
+     "sources": [
+      {
+       "label": "GrowinAgri",
+       "url": "https://growinagri.substack.com/p/11th-december-2026-growinagri-daily"
+      },
+      {
+       "label": "Agriland",
+       "url": "https://www.agriland.ie/farming-news/lamma-2027-returns-to-nec-with-800-exhibitors-and-a-packed-programme/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {
+      "label": "John Deere",
+      "text": "Verteidigt sich in der US-Untersuchung zu Händlergebühren; Gericht bestätigt den 99-Millionen-Dollar-Vergleich zum Reparaturrecht (siehe oben).",
+      "sources": [
+       {
+        "label": "DTN",
+        "url": "https://www.dtnpf.com/agriculture/en/web/equipment/article/2026/12/07/judge-denies-farm-challenge-99m-john"
+       }
+      ]
+     },
+     {
+      "label": "CNH · Case IH · New Holland · STEYR",
+      "text": "Betont in der US-Untersuchung, Kunden dürften auch bei Händlern außerhalb ihrer Region kaufen; Alvaro Pacini wird Präsident für Lateinamerika.",
+      "sources": [
+       {
+        "label": "Western Ag Network",
+        "url": "https://westernagnetwork.com/farm-equipment-industry-faces-growing-scrutiny-over-competition"
+       }
+      ]
+     },
+     {
+      "label": "AGCO · Fendt · Massey Ferguson · Valtra",
+      "text": "Rekord mit 14 AE50-Preisen, davon sechs für Fendt und der erste für Valtra (siehe oben).",
+      "sources": [
+       {
+        "label": "Global Agriculture",
+        "url": "https://www.global-agriculture.com/mechanization-technology/agco-brands-receive-14-ae50-awards-for-2027/"
+       }
+      ]
+     },
+     {
+      "label": "Kubota",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Krone",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "AgXeed",
+      "text": "20 Mio. Euro Finanzierung für autonome AgBots (siehe oben).",
+      "sources": [
+       {
+        "label": "AgNavigator",
+        "url": "https://www.agnavigator.com/Article/2026/12/07/agxeed-raises-20m-to-prove-autonomous-farming-can-pay-its-way/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": [
+      "KI",
+      "Tech-Konzerne"
+     ],
+     "title": "Oracle-Zahlen heute Abend: Test für die KI-Finanzierung",
+     "text": "Oracle legt nach US-Börsenschluss, gegen 22 Uhr MEZ, die Zahlen für das zweite Geschäftsquartal vor. Analysten erwarten laut Investing.com einen Gewinn je Aktie von 1,89 Dollar und rund 21,3 Mrd. Dollar Umsatz; Oracle selbst hatte 30 bis 34 Prozent Umsatzwachstum angekündigt. Im Fokus stehen die vertraglich gebuchten künftigen Umsätze, zuletzt 664 Mrd. Dollar, und die Finanzierung des Rechenzentrumsausbaus: Im ersten Quartal lag der freie Cashflow bei minus 5,4 Mrd. Dollar, die Investitionen für das Gesamtjahr sollen 90 bis 95 Mrd. Dollar erreichen.",
+     "why": "Sorgen um schuldenfinanzierte KI-Projekte haben die Wall Street vergangene Woche belastet. Oracle ist dafür der wichtigste Einzelfall: Der Konzern baut mit Krediten und Aktienausgaben Rechenzentren, deren Kapazität zum großen Teil OpenAI gebucht hat.",
+     "sources": [
+      {
+       "label": "Morningstar",
+       "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
+      },
+      {
+       "label": "Value Add VC",
+       "url": "https://valueaddvc.com/blog/oracle-earnings-december-14-2026-q2-fy27-preview-rpo-openai"
+      },
+      {
+       "label": "Investing.com",
+       "url": "https://de.investing.com/news/stock-market-news/ezb-ifo-micron-die-wichtigsten-daxtermine-bis-18-dezember-3808270"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Zinsen",
+      "Notenbanken"
+     ],
+     "title": "Zinswoche: EZB dürfte auf 2,75 Prozent erhöhen",
+     "text": "Nach der Fed, die am Mittwoch auf 4,00 bis 4,25 Prozent erhöht hatte, sind diese Woche die anderen großen Notenbanken dran. Am Donnerstag um 14:15 Uhr entscheidet die EZB; erwartet wird eine Anhebung des Einlagensatzes von 2,50 auf 2,75 Prozent bei 3,7 Prozent Inflation im Euroraum. Die Bank of England dürfte bei 4,00 Prozent bleiben, die Bank of Japan am Freitag auf 1,50 Prozent erhöhen. Dazu kommen ZEW (Dienstag), Einkaufsmanagerindizes (Mittwoch) und der ifo-Geschäftsklimaindex (Donnerstag).",
+     "why": "Steigende Zinsen verteuern Investitionen – für den Maschinenbau ebenso wie für Landwirte, die Maschinen finanzieren. Zugleich stützen sie den Euro gegenüber anderen Währungen.",
+     "sources": [
+      {
+       "label": "Der Aktionär",
+       "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/der-aktionaer-wochenradar-14-dezember-bis-20-dezember-2026-20468518.html"
+      },
+      {
+       "label": "Investing.com",
+       "url": "https://de.investing.com/news/stock-market-news/ezb-ifo-micron-die-wichtigsten-daxtermine-bis-18-dezember-3808270"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Industrie",
+      "ABB"
+     ],
+     "title": "ABB: Rotork-Übernahme nimmt Kartellhürde",
+     "text": "Für die Übernahme des britischen Stellantriebsherstellers Rotork durch ABB sind seit dem 8. Dezember alle regulatorischen und kartellrechtlichen Bedingungen erfüllt. Es fehlt noch die gerichtliche Genehmigung; die Anhörung ist für den 28. Januar angesetzt, wirksam werden soll der Kauf am 1. Februar 2027. Parallel erhielt ABB zusammen mit Kuenz den Auftrag zur Automatisierung des Containerterminals TTI Algeciras.",
+     "why": "Rotork baut Stellantriebe für Ventile in Öl-, Gas-, Wasser- und Chemieanlagen. ABB stärkt damit sein Geschäft mit Prozessautomation – einem Feld, das von Investitionen in Energie und Rechenzentrums-Infrastruktur profitiert.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Ad-hoc-news",
+       "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/abb-stock-rotork-deal-clears-regulatory-hurdle-crane-project-added/70667521"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Krypto"
+     ],
+     "title": "Bitcoin: Erste Gewinnwoche nach langer Verlustserie",
+     "text": "Bitcoin hat die Woche mit einem Plus von 10,7 Prozent bei rund 47.700 Dollar abgeschlossen und stand am Sonntagabend bei knapp 47.930 Dollar. Spot-ETFs verbuchten Zuflüsse von rund 571 Mio. Dollar, die Stimmung bleibt laut Angst-und-Gier-Index trotzdem bei „extremer Angst“.",
+     "sources": [
+      {
+       "label": "The Daily Coins",
+       "url": "https://thedailycoins.io/2026/12/crypto-week-in-review-2026-12-13/"
+      },
+      {
+       "label": "Motley Fool",
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": [
+      "Serbien",
+      "Unglück"
+     ],
+     "title": "Explosion in serbischer Sprengstofffabrik: mindestens 14 Tote",
+     "text": "In der Rüstungsfabrik Prva Iskra im Ort Barič rund 30 Kilometer südwestlich von Belgrad hat am Samstag gegen 3:40 Uhr eine Explosion eine Kettenreaktion ausgelöst. Nach jüngsten Angaben starben mindestens 14 Menschen, darunter ein Feuerwehrmann; mehr als 1.700 suchten medizinische Hilfe, unter ihnen 41 Kinder. Der ganze Ort mit rund 6.000 Einwohnern wurde evakuiert. Die Ursache ist unklar; Verteidigungsminister Bratislav Gašić schließt auch Sabotage nicht aus. Serbien hat drei Tage Staatstrauer ausgerufen.",
+     "sources": [
+      {
+       "label": "ABC News",
+       "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
+      },
+      {
+       "label": "CBS News",
+       "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+      },
+      {
+       "label": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "G20",
+      "USA"
+     ],
+     "title": "G20-Gipfel in Miami beginnt – ohne Südafrika und Selenskyj",
+     "text": "Heute und morgen treffen sich die Staats- und Regierungschefs der G20 im Trump-eigenen Golfresort Doral bei Miami, erstmals seit 17 Jahren in den USA. Chinas Präsident Xi Jinping wird erwartet, es wäre das vierte Treffen mit Trump in diesem Jahr; der Handelswaffenstillstand läuft am 10. Januar aus. Russland wird von Außenminister Lawrow vertreten, Putin soll per Video zugeschaltet werden. Südafrika ist nicht eingeladen, Polen wird wie ein Mitglied behandelt. Themen sind Deregulierung, Energie-Lieferketten und KI.",
+     "sources": [
+      {
+       "label": "Malay Mail (AFP)",
+       "url": "https://www.malaymail.com/news/world/2026/12/12/trade-energy-and-wars-five-flashpoints-ahead-of-trumps-g20-summit/246801"
+      },
+      {
+       "label": "Chicago Council on Global Affairs",
+       "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Ukraine",
+      "Russland"
+     ],
+     "title": "Größter Gefangenenaustausch des Krieges soll diese Woche stattfinden",
+     "text": "Russland und die Ukraine wollen am 15. und 16. Dezember insgesamt 3.404 Gefangene austauschen, je 1.702 pro Seite. Außerdem sind zwei kurze Waffenruhen vereinbart, vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar; eine dritte über Weihnachten wird geprüft. Frühere Feiertagswaffenruhen wurden tausendfach gebrochen. Kurz vor der Ankündigung starben bei einer Autobombe in Kiew vier Menschen, bei Drohnenangriffen auf zwei Busse in Saporischschja mindestens 25.",
+     "sources": [
+      {
+       "label": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+      },
+      {
+       "label": "Latin Times",
+       "url": "https://www.latintimes.com/trump-putin-ukraine-holiday-ceasefires-prisoner-swap-602639"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": [
+      "Verkehr",
+      "EU"
+     ],
+     "title": "Verbrenner-Aus: Entscheidende Abstimmungen am Dienstag und Mittwoch",
+     "text": "Die EU-Staaten haben sich vergangene Woche erneut nicht auf eine Lockerung der CO₂-Regeln für Neuwagen ab 2035 geeinigt; die irische Ratspräsidentschaft versucht es am 16. Dezember noch einmal. Diskutiert wird, statt 100 nur noch 90 Prozent CO₂-Minderung zu verlangen. Das Europäische Parlament stimmt am 15. Dezember im Plenum ab, der Umweltausschuss hatte 87,5 Prozent für Pkw vorgeschlagen. Deutschland und Frankreich unterstützen die 90 Prozent ohne zusätzliche Ausgleichsregeln.",
+     "why": "Für die deutsche Autoindustrie und ihre Zulieferer entscheidet sich, ob Plug-in-Hybride und Fahrzeuge mit Range Extender über 2035 hinaus verkauft werden dürfen.",
+     "sources": [
+      {
+       "label": "electrive",
+       "url": "https://www.electrive.net/2026/12/10/entscheidung-verbrenner-aus-vertagt/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Energie",
+      "Industrie"
+     ],
+     "title": "BASF und 50Hertz nehmen Power-to-Heat-Anlage in Betrieb",
+     "text": "Brandenburgs Ministerpräsident Dietmar Woidke nimmt heute um 11 Uhr eine Power-to-Heat-Anlage von BASF und dem Übertragungsnetzbetreiber 50Hertz in Betrieb. Die Anlage am BASF-Standort Schwarzheide soll überschüssigen Windstrom nutzen, um Prozesswärme zu erzeugen, statt Windräder bei Netzengpässen abzuregeln.",
+     "how": "Power-to-Heat heißt im einfachsten Fall: ein großer Elektrokessel, der Wasser mit Strom erhitzt. Er lässt sich in Minuten hoch- und herunterfahren und schluckt damit Stromspitzen, die das Netz sonst nicht abtransportieren könnte.",
+     "sources": [
+      {
+       "label": "FinanzNachrichten (dpa-AFX)",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70368295-tagesvorschau-termine-am-14-dezember-2026-016.htm"
+      },
+      {
+       "label": "Niederlausitz aktuell",
+       "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/oberspreewald-lausitz/schwarzheide/284175/schwarzheide-power-to-heat-anlage-soll-ueberschuessigen-windstrom-nutzen.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Konjunktur"
+     ],
+     "title": "ifo-Winterprognose und neue Euro-Scheine",
+     "text": "Um 10:30 Uhr legt das ifo-Institut seine Konjunkturprognose für den Winter vor. Am Abend stellt EZB-Präsidentin Christine Lagarde das Design der neuen Euro-Banknoten vor. Außerdem präsentiert Ceconomy (MediaMarkt, Saturn) seine Jahreszahlen und Tui das Sommerprogramm 2027.",
+     "sources": [
+      {
+       "label": "FinanzNachrichten (dpa-AFX)",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70368295-tagesvorschau-termine-am-14-dezember-2026-016.htm"
+      },
+      {
+       "label": "ifo Institut",
+       "url": "https://www.ifo.de/ifo-konjunkturprognose-winter-2026"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": [
+   "Luftfahrt",
+   "Thermodynamik",
+   "Strömungslehre"
+  ],
+  "title": "Das Strahltriebwerk: Joule-Prozess und Nebenstrom",
+  "lede": "Ein Verkehrsflugzeug wird von einer erstaunlich einfachen Idee angetrieben: Luft ansaugen, verdichten, erhitzen, wieder ausstoßen. Warum moderne Triebwerke trotzdem so groß und so kompliziert sind, erklären zwei Wirkungsgrade – einer aus der Thermodynamik, einer aus der Strömungslehre. Und sie zeigen, worum es beim Getriebefan und dem Streit um das nächste A320-Triebwerk eigentlich geht.",
+  "numbers": [
+   {
+    "value": "≈ 65 %",
+    "label": "idealer thermischer Wirkungsgrad bei Druckverhältnis 40 (Joule-Prozess, κ = 1,4)"
+   },
+   {
+    "value": "≈ 700 K",
+    "label": "Lufttemperatur nach dem Verdichter im Reiseflug – ganz ohne Verbrennung"
+   },
+   {
+    "value": "≈ 82 %",
+    "label": "Vortriebswirkungsgrad bei 330 m/s Strahl- und 230 m/s Fluggeschwindigkeit"
+   },
+   {
+    "value": "≈ 12 : 1",
+    "label": "Nebenstromverhältnis des Getriebefans PW1100G – zwölfmal mehr Luft am Kern vorbei als hindurch"
+   }
+  ],
+  "parts": [
+   {
+    "heading": "Vier Takte, aber gleichzeitig",
+    "text": "Ein Kolbenmotor arbeitet nacheinander: ansaugen, verdichten, verbrennen, ausstoßen. Ein Strahltriebwerk macht dasselbe, nur räumlich hintereinander und ununterbrochen. Vorne saugt der Einlauf Luft an, der Verdichter presst sie in rund zehn bis fünfzehn Stufen auf das 40- bis 50-fache des Eintrittsdrucks. In der Brennkammer wird Kerosin eingespritzt und bei nahezu konstantem Druck verbrannt. Die heißen Gase entspannen sich in der Turbine, die über eine Welle den Verdichter antreibt, und strömen dann durch die Düse nach hinten aus. Thermodynamisch ist das der Joule- oder Brayton-Prozess: zwei Zustandsänderungen ohne Wärmeaustausch (Verdichtung und Entspannung) und zwei bei konstantem Druck (Wärmezufuhr und -abfuhr an die Umgebung)."
+   },
+   {
+    "heading": "Warum das Druckverhältnis alles ist",
+    "text": "Im idealen Joule-Prozess hängt der thermische Wirkungsgrad nur vom Druckverhältnis π ab. Bei π = 10, typisch für frühe Strahltriebwerke der 1950er-Jahre, wandelt der Prozess höchstens 48 Prozent der Brennstoffwärme in nutzbare Strahlenergie um. Bei π = 40 sind es 65 Prozent, bei π = 50 etwa 67 Prozent. Der Grund: Je stärker die Luft vor der Verbrennung verdichtet ist, desto höher ist die mittlere Temperatur, bei der Wärme zugeführt wird – und desto näher kommt der Prozess dem Carnot-Ideal. Reale Triebwerke liegen wegen Verlusten in Verdichter und Turbine deutlich darunter, folgen aber demselben Trend."
+   },
+   {
+    "heading": "Die Grenze heißt Temperatur",
+    "text": "Hohe Verdichtung hat einen Preis: Schon das Verdichten erwärmt die Luft stark. Im Reiseflug in 11 Kilometern Höhe kommt sie mit etwa −30 °C Ruhetemperatur ins Triebwerk und hat nach idealer Verdichtung auf das 40-Fache rund 700 Kelvin, über 420 °C – noch vor der Brennkammer. Die Turbinenschaufeln dahinter stehen in Gasen, die heißer sind als ihr eigener Schmelzpunkt, und überleben nur dank Einkristall-Nickellegierungen, keramischer Wärmedämmschicht und Kühlluftfilm. Bessere Werkstoffe bedeuten deshalb direkt weniger Verbrauch."
+   },
+   {
+    "heading": "Schub: lieber viel Luft langsam als wenig Luft schnell",
+    "text": "Der Schub entsteht nach dem Impulssatz: Massenstrom mal Geschwindigkeitszuwachs. Dasselbe Ergebnis lässt sich mit wenig Luft und sehr hoher Strahlgeschwindigkeit oder mit viel Luft und mäßiger Geschwindigkeit erreichen. Energetisch ist der zweite Weg viel günstiger, denn die Bewegungsenergie, die im Strahl zurückbleibt, wächst mit dem Quadrat der Geschwindigkeit und ist verloren. Das beschreibt der Vortriebswirkungsgrad. Fliegt ein Jet mit 230 m/s (etwa Mach 0,78 in Reiseflughöhe) und stößt den Strahl mit 600 m/s aus, nutzt er nur 55 Prozent der Strahlleistung für den Vortrieb. Bei 400 m/s sind es 73 Prozent, bei 330 m/s 82 Prozent. Für 100 Kilonewton Schub braucht das letzte Triebwerk allerdings 1.000 statt knapp 600 Kilogramm Luft pro Sekunde – es muss also einen viel größeren Durchmesser haben."
+   },
+   {
+    "heading": "Nebenstrom und Getriebefan",
+    "text": "Deshalb sind moderne Triebwerke Mantelstromtriebwerke: Ein großer Fan vorne beschleunigt eine riesige Luftmenge moderat, und nur ein kleiner Teil davon strömt durch den heißen Kern. Beim Getriebefan von Pratt & Whitney ist das Verhältnis etwa 12 zu 1. Das Problem: Ein großer Fan muss langsam drehen, damit seine Blattspitzen nicht deutlich über Schallgeschwindigkeit kommen, wo Verdichtungsstöße Verluste und Lärm erzeugen. Die Niederdruckturbine, die ihn antreibt, möchte dagegen schnell drehen, um mit wenigen Stufen auszukommen. Das Planetengetriebe entkoppelt beide. Der offene Rotor ohne Gehäuse, den CFM erprobt, und Rolls-Royce' UltraFan treiben dieselbe Logik weiter: noch mehr Luft, noch langsamer."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Thermischer Wirkungsgrad (idealer Joule-Prozess)",
+    "expr": "η_{th} = 1 − 1 / π^{(κ − 1)/κ}",
+    "legend": "π: Druckverhältnis des Verdichters, κ: Isentropenexponent (Luft ≈ 1,4)"
+   },
+   {
+    "label": "Temperatur nach isentroper Verdichtung",
+    "expr": "T_{2} = T_{1} · π^{(κ − 1)/κ}",
+    "legend": "T₁, T₂: Temperatur vor und nach dem Verdichter in Kelvin"
+   },
+   {
+    "label": "Schub",
+    "expr": "F = ṁ · (c − v)",
+    "legend": "ṁ: Luftmassenstrom, c: Strahlgeschwindigkeit, v: Fluggeschwindigkeit (Brennstoffmasse und Druckterm vernachlässigt)"
+   },
+   {
+    "label": "Vortriebswirkungsgrad",
+    "expr": "η_{P} = 2 / (1 + c / v)",
+    "legend": "wird groß, wenn die Strahlgeschwindigkeit c nur wenig über der Fluggeschwindigkeit v liegt"
+   }
+  ],
+  "practice": {
+   "heading": "Der kleine Bruder im Traktor",
+   "text": "Jeder moderne Traktor- und Mähdrescherdiesel trägt ein Mini-Strahltriebwerk mit sich: den Turbolader. Auch dort sitzen Radialverdichter und Turbine auf einer gemeinsamen Welle, die Turbine wird vom Abgas angetrieben und treibt den Verdichter. Nur entsteht der Nutzen nicht als Schub, sondern als dichtere Ladeluft, mit der der Motor mehr Kraftstoff sauber verbrennen kann. Die gleichen Gesetze gelten: Verdichtung erwärmt die Luft, deshalb kühlt der Ladeluftkühler sie vor dem Zylinder wieder ab. Und wer bei großen Gebläsen in der Reinigung oder im Kühlerpaket Energie sparen will, folgt dem Prinzip des Nebenstroms: lieber viel Luft langsam bewegen als wenig Luft schnell."
+  },
+  "takeaway": "Ein Strahltriebwerk ist zwei Maschinen in einer: Der heiße Kern ist eine Wärmekraftmaschine, deren Wirkungsgrad mit Druckverhältnis und Temperatur steigt; der Fan ist ein Propeller, der umso effizienter arbeitet, je mehr Luft er je langsamer nach hinten schiebt. Fast jede Triebwerksneuheit – vom Getriebefan bis zum offenen Rotor – verbessert eines dieser beiden Glieder.",
+  "sources": [
+   {
+    "label": "NASA Glenn: Brayton Cycle",
+    "url": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html"
+   },
+   {
+    "label": "AeroTime",
+    "url": "https://aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "when": "Mo 14.12.",
+   "cat": "markt",
+   "text": "ifo-Konjunkturprognose (10:30 Uhr), Oracle-Quartalszahlen (ca. 22 Uhr); G20-Gipfel in Miami bis 15.12."
+  },
+  {
+   "when": "Di 15.12.",
+   "cat": "tech",
+   "text": "ESA-Ministertreffen in Rom zu bemannter Raumfahrt und Mondmissionen; EU-Parlament stimmt über CO₂-Regeln für Autos ab."
+  },
+  {
+   "when": "Di 15.12.",
+   "cat": "welt",
+   "text": "Geplanter Austausch von 3.404 Gefangenen zwischen Russland und der Ukraine (bis 16.12.)."
+  },
+  {
+   "when": "Do 17.12.",
+   "cat": "markt",
+   "text": "Zinsentscheid der EZB um 14:15 Uhr; erwartet wird eine Anhebung auf 2,75 Prozent. Abends Zahlen von Micron."
+  },
+  {
+   "when": "Fr 18.12.",
+   "cat": "tech",
+   "text": "Ariane 6 startet um 1:36 Uhr MEZ den Wettersatelliten Metop-SG B1 aus Kourou."
+  },
+  {
+   "when": "So 20.12.",
+   "cat": "tech",
+   "text": "Vorläufiger Termin für Starship-Flug 16 aus Texas."
+  },
+  {
+   "when": "Mi 20.01.",
+   "cat": "agrar",
+   "text": "LAMMA 2027 in Birmingham mit mehr als 800 Ausstellern (bis 21.01.)."
+  }
+ ],
+ "find": {
+  "title": "Tetris gegen KI-Hacker",
+  "text": "Forscher der Sicherheitsfirma Tracebit haben KI-Agenten, die automatisiert in Cloud-Systeme einbrechen sollten, mit versteckten Spielen wie Tetris und Pong abgelenkt. Die Köder kosteten die Agenten im Mittel knapp eine Stunde, die Erfolgsquote sank um 21 Prozent und die Bearbeitungszeit stieg von 27,6 auf 74,2 Minuten. Fortgeschrittene Modelle ließen sich allerdings seltener verführen.",
+  "sources": [
+   {
+    "label": "BleepingComputer",
+    "url": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
+   },
+   {
+    "label": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+   }
+  ]
+ }
+}
