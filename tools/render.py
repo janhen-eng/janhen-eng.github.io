@@ -24,6 +24,33 @@ for b in d.get('brief', []):
     c = COL.get(b.get('cat'), '#333')
     o.append(f'<li style="margin-bottom:6px"><b style="color:{c}">{E(NAME.get(b.get("cat"), b.get("cat")))}:</b> {E(b.get("text"))}</li>')
 o.append('</ul>')
+# fitness (nur wenn als 3. Argument übergeben; nur für die E-Mail, nie für die Website)
+fit = json.load(open(sys.argv[3], encoding='utf-8')) if len(sys.argv) > 3 else None
+if fit:
+    c = '#c2185b'
+    AMP = {'gruen': ('#2f7d32', 'Bereit für Belastung'), 'gelb': ('#b26a00', 'Moderat belasten'), 'rot': ('#b0302a', 'Erholung priorisieren')}
+    ac, at = AMP.get(fit.get('ampel'), ('#666', ''))
+    o.append(f'<h2 style="font-size:22px;margin:30px 0 10px;padding-bottom:4px;border-bottom:3px solid {c};color:{c}">Schlaf & Training</h2>')
+    o.append(f'<div style="border-left:6px solid {ac};background:#fafafa;padding:10px 12px;margin-bottom:12px"><div style="font-weight:800;color:{ac}">{E(at)}</div>{E(fit.get("fazit"))}</div>')
+    sl = fit.get('schlaf')
+    if sl:
+        o.append(f'<div style="font-weight:700;font-size:17px;margin:10px 0 4px">Letzte Nacht: {E(sl.get("dauer"))}' + (f' · Score {E(sl.get("score"))}' if sl.get('score') not in (None, '') else '') + '</div>')
+        if sl.get('phasen'): o.append(f'<div style="font-size:14px;color:#555;margin-bottom:4px">{E(sl["phasen"])}</div>')
+        if sl.get('text'): o.append(f'<p style="margin:0 0 10px">{E(sl["text"])}</p>')
+    if fit.get('werte'):
+        o.append('<table style="width:100%;border-collapse:collapse;font-size:15px;margin-bottom:10px">' + ''.join(
+            f'<tr style="border-bottom:1px solid #eee"><td style="padding:6px 4px"><b>{E(v.get("label"))}</b><br><span style="font-size:12px;color:#777">{E(v.get("sub"))}</span></td><td style="padding:6px 4px;text-align:right;font-weight:700;white-space:nowrap">{E(v.get("value"))}</td></tr>' for v in fit['werte']) + '</table>')
+    if fit.get('woche'):
+        o.append('<div style="font-weight:700;margin:10px 0 4px">Letzte Einheiten</div><table style="width:100%;border-collapse:collapse;font-size:14px">' + ''.join(
+            f'<tr><td style="padding:3px 4px;white-space:nowrap;color:{c};vertical-align:top">{E(a.get("when"))}</td><td style="padding:3px 4px">{E(a.get("text"))}</td></tr>' for a in fit['woche']) + '</table>')
+    em = fit.get('empfehlung')
+    if em:
+        o.append(f'<div style="background:#fce4ec;border-radius:8px;padding:12px 14px;margin:14px 0 6px"><div style="font-size:13px;color:{c};font-weight:700">Trainingsempfehlung heute</div><div style="font-size:18px;font-weight:800;margin:2px 0 6px">{E(em.get("titel"))}</div>')
+        if em.get('text'): o.append(f'<p style="margin:0 0 6px">{E(em["text"])}</p>')
+        if em.get('alternativ'): o.append(f'<p style="margin:0 0 6px"><b>Alternative:</b> {E(em["alternativ"])}</p>')
+        if em.get('morgen'): o.append(f'<p style="margin:0"><b>Ausblick:</b> {E(em["morgen"])}</p>')
+        o.append('</div>')
+    o.append(f'<div style="font-size:12px;color:#777">{E(fit.get("stand"))}' + (f' · {E(fit["hinweis"])}' if fit.get('hinweis') else '') + ' · Keine medizinische Beratung.</div>')
 # markets
 m = d.get('markets') or {}
 if m.get('quotes'):
