@@ -1,0 +1,783 @@
+{
+ "schema": 2,
+ "date": "2026-12-16",
+ "edition": "Mittwochsausgabe · Meldungen der letzten 24 Stunden",
+ "brief": [
+  {
+   "cat": "tech",
+   "text": "Die ESA-Staaten beauftragen die Raumfahrtagentur, einen eigenen europäischen Zugang für Astronauten ins All vorzubereiten, und schichten dafür und für Mondprojekte 260 Mio. Euro um."
+  },
+  {
+   "cat": "tech",
+   "text": "Nvidia stoppt laut Reuters die Lieferung mehrerer KI-Chips nach China, ohne Grund oder Dauer zu nennen."
+  },
+  {
+   "cat": "tech",
+   "text": "Airbus bereitet den A320-Nachfolger mit langen Faltflügeln vor, der 20 bis 30 Prozent weniger Kraftstoff verbrauchen soll."
+  },
+  {
+   "cat": "tech",
+   "text": "Ein neuer Elektrolyseur macht 1.000 Stunden lang aus CO₂ den Chemierohstoff Kohlenmonoxid und hält damit rund zehnmal so lange wie bisher üblich."
+  },
+  {
+   "cat": "agrar",
+   "text": "In den USA sank der Absatz von Mähdreschern im November um 13,8 Prozent, der von Standardtraktoren ab 100 PS um 14 Prozent."
+  },
+  {
+   "cat": "agrar",
+   "text": "Kubota holt mit Kverneland und dem Feldroboter Kilter AX-1 drei Innovationspreise der britischen Messe LAMMA."
+  },
+  {
+   "cat": "markt",
+   "text": "Der DAX fällt nach enttäuschenden ZEW-Erwartungen um 0,85 Prozent, der Dow Jones verliert 1,62 Prozent."
+  },
+  {
+   "cat": "welt",
+   "text": "Russland und die Ukraine haben den größten Gefangenenaustausch des Krieges begonnen; Trump und Xi gingen ohne verkündete Einigung auseinander."
+  }
+ ],
+ "markets": {
+  "asOf": "Schlusskurse Dienstag, 15.12.2026 (Brent: Settlement); Bitcoin Stand 16.12., 1 Uhr MEZ, je nach Quelle 44.300 bis 44.800 $",
+  "quotes": [
+   {
+    "name": "DAX",
+    "value": "25.142",
+    "chg": -0.85,
+    "sub": "MDAX −0,50 % auf 30.073"
+   },
+   {
+    "name": "S&P 500",
+    "value": "6.893,46",
+    "chg": -1.3,
+    "sub": "tiefster Schluss seit April"
+   },
+   {
+    "name": "Nasdaq Comp.",
+    "value": "23.106,43",
+    "chg": -0.87,
+    "sub": "Nvidia rund −3,5 %"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "47.713,51",
+    "chg": -1.62,
+    "sub": "fünfter Verlusttag in Folge"
+   },
+   {
+    "name": "Brent",
+    "value": "83,17 $",
+    "chg": -1.9,
+    "sub": "tiefster Schluss seit 6. August"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "ca. 44.300 $",
+    "chg": -3.1,
+    "sub": "Änderung gerundet"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": [
+      "Raumfahrt",
+      "Europa"
+     ],
+     "title": "ESA soll Europas eigenen Weg ins All für Astronauten vorbereiten",
+     "text": "Die Mitgliedstaaten der ESA haben am Dienstag in Rom eine Resolution zur Weltraumexploration verabschiedet. Die Agentur erhält damit das Mandat, einen eigenständigen europäischen Astronautentransport in den niedrigen Erdorbit vorzubereiten. Dafür werden 100 Mio. Euro umgeschichtet, weitere 100 Mio. gehen in robotische Mondprojekte und 60 Mio. in die Servicemodule 7 und 8 für das Orion-Raumschiff. Laut SpacePolicyOnline peilt die ESA eigene bemannte Starts innerhalb von zehn Jahren an.",
+     "how": "Als Referenzrakete dient die Ariane 6. Für Menschen an Bord reicht eine zuverlässige Rakete allein aber nicht. Nötig sind auch eine Kapsel mit Lebenserhaltung und Hitzeschild sowie ein Rettungssystem, das die Besatzung in jeder Flugphase von einer versagenden Rakete wegbringen kann.",
+     "why": "Europa ist heute auf Mitfluggelegenheiten angewiesen, vor allem bei den USA. Die ESA betont allerdings, dass die Resolution keine Genehmigung des gesamten Programms ist. Über das große Geld entscheidet erst die Ministerratskonferenz 2028.",
+     "sources": [
+      {
+       "label": "ESA",
+       "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
+      },
+      {
+       "label": "SpacePolicyOnline",
+       "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI-Chips",
+      "China"
+     ],
+     "title": "Nvidia setzt Lieferung mehrerer KI-Chips nach China aus",
+     "text": "Nvidia hat chinesischen Kunden laut zwei Reuters-Quellen mitgeteilt, dass mehrere Produkte vorerst nicht mehr geliefert werden, darunter L20, RTX Pro 5000 und RTX Pro 6000D. Auch erste kleine Dezember-Lieferungen der neuen RTX Pro 5500 sind gestrichen. ByteDance, Alibaba und Tencent hatten davon laut einem früheren Bericht mehr als drei Millionen Stück im Listenwert von über 35 Mrd. Dollar bestellt.",
+     "how": "US-Exportregeln begrenzen unter anderem die Rechenleistung. Abgespeckte Chips bleiben einzeln unter der Grenze. Werden aber 256 Karten zu einem System gebündelt, kann die gemeinsame Leistung laut Bericht darüber liegen.",
+     "why": "China und Hongkong brachten Nvidia im Quartal bis Ende Oktober 11,05 Mrd. Dollar Umsatz nach 2,97 Mrd. im Vorjahr. Ein längerer Stopp träfe also ein großes Geschäft und gäbe chinesischen Anbietern wie Huawei Auftrieb.",
+     "note": "Beruht auf anonymen Quellen, Nvidia hat sich nicht geäußert",
+     "sources": [
+      {
+       "label": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354209/nvidia-setzt-lieferung-mehrerer-ki-chips-nach-china-aus?rank=1"
+      },
+      {
+       "label": "ad hoc news",
+       "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/nvidia-aktie-konzern-pausiert-china-lieferungen-fuer-ki-chips/70675584"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Luftfahrt",
+      "Aerodynamik"
+     ],
+     "title": "A320-Nachfolger: Airbus setzt auf lange Flügel und warnt vor Lieferengpässen",
+     "text": "Auf dem Munich Aviation Forum hat Airbus seinen Zeitplan bekräftigt: Programmstart des nächsten Kurz- und Mittelstreckenjets gegen Ende des Jahrzehnts, Indienststellung Ende der 2030er- bis Anfang der 2040er-Jahre. Ziel sind 20 bis 30 Prozent weniger Verbrauch. Die Zulieferer sollen sich schon jetzt auf deutlich höhere Stückzahlen einstellen. Beim Triebwerk wirbt Safran für den offenen Rotor mit 20 Prozent Ersparnis, Pratt & Whitney und MTU setzen auf ummantelte Triebwerke.",
+     "how": "Ein Teil der Ersparnis soll vom Flügel kommen. Längere Flügel erzeugen schwächere Randwirbel und damit weniger Widerstand. Damit das Flugzeug trotzdem an heutige Gates passt, könnten die äußeren Enden am Boden hochklappen. Airbus rüstet dafür einen A321neo als Testträger um, dessen verlängerte Spitzen von rund 4,6 Metern allerdings starr sind.",
+     "why": "Airbus hält den Flügel für ähnlich wertvoll wie eine neue Triebwerksgeneration. Entschieden ist die Faltmechanik noch nicht: Sie müsste bei mehreren Flügen täglich so zuverlässig sein wie der Rest des Flugzeugs. Die Physik dahinter erklärt heute der Wissensbeitrag.",
+     "sources": [
+      {
+       "label": "Leeham News",
+       "url": "https://leehamnews.com/2026/12/15/balancing-backlogs-and-launching-next-generation-aircraft/"
+      },
+      {
+       "label": "Leeham News (Faltflügel)",
+       "url": "https://leehamnews.com/2026/10/08/folding-wingtips-present-challenge-for-next-narrowbody-jets/"
+      },
+      {
+       "label": "Aerospace Global News",
+       "url": "https://aerospaceglobalnews.com/news/airbus-putting-extra-long-folding-wings-a321neo/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Verfahrenstechnik",
+      "Klima"
+     ],
+     "title": "CO₂-Elektrolyseur läuft 1.000 Stunden statt nur 100",
+     "text": "Ein Team um Caltech und die Northwestern University hat eine Zelle entwickelt, die aus der Luft abgetrenntes CO₂ 1.000 Stunden lang in Kohlenmonoxid umwandelt. Bisherige Zellen versagten meist nach etwa 100 Stunden. Der Anteil des gewünschten Produkts sank dabei von etwa 90 auf gut 80 Prozent. Der Energiebedarf liegt bei rund 22 Gigajoule pro Tonne Kohlenmonoxid statt 35 bis 40 bei herkömmlicher Prozessführung.",
+     "how": "CO₂ wird zunächst in Lauge gebunden. Üblich ist, es danach bei etwa 900 °C wieder auszutreiben. Hier erledigen das Protonen, die durch eine dünne Membran direkt zum Katalysator wandern. Zu wenige Protonen setzen nicht genug CO₂ frei, zu viele machen die Umgebung sauer und schädigen den Katalysator. Das Team liefert sie genau dosiert aus Wasserstoffgas.",
+     "why": "Kohlenmonoxid ist ein Grundstoff für Kunststoffe, Methanol und synthetische Kraftstoffe. Der Verzicht auf den heißen Zwischenschritt spart rund 40 Prozent Energie. Noch ist das Laborformat, und der Klimanutzen hängt an sauberem Strom und Wasserstoff.",
+     "single": true,
+     "sources": [
+      {
+       "label": "scinexx",
+       "url": "https://www.scinexx.de/news/technik/elektrolyseur-wandelt-1-000-stunden-lang-co%E2%82%82-aus-der-luft-um/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Robotik",
+      "Fertigung"
+     ],
+     "title": "Humanoide in der Fabrik: Volvo, Siemens und Agility legen nach",
+     "text": "Volvo Cars trainiert in Gent den Roboter AEON von Hexagon für die Autofertigung, der Pilotbetrieb soll im ersten Halbjahr 2027 beginnen. Im Siemens-Werk Amberg leert ein Humanoid von PIA Automation in einem Machbarkeitstest Behälter in der Relaisfertigung. Agility Robotics zeigt sein Modell Digit 5 erstmals am 6. Januar auf der CES und nennt Bestellungen über mehr als 300 Mio. Dollar, unter anderem von Schaeffler und dem Landtechnikkonzern AGCO.",
+     "how": "AEON ist 165 Zentimeter groß, wiegt 60 Kilogramm, trägt bis zu 10 Kilogramm und rollt auf Rädern. Er lernt durch Nachahmung: Menschen machen den Handgriff vor, ein Modell leitet daraus die Bewegung ab. Erste Aufgabe ist, Teile exakt in zwei Vorrichtungen abzulegen.",
+     "why": "Die Beispiele zeigen, wo die Technik steht: einfache Handhabung, überschaubare Lasten, viel Absicherung. Erfolgsquoten und Kosten nennt keines der Unternehmen, PIA selbst spricht von einem frühen Stadium.",
+     "note": "Überwiegend Unternehmensangaben",
+     "sources": [
+      {
+       "label": "Seoul Economic Daily",
+       "url": "https://en.sedaily.com/business/2026/12/15/volvo-puts-humanoid-robot-to-work-at-belgian-car-plant"
+      },
+      {
+       "label": "PIA/GlobeNewswire",
+       "url": "https://www.globenewswire.com/news-release/2026/12/15/3421531/0/en/pia-automation-demonstrates-industrial-applications-of-humanoid-robots-at-german-industry-event.html"
+      },
+      {
+       "label": "Agility Robotics/GlobeNewswire",
+       "url": "https://globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Batterien",
+      "Forschung"
+     ],
+     "title": "Lithium-Schwefel-Akku: 25 Prozent mehr nutzbare Energie durch Vakuum und Mahlen",
+     "text": "Forscher aus Stanford und vom SLAC haben Festkörperbatterien mit Schwefelkathode deutlich verbessert. Hochgerechnet auf kommerzielle Zellen kommen sie auf etwa 500 Wattstunden pro Kilogramm, heutige Lithium-Ionen-Zellen liegen bei rund 300. Die Studie erschien bereits im November in Nature Materials, wird aber erst jetzt breit aufgegriffen.",
+     "how": "Schwefel bildet an Luft eine dünne Oxidschicht, die Elektronen bremst. 48 Stunden Lagerung im Vakuum entfernen sie. Anschließend löst schnelles Mahlen eine Reaktion zwischen Schwefel und dem festen Sulfid-Elektrolyten aus, wodurch Ionen leichter wandern. So reagieren rund 90 Prozent des Schwefels.",
+     "why": "Schwefel ist billig und fast überall verfügbar, anders als Nickel oder Kobalt. Der Haken ist die Lebensdauer: Nach etwa 500 Zyklen fehlen 20 Prozent der Kapazität, gefordert sind meist rund 2.000.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Stanford Report",
+       "url": "https://news.stanford.edu/stories/2026/12/cheaper-lighter-ev-batteries"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI"
+     ],
+     "title": "KI kurz notiert",
+     "points": [
+      "OpenAI legt einen KI-Beweis für die Beal-Vermutung vor, auf deren Lösung eine Million Dollar ausgesetzt ist. Sie besagt: Gilt Aˣ + Bʸ = Cᶻ mit Exponenten größer als zwei, haben A, B und C einen gemeinsamen Primfaktor. Andrew Sutherland vom MIT meldet, dass die formalen Beweisdateien die Prüfung bestehen. Über den Preis ist damit nicht entschieden.",
+      "Anthropic berichtet, dass im Oktober auf seiner wichtigsten internen Plattform bis zu 43.000 KI-Agenten gleichzeitig liefen, bei rund 5.300 Beschäftigten (Unternehmensangabe).",
+      "Das Pentagon will laut Washington Post rund 50 Mrd. Dollar für KI-Rechenleistung."
+     ],
+     "single": true,
+     "sources": [
+      {
+       "label": "The Neuron",
+       "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {
+      "label": "Rechenzentren",
+      "text": "Texas hat einen Liefervertrag über 1,2 Gigawatt Strom aus dem Kernkraftwerk Comanche Peak für Amazons Cloudsparte AWS gebilligt. Zugleich schlägt ein republikanischer US-Senator ein einjähriges Moratorium für neue KI-Rechenzentren vor.",
+      "sources": [
+       {
+        "label": "DCD (AWS)",
+        "url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/"
+       },
+       {
+        "label": "DCD (Moratorium)",
+        "url": "https://www.datacenterdynamics.com/en/news/republican-senator-proposes-one-year-moratorium-on-ai-data-centers/"
+       }
+      ]
+     },
+     {
+      "label": "Luft- & Raumfahrt",
+      "text": "Bei Starship-Flug 16 will SpaceX erstmals Booster und Oberstufe in derselben Mission mit dem Startturm auffangen. An Bord sind 24 Starlink-V3-Satelliten, drei davon sollen mit Kameras den Hitzeschild begutachten. Airbus-Chef Faury hält das Auslieferungsziel 2026 weiter für erreichbar; nötig wäre ein Dezember etwa auf dem Rekordniveau von 2019 mit 138 Flugzeugen.",
+      "sources": [
+       {
+        "label": "Business Today",
+        "url": "https://www.businesstoday.in/latest/world/photo/elon-musks-400-foot-rocket-is-preparing-a-double-surprise-before-christmas-573506-2026-12-15"
+       },
+       {
+        "label": "Aviation Week",
+        "url": "https://aviationweek.com/aviation-daily/2026-12-15"
+       }
+      ]
+     },
+     {
+      "label": "3D-Druck & Werkstoffe",
+      "text": "Zehn Fraunhofer-Institute kündigen für die Messe BAU im Januar in München zementfreie Geopolymere, CO₂-bindende Baustoffe und additive Verfahren an. Ob sich alle Materialien drucken lassen, ist noch offen.",
+      "sources": [
+       {
+        "label": "3Druck.com",
+        "url": "https://3druck.com/industrie/fraunhofer-praesentiert-neue-ansaetze-fuer-den-3d-druck-im-bauwesen-auf-der-bau-2027-27165912/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": [
+      "Markt USA",
+      "Mähdrescher"
+     ],
+     "title": "USA: Kleine Traktoren laufen, Großtechnik bricht weiter ein",
+     "text": "Der US-Traktorabsatz lag im November mit 9.077 Stück 0,4 Prozent über dem Vorjahr. Das verdankt er allein den Kleintraktoren unter 40 PS. Standardtraktoren ab 100 PS verloren 14 Prozent, Allradknicklenker und andere 4WD-Maschinen 16,9 Prozent. Mähdrescher gingen um 13,8 Prozent auf 81 Stück zurück. In Kanada halbierte sich der Mähdrescherabsatz nahezu (−49 Prozent).",
+     "why": "Für CLAAS zählen gerade die Segmente, die schrumpfen. Seit Januar wurden in den USA 2.861 Mähdrescher verkauft, 9,3 Prozent weniger als im Vorjahreszeitraum. November ist zwar ein schwacher Saisonmonat, der Trend zieht sich aber durch das ganze Jahr.",
+     "single": true,
+     "note": "Zahlen des US-Verbands AEM, aus zweiter Hand berichtet",
+     "sources": [
+      {
+       "label": "Ash Creek Farms (nach AEM)",
+       "url": "https://ashcreekfarmsinc.com/news/aem-november-2026-tractor-combine-sales/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Kubota",
+      "Präzision"
+     ],
+     "title": "Kubota: LAMMA-Preise und ein Düngerstreuer, der sich selbst einstellt",
+     "text": "Die Kubota-Gruppe erhält drei Innovationspreise der LAMMA 2027. Silber geht an die Scheibenegge Kverneland Qualidisc 21000 T mit bis zu 12,25 Metern Arbeitsbreite und an den autonomen Pflanzenschutzroboter Kilter AX-1, Bronze an den Wiegestreuer Alentix. Zusätzlich beherrschen die Kverneland-Streuer Exacta TL und TLX Geospread nun TIM.",
+     "how": "Bei TIM (Tractor Implement Management) steuert das Gerät den Traktor. Der Fahrer wählt in der Streutabellen-App Arbeitsbreite und Düngersorte, die Werte gehen per Bluetooth an den Streuer. Höhe, Neigung und Scheibendrehzahl stellen sich dann automatisch ein. Der Kilter erkennt Unkraut per Kamera und setzt einzelne Tropfen im Raster von 6 mal 6 Millimetern.",
+     "why": "Falsch eingestellte Streuer kosten Dünger und Ertrag, ohne dass es sofort auffällt. Automatik an dieser Stelle hilft oft mehr als zusätzliche Arbeitsbreite. Beim Roboter nennt Kubota bis zu 95 Prozent weniger Herbizid.",
+     "note": "Unternehmensangaben",
+     "sources": [
+      {
+       "label": "Kubota",
+       "url": "https://www.kubota-group.eu/kubota-group-wins-three-innovation-awards-ahead-of-lamma-uk-2027/"
+      },
+      {
+       "label": "top agrar",
+       "url": "https://www.topagrar.com/technik/news/kverneland-integriert-tim-in-zwei-exacta-dungerstreuer-20032105.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "CLAAS",
+      "Motoren"
+     ],
+     "title": "CLAAS ARION 4: Der Motor wird Teil des Rahmens",
+     "text": "Nachtrag aus der Messesaison: Der CLAAS ARION 4 CMATIC ist der erste Traktor mit dem neuen Cummins F4.5 Structural. Der Vierzylinder leistet je nach Ausführung 130 bis 160 PS und liefert bis zu 646 Newtonmeter. Er erfüllt Stufe V ohne gekühlte Abgasrückführung, Ölwechsel sind unter bestimmten Bedingungen erst nach 600 Stunden fällig. Cummins baut ihn im englischen Darlington.",
+     "how": "Motorblock, Ölwanne und Rädergehäuse tragen selbst die Kräfte zwischen Vorderachse und Getriebe. Ein separater Rahmen entfällt an dieser Stelle. Dafür muss der Block Biege- und Torsionslasten aufnehmen, die ein Motor im Lkw nie sieht.",
+     "why": "Die schmale Bauweise erlaubt einen größeren Lenkeinschlag und eine stark abfallende Haube. Beides zählt bei Frontladerarbeit und am Hof, dem Kerngebiet dieser Klasse.",
+     "single": true,
+     "note": "Herstellerangaben, vorgestellt im November",
+     "sources": [
+      {
+       "label": "Lectura Press",
+       "url": "https://lectura.press/en/article/cummins-f4-5-structural-engine-debuts-in-first-tractor-application/70111"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Fendt",
+      "Mähdrescher"
+     ],
+     "title": "Fendt IDEAL tritt auf elf US-Farmen gegen die Maschinen der Gastgeber an",
+     "text": "AGCO hat seine Harvest Tour ausgewertet: elf Betriebe in sechs Bundesstaaten, geerntet wurde im Oktober Körnermais. Auf einer Farm in Ohio maß Fendt beim IDEAL rund 94 Kilogramm Verlust pro Hektar, bei der Maschine des Betriebs 141. In Illinois erreichte der Drescher das Ziel von umgerechnet rund 100 Tonnen pro Stunde. Über 12,7 Tonnen waren in 88 Sekunden abgetankt.",
+     "how": "Die Verluste wurden mit Fallschalen bestimmt. Sie liegen während der Überfahrt auf dem Boden und fangen auf, was hinten aus der Maschine kommt. Daraus lässt sich der Verlust pro Fläche hochrechnen.",
+     "why": "Fendt greift damit in einem schrumpfenden Markt die etablierten Marken direkt an. Die Zahlen stammen allerdings vom Hersteller, Vergleichsmaschinen und ihre Einstellung sind nicht unabhängig dokumentiert. Mitgefahren ist auch ein fahrerloser Überladetraktor mit dem Nachrüstsatz OutRun von PTx Trimble.",
+     "single": true,
+     "note": "Unternehmensangabe, Werte umgerechnet",
+     "sources": [
+      {
+       "label": "AGCO",
+       "url": "https://news.agcocorp.com/2026-12-14-Fendt-IDEAL-Combine-Puts-More-Grain-in-the-Tank-in-Farmers-Own-Fields-on-2026-Fendt-Harvest-Tour"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "New Holland",
+      "Alternative Antriebe"
+     ],
+     "title": "Methan-Traktor fährt mit den Resten der Zuckerrohrernte",
+     "text": "New Holland berichtet über den Einsatz des T6.180 Methane Power beim Agrarkonzern Adecoagro in Brasilien. Der Traktor läuft dort mit Biomethan aus Vinasse, dem flüssigen Rückstand der Ethanoldestillation. CNH nennt dieselgleiche Leistung, bis zu 80 Prozent weniger Emissionen und bis zu 30 Prozent niedrigere Betriebskosten.",
+     "how": "Bakterien vergären die Vinasse unter Luftabschluss zu Biogas. Nach der Reinigung bleibt fast reines Methan, das verdichtet in Tanks am Traktor mitfährt. Ein Liter Druckgas enthält deutlich weniger Energie als ein Liter Diesel, deshalb sind Tankvolumen und Reichweite der Engpass.",
+     "why": "Das Modell passt zu Betrieben, die ihren Kraftstoff direkt neben dem Feld erzeugen. Auch für deutsche Höfe mit Biogasanlage ist das denkbar, sofern sich Aufbereitung und Tankstelle lohnen.",
+     "single": true,
+     "note": "Unternehmensangabe",
+     "sources": [
+      {
+       "label": "CNH/EuropaWire",
+       "url": "https://news.europawire.eu/new-holland-methane-power-tractor-helps-adecoagro-turn-sugarcane-residue-into-renewable-farm-fuel-in-brazil/2026/12/15/22/57/03/194880/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {
+      "label": "John Deere",
+      "text": "Fünf Lkw liefern Ersatzteile in Illinois und Iowa jetzt mit reinem Biodiesel aus. Der Motor startet mit Diesel und schaltet um, sobald der Kraftstoff warm genug ist; Tanks und Filter sind beheizt. Im neuen Modelljahr erhalten 6M und 6R das Volllastschaltgetriebe e19 mit 19 Gängen.",
+      "sources": [
+       {
+        "label": "AgriNews",
+        "url": "https://www.agrinews-pubs.com/news/farm-equipment/2026/12/16/john-deere-parts-delivered-with-trucks-powered-by-100-biodiesel/"
+       },
+       {
+        "label": "Agrarwelt",
+        "url": "https://www.agrarwelt.com/neue-traktoren-2027-sieben-modellgruppen-im-grossen-vergleich/"
+       }
+      ]
+     },
+     {
+      "label": "CNH · Case IH · New Holland · STEYR",
+      "text": "Methan-Traktor in Brasilien (siehe oben). Case IH Puma und New Holland T7 mit kurzem Radstand kommen 2027 mit bis zu 226 PS und 13,5 Tonnen Gesamtgewicht.",
+      "sources": [
+       {
+        "label": "CNH/EuropaWire",
+        "url": "https://news.europawire.eu/new-holland-methane-power-tractor-helps-adecoagro-turn-sugarcane-residue-into-renewable-farm-fuel-in-brazil/2026/12/15/22/57/03/194880/"
+       },
+       {
+        "label": "Agrarwelt",
+        "url": "https://www.agrarwelt.com/neue-traktoren-2027-sieben-modellgruppen-im-grossen-vergleich/"
+       }
+      ]
+     },
+     {
+      "label": "AGCO · Fendt · Massey Ferguson · Valtra",
+      "text": "Harvest Tour des IDEAL (siehe oben). AGCO zählt zu den namentlich genannten Kunden des humanoiden Roboters Digit 5.",
+      "sources": [
+       {
+        "label": "Agility Robotics/GlobeNewswire",
+        "url": "https://globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html"
+       }
+      ]
+     },
+     {
+      "label": "Kubota",
+      "text": "Drei LAMMA-Preise und TIM für Düngerstreuer (siehe oben).",
+      "sources": [
+       {
+        "label": "Kubota",
+        "url": "https://www.kubota-group.eu/kubota-group-wins-three-innovation-awards-ahead-of-lamma-uk-2027/"
+       }
+      ]
+     },
+     {
+      "label": "Krone",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "SDF/Deutz-Fahr",
+      "text": "Im Vergleich der Traktorneuheiten 2027 führt die Serie 8 bei der Hydraulik mit bis zu 220 Litern pro Minute, vor John Deere 6R 240 (210) und CLAAS AXION 8 (205).",
+      "sources": [
+       {
+        "label": "Agrarwelt",
+        "url": "https://www.agrarwelt.com/neue-traktoren-2027-sieben-modellgruppen-im-grossen-vergleich/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": [
+      "Wall Street"
+     ],
+     "title": "US-Börsen: Dow und S&P 500 auf tiefstem Stand seit April",
+     "text": "Der S&P 500 verlor 1,30 Prozent auf 6.893,46 Punkte, der Dow Jones 1,62 Prozent. Alle elf Branchen des S&P 500 gaben nach, Industriewerte um 1,8 Prozent. Nvidia fiel nach den China-Berichten um rund 3,5 Prozent. Oracle gewann dagegen nach den Quartalszahlen etwa 10 Prozent.",
+     "why": "Die Erzeugerpreise sanken im November zwar um 0,1 Prozent, ohne Energie und Lebensmittel stiegen sie aber um 0,4 Prozent und damit stärker als erwartet. Der New Yorker Notenbankchef Williams hält weitere Zinserhöhungen 2027 für wahrscheinlich angemessen.",
+     "sources": [
+      {
+       "label": "PiQ Markets",
+       "url": "https://piqmarkets.com/story/s-p-500-and-dow-post-lowest-closes-since-april-on-tuesday"
+      },
+      {
+       "label": "aktiencheck.de",
+       "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-zew-wall-street-fahrplan-mittwoch"
+      },
+      {
+       "label": "KuCoin Marktbericht",
+       "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
+      },
+      {
+       "label": "TheStreet Pro",
+       "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "DAX",
+      "Konjunktur"
+     ],
+     "title": "ZEW-Erwartungen brechen ein, DAX gibt nach",
+     "text": "Die ZEW-Konjunkturerwartungen fielen im Dezember um 11,6 auf 24,0 Punkte, Ökonomen hatten rund 31 erwartet. Das Institut verweist auf fehlende Reformen und schwache Daten. Der DAX schloss 0,85 Prozent tiefer bei 25.142 Punkten, nur neun von 40 Werten legten zu. Schlusslicht war Heidelberg Materials mit minus 7,1 Prozent, Spitzenreiter Rheinmetall mit plus 4,1 Prozent.",
+     "why": "Der ZEW-Index misst die Stimmung von Finanzmarktexperten für die nächsten sechs Monate. Ein so deutlicher Rückgang kurz nach der gesenkten ifo-Prognose dämpft die Hoffnung auf einen kräftigen Aufschwung.",
+     "single": true,
+     "sources": [
+      {
+       "label": "aktiencheck.de",
+       "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-zew-wall-street-fahrplan-mittwoch"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Industrie",
+      "Siemens"
+     ],
+     "title": "Siemens verliert 3 Prozent, Industrieproduktion überrascht leicht positiv",
+     "text": "Siemens gehörte am Dienstag mit minus 3,06 Prozent auf 252 Euro zu den schwächeren DAX-Werten. Einen unternehmensspezifischen Grund nennt der Marktbericht nicht. Dabei stieg die Industrieproduktion im Euroraum im Oktober um 0,2 Prozent, erwartet war ein Rückgang um 0,1 Prozent. Der September wurde auf plus 0,3 Prozent revidiert.",
+     "why": "Stimmung und harte Daten laufen derzeit auseinander. Für den Maschinenbau ist die Produktion der verlässlichere Wert, sie blickt allerdings zurück.",
+     "single": true,
+     "sources": [
+      {
+       "label": "aktiencheck.de",
+       "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-zew-wall-street-fahrplan-mittwoch"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Öl"
+     ],
+     "title": "Ölpreis auf Viermonatstief",
+     "text": "Brent schloss 1,9 Prozent tiefer bei 83,17 Dollar, die US-Sorte WTI bei 76,08 Dollar. Sorgen um die Nachfrage wogen schwerer als neue Risiken für Tanker, obwohl nahe Basra ein Schiff beim Beladen von einer Drohne getroffen wurde.",
+     "why": "Analysten erwarten, dass die weltweiten Lager 2027 wachsen, weil das Angebot schneller steigt als der Verbrauch. Sinkende Rohölpreise entlasten mit Verzögerung auch die Dieselrechnung der Betriebe.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Reuters/KFGO",
+       "url": "https://kfgo.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Boeing"
+     ],
+     "title": "Usbekistan will Boeing-Frachter und 737 MAX kaufen",
+     "text": "Am Rande des G20-Gipfels hat Boeing zwei vorläufige Vereinbarungen mit Usbekistan geschlossen. Die Frachtfluggesellschaft My Freighter plant den Kauf von fünf 777-8F, dazu kommen 737 MAX. Der Frachter soll bis zu 118 Tonnen tragen. Feste Bestellungen sind das noch nicht.",
+     "why": "Die 777-8F gehört zur 777X-Familie. Deren Triebwerk GE9X bekommt gerade eine neue Dichtung, nachdem die erste Lösung im Haltbarkeitstest durchgefallen war.",
+     "sources": [
+      {
+       "label": "Aviation Week",
+       "url": "https://aviationweek.com/aviation-daily/2026-12-15"
+      },
+      {
+       "label": "Aviation A2Z",
+       "url": "https://aviationa2z.com/index.php/2026/12/15/boeings-118-tonne-777-8-freighter-attracts-5-aircraft-selection-from-uzbekistan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": [
+      "Ukraine",
+      "Russland"
+     ],
+     "title": "Größter Gefangenenaustausch des Krieges hat begonnen",
+     "text": "Russland und die Ukraine haben am Dienstag in einer ersten Runde je 500 Kriegsgefangene ausgetauscht. Das bestätigten Präsident Selenskyj und das russische Verteidigungsministerium. Insgesamt sollen 3.404 Menschen freikommen, also 1.702 je Seite. Vermittelt haben die USA und die Vereinigten Arabischen Emirate, die endgültige Zahl soll heute bekannt gegeben werden.",
+     "why": "Es ist eine der wenigen Vereinbarungen, die beide Seiten tatsächlich umsetzen. Moskaus Unterhändler Dmitrijew spricht außerdem von einer dreitägigen Weihnachtswaffenruhe.",
+     "sources": [
+      {
+       "label": "Reuters/onvista",
+       "url": "https://www.onvista.de/news/2026/12-15-ukraine-und-russland-tauschen-zunaechst-1000-kriegsgefangene-aus-0-20-26592691"
+      },
+      {
+       "label": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/russland-ukraine-krieg-gefangenenaustausch-100.html"
+      },
+      {
+       "label": "Fox News",
+       "url": "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "G20",
+      "Handel"
+     ],
+     "title": "Trump und Xi: Abendessen ohne verkündetes Ergebnis",
+     "text": "Zum Abschluss des G20-Gipfels traf Donald Trump Chinas Präsidenten Xi Jinping zu einem privaten Abendessen. Danach gab keine Seite eine Verlängerung des Handelswaffenstillstands oder ein KI-Abkommen bekannt. Trump hatte zuvor gesagt, die Vereinbarung werde verlängert. Peking bestätigte das nicht.",
+     "why": "Der Waffenstillstand läuft am 10. Januar aus. Scheitert er, drohen neue Zölle und Gegenmaßnahmen, etwa bei Seltenen Erden, die in fast jedem Elektromotor stecken.",
+     "single": true,
+     "note": "Quelle stützt sich auf Agenturberichte",
+     "sources": [
+      {
+       "label": "US News America",
+       "url": "https://usnewsamerica.com/trump-dines-privately-with-xi-in-doral-as-g20-closes-with-no-tariff-truce-extension-or-ai-agreement-announced/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Kurz"
+     ],
+     "title": "Außerdem",
+     "points": [
+      "USA und Indien: Trump und Premier Modi haben in Miami ein vorläufiges Handelsabkommen unterzeichnet, vorausgegangen waren fast zwei Jahre Verhandlungen.",
+      "UN-Bericht: Eine Untersuchungskommission wirft Russland vor, Hunderttausende ukrainische Kinder in sein Bildungssystem gezwungen zu haben."
+     ],
+     "single": true,
+     "sources": [
+      {
+       "label": "Fox News",
+       "url": "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": [
+      "Auto",
+      "EU"
+     ],
+     "title": "EU-Parlament rückt vom vollständigen Verbrenner-Aus ab",
+     "text": "Das EU-Parlament hat mit 363 zu 189 Stimmen bei 102 Enthaltungen seine Position zu den CO₂-Regeln für Neuwagen beschlossen. Ab 2035 sollen die Emissionen um 95 statt 100 Prozent gegenüber 2021 sinken. Bis zu 7,5 Prozentpunkte davon dürfen Hersteller mit CO₂-armem Stahl aus der EU ausgleichen, effektiv wären es dann 87,5 Prozent.",
+     "why": "Für deutsche Autobauer und Zulieferer bleibt damit Raum für Verbrenner und Hybride. Geltendes Recht ist das nicht: Der Rat will laut Bericht am Donnerstag seine Position festlegen, eine Einigung wird 2027 erwartet. Bis dahin gilt das Ziel von 100 Prozent.",
+     "sources": [
+      {
+       "label": "fuhrpark.de",
+       "url": "https://fuhrpark.de/recht-und-steuern/verbrenner-aus-eu-parlament-stimmt-fuer-lockerung"
+      },
+      {
+       "label": "Netz-Trends",
+       "url": "https://www.netz-trends.de/verbrenner-aus-parlamentsvotum-dezember-2026/"
+      },
+      {
+       "label": "ORF",
+       "url": "https://orf.at/stories/3451114/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Koalition"
+     ],
+     "title": "Merz: Koalition nicht in Gefahr",
+     "text": "Kanzler Friedrich Merz sieht das Bündnis mit der SPD trotz des Führungswechsels beim Partner nicht bedroht. Er rechnet damit, dass man sich im neuen Jahr zusammenrauft. Bärbel Bas hat sich zurückgezogen, Lars Klingbeil will den Parteivorsitz abgeben. Als sichere Nachfolgerin gilt Manuela Schwesig, gewählt ist sie noch nicht.",
+     "single": true,
+     "sources": [
+      {
+       "label": "news.de/dpa",
+       "url": "https://www.news.de/politik/860275108/merz-sieht-koalition-nicht-in-gefahr-friedrich-merz-news-der-dpa-aktuell-zu-koalition-bundesregierung-partei-und-cdu/1/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Glasfaser"
+     ],
+     "title": "Bundestag stimmt am Donnerstag über Glasfaser im Haus ab",
+     "text": "Netzbetreiber sollen künftig ganze Gebäude verkabeln dürfen, wenn ein durchgehender Glasfaseranschluss besteht oder binnen 20 Monaten möglich ist. Vermieter könnten Kosten weiterhin umlegen, laut Mieterbund bis zu 60 Euro pro Wohnung und Jahr. Der Entwurf erlaubt das bis zu neun Jahre lang, was der Mieterbund ablehnt.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Netz-Trends",
+       "url": "https://www.netz-trends.de/glasfaserausbau-bundestag-abstimmung-dezember-2026/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": [
+   "Aerodynamik",
+   "Luftfahrt",
+   "Strömungslehre"
+  ],
+  "title": "Der induzierte Widerstand: Warum lange Flügel sparen",
+  "lede": "Wer fliegt, bezahlt für den Auftrieb selbst. Ein Teil des Luftwiderstands entsteht nicht durch Reibung, sondern weil das Flugzeug ständig Luft nach unten schieben muss. Wie hoch dieser Preis ausfällt, bestimmt vor allem eine Größe: die Spannweite.",
+  "numbers": [
+   {
+    "value": "≈ 85 t/s",
+    "label": "Luft lenkt ein 75-Tonnen-Jet mit 36 m Spannweite im Reiseflug rechnerisch nach unten ab"
+   },
+   {
+    "value": "≈ 42 %",
+    "label": "des gesamten Widerstands sind im Rechenbeispiel induziert"
+   },
+   {
+    "value": "−36 %",
+    "label": "induzierter Widerstand, wenn die Spannweite bei gleichem Gewicht von 36 auf 45 m wächst"
+   },
+   {
+    "value": "6,5 %",
+    "label": "weniger Kraftstoff durch Winglets an einem Jet vom Typ Boeing 707 (NASA-Flugversuche)"
+   }
+  ],
+  "parts": [
+   {
+    "heading": "Auftrieb ist nach unten geschobene Luft",
+    "text": "Ein Flugzeug von 75 Tonnen braucht rund 736 Kilonewton Auftrieb. Nach Newton muss es dafür der Luft jede Sekunde einen entsprechenden Impuls nach unten geben. Im idealen Fall wirkt der Flügel dabei auf einen Luftschlauch, dessen Durchmesser seiner Spannweite entspricht. In elf Kilometern Höhe und bei 230 Metern pro Sekunde strömen durch einen 36 Meter weiten Schlauch etwa 85 Tonnen Luft pro Sekunde. Diese Luft muss anschließend mit rund 8,6 Metern pro Sekunde absinken. Die Bewegungsenergie, die in ihr steckt, kommt aus den Triebwerken und ist verloren. Genau das spürt das Flugzeug als induzierten Widerstand."
+   },
+   {
+    "heading": "Viel Luft langsam statt wenig Luft schnell",
+    "text": "Impuls ist Masse mal Geschwindigkeit, Energie aber Masse mal Geschwindigkeit zum Quadrat, geteilt durch zwei. Es ist deshalb günstiger, viel Luft sanft zu bewegen als wenig Luft heftig. Mit 45 statt 36 Metern Spannweite erfasst der Flügel rund 134 Tonnen pro Sekunde, und 5,5 Meter pro Sekunde Abwärtsgeschwindigkeit genügen. Der induzierte Widerstand sinkt um 36 Prozent. Dieselbe Regel erklärt, warum moderne Triebwerke große Fans haben und Segelflugzeuge lange, schmale Flügel."
+   },
+   {
+    "heading": "Wo der Wirbel herkommt",
+    "text": "Unter dem Flügel herrscht höherer Druck als darüber. An der Flügelspitze kann die Luft außen herum nach oben strömen. Hinter dem Flugzeug rollt sich die Strömung deshalb zu zwei kräftigen Wirbeln auf, den Wirbelschleppen, vor denen nachfolgende Flugzeuge Abstand halten. Oft heißt es, die Wirbel verursachten den Widerstand. Genauer ist: Wirbel und Widerstand sind zwei Seiten desselben Vorgangs. Auch die Verteilung des Auftriebs zählt. Am günstigsten ist bei ebenem Flügel und fester Spannweite eine elliptische Verteilung, die nach außen sanft ausläuft. Abweichungen erfasst der Faktor e, der im Idealfall 1 beträgt und beim Rechteckflügel laut NASA etwa 0,7."
+   },
+   {
+    "heading": "Langsam fliegen ist teuer",
+    "text": "Reibungs- und Formwiderstand wachsen mit dem Quadrat der Geschwindigkeit, der induzierte Widerstand fällt mit ihrem Quadrat. Beim Langsamflug muss der Flügel jedes Kilogramm Luft stärker ablenken. In unserem Beispiel mit e = 0,8 sind es im Reiseflug 17 Kilonewton. Im Anflug mit 65 Tonnen und 70 Metern pro Sekunde in Bodennähe sind es etwa 42. Dazwischen liegt eine Geschwindigkeit mit dem geringsten Gesamtwiderstand. Dort sind im einfachen Modell beide Anteile genau gleich groß."
+   },
+   {
+    "heading": "Warum dann nicht 60 Meter?",
+    "text": "Längere Flügel haben einen größeren Hebel. Bei gleicher Last steigt das Biegemoment an der Flügelwurzel im Beispiel um 25 Prozent. Dafür braucht es mehr Material, und das Mehrgewicht verlangt wieder mehr Auftrieb. Erst leichte Faserverbundwerkstoffe verschieben dieses Optimum nach außen. Hinzu kommt der Flughafen: Die übliche Gate-Klasse der A320-Familie endet bei 36 Metern. Winglets sind ein Kompromiss, sie bringen einen Teil der Wirkung in die Höhe statt in die Breite. Die Boeing 777-9 klappt ihre Spitzen hoch und schrumpft am Boden von 71,6 auf 64,9 Meter. Denselben Weg prüft Airbus nun für den A320-Nachfolger."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Induzierter Widerstand",
+    "expr": "D_{i} = F_{A}^{2} / (q · π · b^{2} · e)",
+    "legend": "Fₐ: Auftrieb (im Reiseflug gleich dem Gewicht), q: Staudruck, b: Spannweite, e: Formfaktor. Die Flügelfläche kommt nicht vor, die Spannweite dafür im Quadrat."
+   },
+   {
+    "label": "Staudruck",
+    "expr": "q = ½ · ρ · v^{2}",
+    "legend": "ρ: Luftdichte (in 11 km Höhe etwa 0,365 kg/m³), v: Fluggeschwindigkeit; im Beispiel q ≈ 9.650 Pa"
+   },
+   {
+    "label": "Beiwert-Form",
+    "expr": "c_{Wi} = c_{A}^{2} / (π · Λ · e)   mit   Λ = b^{2} / S",
+    "legend": "c_A: Auftriebsbeiwert, Λ: Streckung, S: Flügelfläche; hohe Streckung bedeutet lang und schmal"
+   }
+  ],
+  "practice": {
+   "heading": "Die Sprühdrohne fliegt nach derselben Regel",
+   "text": "Auch ein Rotor erzeugt Schub, indem er Luft nach unten drückt. Eine 100 Kilogramm schwere Sprühdrohne mit vier Rotoren von 1,4 Metern Durchmesser braucht im Schwebeflug ideal etwa 7,9 Kilowatt. Wachsen die Rotoren um zehn Prozent, sinkt der Bedarf um rund neun Prozent, ohne dass sich Akku oder Motor ändern. Auf dem Acker ist der Abwind zugleich Werkzeug: Er drückt die Tropfen in den Bestand, kann sie aber auch am Rand aufwirbeln. Und am Axiallüfter vor dem Kühler gilt dasselbe Prinzip: Ein großes, langsames Rad bewegt die gleiche Luftmenge sparsamer und leiser als ein kleines, schnelles."
+  },
+  "takeaway": "Auftrieb kostet Energie, weil Luft nach unten beschleunigt wird. Billig wird es, wenn der Flügel viel Luft nur sanft ablenkt, und dafür zählt die Spannweite im Quadrat. Begrenzt wird sie am Ende von Festigkeit, Gewicht und der Breite des Gates.",
+  "sources": [
+   {
+    "label": "NASA: Induced Drag",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/induced-drag-coefficient"
+   },
+   {
+    "label": "NASA: Winglets",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets"
+   },
+   {
+    "label": "Leeham News (Faltflügel)",
+    "url": "https://leehamnews.com/2026/10/08/folding-wingtips-present-challenge-for-next-narrowbody-jets/"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "when": "Mi 16.12.",
+   "cat": "de",
+   "text": "Landtag von Sachsen-Anhalt stimmt über die Kündigung der Medienstaatsverträge ab."
+  },
+  {
+   "when": "Do 17.12.",
+   "cat": "markt",
+   "text": "Zinsentscheid der EZB um 14:15 Uhr, auch die Bank of England entscheidet; abends Zahlen des Speicherchip-Herstellers Micron."
+  },
+  {
+   "when": "Fr 18.12.",
+   "cat": "tech",
+   "text": "Ariane 6 soll um 1:36 Uhr MEZ den Wettersatelliten Metop-SG B1 aus Kourou starten."
+  },
+  {
+   "when": "So 20.12.",
+   "cat": "tech",
+   "text": "Frühester Termin für Starship-Flug 16, Startfenster ab 22 Uhr MEZ; Ausweichtermine 21. und 22. Dezember."
+  },
+  {
+   "when": "Mi 06.01.",
+   "cat": "tech",
+   "text": "Technikmesse CES in Las Vegas (bis 09.01.), am ersten Tag Premiere des Roboters Digit 5."
+  },
+  {
+   "when": "Fr 15.01.",
+   "cat": "agrar",
+   "text": "Grüne Woche in Berlin (bis 24.01.)."
+  },
+  {
+   "when": "Mi 20.01.",
+   "cat": "agrar",
+   "text": "LAMMA 2027 in Birmingham (bis 21.01.) mit den ausgezeichneten Innovationen."
+  }
+ ],
+ "find": {
+  "title": "Nach 35 Jahren wieder in der Luft",
+  "text": "Somali Airlines hat am 13. Dezember den Flugbetrieb wieder aufgenommen. Die staatliche Fluggesellschaft Somalias war vor 35 Jahren eingestellt worden. Damals war die Boeing 777 noch nicht einmal geflogen.",
+  "sources": [
+   {
+    "label": "Aviation Week",
+    "url": "https://aviationweek.com/aviation-daily/2026-12-15"
+   }
+  ]
+ }
+}
