@@ -1,0 +1,753 @@
+{
+ "schema": 2,
+ "date": "2026-12-17",
+ "edition": "Donnerstagsausgabe · Meldungen der letzten 24 Stunden",
+ "brief": [
+  {
+   "cat": "tech",
+   "text": "Apple bestellt bei Micron für 8,5 Mrd. Dollar Speicherchips aus US-Produktion; die Halbleiterwerte ziehen daraufhin die Wall Street nach oben."
+  },
+  {
+   "cat": "tech",
+   "text": "Der französische Tokamak WEST hat ein Fusionsplasma fast 39 Minuten gehalten, gestoppt hat ihn erst die Kühlung."
+  },
+  {
+   "cat": "tech",
+   "text": "Das US-Energieministerium sagt Fervo bis zu 4,8 Mrd. Dollar Kredit für ein Gigawatt Erdwärme in Utah zu, allerdings unter Bedingungen."
+  },
+  {
+   "cat": "tech",
+   "text": "Heute Nacht um 1:36 Uhr soll die Ariane 6 den europäischen Wettersatelliten MetOp-SG B1 starten."
+  },
+  {
+   "cat": "agrar",
+   "text": "Deutz-Fahr liefert die ersten von 70 baugleichen 6180 TTV an einen Lohnunternehmer in der Oberpfalz aus."
+  },
+  {
+   "cat": "markt",
+   "text": "Der DAX fällt um 1,27 Prozent unter 25.000 Punkte; heute um 14:15 Uhr dürfte die EZB den Einlagenzins auf 2,75 Prozent anheben."
+  },
+  {
+   "cat": "welt",
+   "text": "Mehrere Tankerangriffe am Golf treiben den Ölpreis um 3,6 Prozent, während Russland und die Ukraine 3.404 Gefangene austauschen."
+  },
+  {
+   "cat": "de",
+   "text": "Der Landtag von Sachsen-Anhalt stimmt mit 43 zu 39 Stimmen dafür, die Medienstaatsverträge zu kündigen."
+  }
+ ],
+ "markets": {
+  "asOf": "Schlusskurse Mittwoch, 16.12.2026 (Brent: Settlement); Bitcoin Stand 17.12., 1 Uhr MEZ",
+  "quotes": [
+   {
+    "name": "DAX",
+    "value": "24.823,37",
+    "chg": -1.27,
+    "sub": "MDAX −0,98 % auf 29.778,89"
+   },
+   {
+    "name": "S&P 500",
+    "value": "6.974,08",
+    "chg": 1.17,
+    "sub": "seit Wochenbeginn −1,3 %"
+   },
+   {
+    "name": "Nasdaq Comp.",
+    "value": "23.448,50",
+    "chg": 1.48,
+    "sub": "seit Wochenbeginn −0,6 %"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "47.916,42",
+    "chg": 0.43,
+    "sub": "seit Wochenbeginn −2,2 %"
+   },
+   {
+    "name": "Brent",
+    "value": "86,18 $",
+    "chg": 3.62,
+    "sub": "größter Tagesgewinn seit 5. November"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "ca. 44.040 $",
+    "chg": -0.6,
+    "sub": "zwischenzeitlich unter 43.000 $"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": [
+      "Chips",
+      "Smartphones"
+     ],
+     "title": "Apple holt sich Modem-Speicher für 8,5 Milliarden Dollar aus Virginia",
+     "text": "Apple und Micron haben einen Liefervertrag über 8,5 Mrd. Dollar geschlossen. Micron fertigt dafür ab 2028 im Werk Manassas in Virginia LPDDR5X-Speicher, der in Apples eigenen 5G-Modems arbeiten soll. Es wird das erste US-Werk für diesen Speichertyp. Micron steckt mindestens eine weitere Milliarde Dollar in den Standort.",
+     "how": "LPDDR5X ist besonders sparsamer Arbeitsspeicher. Jedes Bit sitzt als winzige Ladung in einem Kondensator und muss ständig aufgefrischt werden. Niedrige Spannungen und tiefe Ruhezustände senken den Verbrauch. Beide Firmen entwerfen den Baustein gemeinsam, damit er genau zum Modem passt.",
+     "why": "Speicher ist durch den KI-Boom begehrt. Apple sichert sich die Menge über Jahre und senkt zugleich die Abhängigkeit von Fabriken in Asien.",
+     "sources": [
+      {
+       "label": "MacRumors",
+       "url": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/"
+      },
+      {
+       "label": "Eurasia Business News",
+       "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Kernfusion",
+      "Werkstoffe"
+     ],
+     "title": "WEST hält ein Plasma 38 Minuten und 42 Sekunden",
+     "text": "Der Tokamak WEST im südfranzösischen Cadarache hat am 10. Dezember einen Dauerrekord aufgestellt. Das Plasma war im Kern rund 40 Millionen Grad heiß. Insgesamt flossen 4,6 Gigajoule hinein, laut Betreiber CEA ebenfalls ein Weltrekord. Das entspricht im Mittel rund zwei Megawatt. Beendet wurde der Versuch, weil die Kühlung an ihre Grenze kam.",
+     "how": "Ein Magnetfeld hält das Plasma von der Wand fern. Am Boden der Kammer sitzt der Divertor, der Wärme und Teilchen abführt. Er besteht aus Wolfram auf einer Kupferlegierung, durch die Wasser strömt. Lösen sich Wolframatome und gelangen in den Kern, strahlen sie Energie ab und kühlen das Plasma aus.",
+     "why": "Auch der Großreaktor ITER setzt auf Wolfram. WEST zeigt, dass Dauerbetrieb vor allem eine Frage von Kühlung und Verschleiß ist. Strom liefert die Anlage nicht, sie ist ein reiner Versuchsträger.",
+     "single": true,
+     "sources": [
+      {
+       "label": "L’Énergeek",
+       "url": "https://lenergeek.com/2026/12/15/fusion-nucleaire-west-tungstene-refroidissement-iter"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Energie",
+      "Geothermie"
+     ],
+     "title": "4,8 Milliarden Dollar für Strom aus heißem Gestein",
+     "text": "Das US-Energieministerium hat Fervo Energy einen Kredit von bis zu 4,8 Mrd. Dollar in Aussicht gestellt. Damit soll das Erdwärmekraftwerk Cape Station in Utah um ein Gigawatt wachsen. Seit Ende September liefert es rund 33 Megawatt. Google hat bereits 396 Megawatt gebucht und kann weitere 600 dazunehmen. Die Zusage ist an eine Prüfung und endgültige Verträge geknüpft.",
+     "how": "Klassische Geothermie braucht natürliche Heißwasservorkommen. Fervo bohrt dagegen in trockenes, heißes Gestein, bricht es mit Wasserdruck auf und lässt Wasser durch die Risse kreisen. Eine Bohrung erreichte in 21 Tagen fast sechs Kilometer Tiefe und rund 238 Grad heißes Gestein.",
+     "why": "Erdwärme liefert Tag und Nacht Strom und passt damit zu Rechenzentren. Wie viel Strom sich aus 238 Grad überhaupt gewinnen lässt, erklärt der heutige Wissensbeitrag.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Deseret News",
+       "url": "https://www.deseret.com/environment/2026/12/16/fervos-geothermal-cape-station-plant-receives-loan/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Raumfahrt",
+      "Wetter"
+     ],
+     "title": "Ariane 6 vor dem Start: Europas erster Satellit für Eiswolken",
+     "text": "In der Nacht zu Freitag soll die Ariane 6 um 1:36 Uhr MEZ in Kourou abheben. An Bord ist der Wettersatellit MetOp-SG B1, gebaut unter Führung von Airbus in Friedrichshafen. Die Rakete fliegt in der Version mit zwei Feststoffboostern. Ausgesetzt werden soll der Satellit um 2:41 Uhr. Der Betreiber EUMETSAT nennt das Datum vorläufig.",
+     "how": "Der Satellit kreist auf einer sonnensynchronen Bahn über die Pole und überquert jeden Ort stets zur gleichen Ortszeit. Neu sind ein Eiswolken- und ein Mikrowellen-Bildsensor. Mikrowellen dringen durch Wolken, deshalb lassen sich Niederschlag und Eisgehalt messen. Ein Radar bestimmt zudem den Wind über dem Meer aus der Rauigkeit der Wellen.",
+     "why": "Solche Messwerte sind Grundlage der Vorhersage für die kommenden Tage, auch für Erntefenster. Zwei Drittel des Satellitentreibstoffs sind für einen kontrollierten Absturz am Lebensende reserviert.",
+     "sources": [
+      {
+       "label": "Cosmic Herald",
+       "url": "https://cosmicherald.com/article/metop-sg-b1-ariane-6-launch-weather-satellite-december-2026"
+      },
+      {
+       "label": "Arianespace",
+       "url": "https://www.arianespace.com/news/mission-va272-discover-the-launch-kit/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Wasserstoff",
+      "Stahl"
+     ],
+     "title": "Salzgitter: Der Ofen für grünen Stahl steht, der Wasserstoff fehlt",
+     "text": "Die Salzgitter AG will im Herbst 2027 den ersten Stahl über ihre neue, 2,7 Mrd. Euro teure Anlage herstellen. Sie kann bis zu 150.000 Tonnen Wasserstoff im Jahr verarbeiten. Aus dem eigenen 100-Megawatt-Elektrolyseur kommen nur rund 9.000 Tonnen. Fest vertraglich gesichert ist bisher eine größere Lieferung: 10.000 Tonnen jährlich von EWE ab 2030, ebenfalls unter Bedingungen. Die nötige Pipeline soll erst Ende 2029 Gas führen.",
+     "how": "Im Hochofen entzieht Kohlenstoff dem Erz den Sauerstoff, dabei entsteht CO₂. Bei der Direktreduktion übernimmt das ein Gas, im Idealfall Wasserstoff, und übrig bleibt Wasserdampf. Das Ergebnis ist fester Eisenschwamm. Ein Elektrolichtbogenofen schmilzt ihn zusammen mit Schrott.",
+     "why": "Grüner Wasserstoff kostet laut Bericht 6 bis 7 Euro pro Kilogramm, grauer 3 bis 4,50 Euro. Vom geplanten Kernnetz mit 9.040 Kilometern sind erst 537 in Betrieb. Davon hängt ab, wann emissionsarmer Stahl auch für Landmaschinen verfügbar wird.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ingenieur.de",
+       "url": "https://www.ingenieur.de/gruner-stahl-aus-salzgitter-dem-27-mrd-projekt-fehlt-der-wasserstoff-7d0f7f67-f120-441e-812d-436598057da0/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Robotik",
+      "KI"
+     ],
+     "title": "Ein gemeinsamer Standard, damit KI-Agenten Maschinen steuern können",
+     "text": "Arm, Anthropic und das Forschungsinstitut HHMI Janelia erweitern den „Model Hardware Standard“ vom Labor auf Robotik und Industrie. Universal Robots hat bereits KI-Agenten gezeigt, die Roboterprogramme schreiben. Infineon unterstützt den Standard auf seinen Chips, AWS baut ihn in seine Agentensoftware ein. Er soll quelloffen werden, ein Termin fehlt.",
+     "how": "Jedes Gerät beschreibt in einheitlicher Form, was es kann. Ein KI-Agent findet es im Netz und fragt eine Aktion an. Ausführen darf er sie nicht selbst: Der Betreiber legt die Rechte fest, und das Gerät setzt seine Sicherheitsgrenzen eigenständig durch.",
+     "why": "Die Idee erinnert an ISOBUS in der Landtechnik: eine Sprache für Geräte vieler Hersteller. Entscheidend wird die Trennung zwischen Anfragen und Dürfen. Einzelheiten zur Sicherheit sollen erst im ersten Halbjahr 2027 folgen.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Interesting Engineering",
+       "url": "https://interestingengineering.com/ai-robotics/model-hardware-standard-robotics"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Batterien",
+      "E-Mobilität"
+     ],
+     "title": "CATL-Patente zeigen, woran Feststoffakkus noch hängen",
+     "text": "Sieben neue Patentanmeldungen des Batterieherstellers CATL geben Einblick in die Entwicklung von Feststoffzellen mit Sulfid-Elektrolyt. Ziel sind rund 500 Wattstunden pro Kilogramm. Derzeit laufen Versuchszellen mit 20 Amperestunden. Kleinserien sind für 2027 geplant, eine breitere Vermarktung um 2030.",
+     "how": "Feste Stoffe benetzen einander nicht wie eine Flüssigkeit. Deshalb zählt der Kontakt zwischen den Körnern: CATL kombiniert Kathodenpartikel, die mindestens anderthalbmal so groß sind wie die des Elektrolyten, mit einer doppelten Schutzschicht. Fasern verstärken die dünne Trennschicht wie Stahl im Beton. Eine eingebaute Messelektrode überwacht Spannung und Innenwiderstand.",
+     "why": "Die Patente betreffen Risse, Kontaktverlust und Kurzschlüsse, also genau die bekannten Schwachstellen. Eine Anmeldung ist aber noch kein Serienprodukt.",
+     "single": true,
+     "sources": [
+      {
+       "label": "CarNewsChina",
+       "url": "https://carnewschina.com/2026/12/16/catl-unveils-seven-solid-state-battery-patents-targeting-key-cell-design-problems"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rechenzentren",
+      "Stromnetz"
+     ],
+     "title": "Größter US-Netzbetreiber könnte Rechenzentren im Sommer abschalten",
+     "text": "PJM versorgt 65 Millionen Menschen zwischen der Atlantikküste und Illinois. Der Betreiber warnt nun, er müsse an den heißesten Tagen des nächsten Sommers womöglich Rechenzentren vom Netz nehmen. Sonst drohten rollierende Abschaltungen im Raum Washington. Die nötige Befugnis hat PJM vorübergehend, genutzt wurde sie noch nie.",
+     "how": "Erzeugung und Verbrauch müssen in jedem Moment gleich groß sein. Reicht der Zukauf von Notstrom nicht, bleibt nur weniger Last. Rechenzentren eignen sich dafür, weil sie meist eigene Dieselgeneratoren besitzen.",
+     "why": "Der Strombedarf der KI wächst schneller als Leitungen und Kraftwerke. Abschaltbare Großverbraucher könnten zur Bedingung für neue Anschlüsse werden.",
+     "sources": [
+      {
+       "label": "AP/ABC News",
+       "url": "https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {
+      "label": "KI & Chips",
+      "text": "Google bietet mit Gemini Decision 2 ein Modell für schnelle Entscheidungen an, das laut Bericht in 120 Millisekunden antwortet. STMicroelectronics hat mit Amazons Cloudsparte AWS einen Vertrag über optische Chips geschlossen.",
+      "sources": [
+       {
+        "label": "AI eNews",
+        "url": "https://aienews.org/digest/2026-12-16/"
+       },
+       {
+        "label": "ARIVA/dpa-AFX",
+        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243885"
+       }
+      ]
+     },
+     {
+      "label": "Luft- & Raumfahrt",
+      "text": "GE Aerospace baut in Ohio für knapp 350 Mio. Dollar ein Werk für Antriebe von Kampfjets und Drohnen, Betriebsbeginn Anfang der 2030er-Jahre. Für die neue Dichtung des GE9X der Boeing 777X hat GE mehr als 200 Beschäftigte umgesetzt. SpaceX plante für heute 5:16 Uhr MEZ den achten Start für das Datennetz der US Space Force; ein Ergebnis lag bei Redaktionsschluss nicht vor.",
+      "sources": [
+       {
+        "label": "Defense News/Reuters",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/"
+       },
+       {
+        "label": "Leeham News",
+        "url": "https://leehamnews.com/2026/12/16/industry-holds-breath-on-boeings-777x-certification-timeline/"
+       },
+       {
+        "label": "Spaceflight Now",
+        "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": [
+      "Deutz-Fahr",
+      "Großauftrag"
+     ],
+     "title": "70 gleiche Traktoren: Deutz-Fahr beliefert Köhl Harvest",
+     "text": "Deutz-Fahr übergibt die erste Tranche von 70 Traktoren des Typs 6180 TTV an das Lohnunternehmen Köhl Harvest aus Deining in der Oberpfalz. Alle Maschinen kommen aus dem Werk Lauingen, abgewickelt hat den Auftrag der Händler Dorn Landtechnik. Deutschland-Geschäftsführer Alessandro Sapio spricht von einem außergewöhnlichen Vertrauensbeweis. Einen Lieferplan nennt der Bericht nicht.",
+     "how": "Der 6180 TTV hat einen Sechszylinder und ein stufenloses Getriebe. Solche Getriebe teilen die Leistung auf: Ein Teil läuft mechanisch mit hohem Wirkungsgrad, der andere hydrostatisch und damit frei regelbar. So bleibt der Motor im sparsamen Bereich, während sich das Tempo stufenlos ändert.",
+     "why": "Eine einheitliche Flotte vereinfacht Ersatzteile, Wartung und Einarbeitung. Für die Wettbewerber ist das ein Signal, dass große Lohnunternehmer auch außerhalb der stärksten Marken in dieser Größenordnung kaufen.",
+     "single": true,
+     "sources": [
+      {
+       "label": "top agrar",
+       "url": "https://www.topagrar.com/technik/news/grossauftrag-deutz-fahr-ubergibt-70-traktoren-an-kohl-harvest-20032286.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Grimme",
+      "Rübenernte"
+     ],
+     "title": "Grimme überarbeitet den Rexor für 2027",
+     "text": "Die selbstfahrenden Rübenroder der Baureihe Rexor bekommen zur Saison 2027 eine neue Lenkeinheit, die mit weniger Lenkradumdrehungen auskommt. Auf dem Feld sind nun bis zu 18 km/h möglich. Zusätzliche Kameras beobachten den Rübenfluss, zwei 13,3-Zoll-Terminals zeigen ihn auch in Live-Zeitlupe. Für den zweiachsigen Rexor 6200 gibt es auf Wunsch eine weitere Hydraulikpumpe.",
+     "how": "Ein neuer Sensor misst den Ölstand und berücksichtigt dabei Temperatur und Betriebszustand. Das ist nötig, weil sich Öl beim Erwärmen ausdehnt und ausgefahrene Zylinder Öl aus dem Tank ziehen. So warnt er nur bei echtem Mangel. Der Assistent „myGrimme GPT“ beantwortet Fragen auf Basis der Betriebsanleitungen.",
+     "why": "KI hilft hier zunächst dem Fahrer und regelt nicht die Maschine. Das senkt die Hürde für Saisonkräfte. Zahlen zu Durchsatz oder Verlusten nennt der Bericht nicht.",
+     "single": true,
+     "note": "Herstellerangaben, Meldung vom 12.12.",
+     "sources": [
+      {
+       "label": "profi",
+       "url": "https://www.profi.de/aktuell/neuheiten/grimme-rexor-2027-wenn-kunstliche-intelligenz-die-zuckerrubenernte-beschleunigt-20032126.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Gülletechnik",
+      "Insolvenz"
+     ],
+     "title": "Vredo: Käufer in Sicht, zwei Hürden bleiben",
+     "text": "Für den insolventen niederländischen Hersteller von Gülle-Selbstfahrern gibt es laut Insolvenzverwalter einen möglichen Käufer aus der Agrarbranche. Der Name ist nicht bekannt. Unterschrieben ist noch nichts: Lieferanten müssen trotz ihrer Verluste weiter liefern, und der Eigentümer des Werksgeländes muss zustimmen. Der Verwalter hofft auf eine baldige Einigung.",
+     "why": "Der Plan sieht vor, die Produktion in Dodewaard und die Belegschaft zu erhalten. Für Kunden geht es um Ersatzteile und Service. Der Fall zeigt auch, wie schwer es spezialisierte Hersteller in der Absatzflaute haben. Erst im November 2025 hatte der Investor Apicem die Firma übernommen.",
+     "single": true,
+     "sources": [
+      {
+       "label": "profi",
+       "url": "https://www.profi.de/aktuell/aktuelle-meldungen/kaufer-in-sicht-vredo-steht-nach-der-insolvenz-vor-dem-neustart-a-20032174.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Transporttechnik",
+      "Kröger"
+     ],
+     "title": "Kröger baut einen Schwerlast-Kippsattel für Lkw und Traktor",
+     "text": "Der neue SHP 32 ergänzt die Terraliner-Reihe. Er darf 32 Tonnen wiegen, trägt in der Grundausstattung rund 24 Tonnen und fasst etwa 18 Kubikmeter. Das Fahrwerk ist für 80 km/h ausgelegt. Gezogen wird er von einer Sattelzugmaschine oder, mit Dolly-Achse, von einem Traktor.",
+     "how": "Die Mulde hat ein halbrundes Profil aus sechs Millimeter starkem, verschleißfestem Hardox-Stahl. Die Rundung verteilt die Last gleichmäßiger und lässt Schüttgut besser rutschen als eine Kastenform. Kippen kann der Fahrer erst, wenn die Heckklappe offen ist. Die Hinterachse wird zwangsgelenkt, damit die Reifen in Kurven weniger radieren.",
+     "why": "Nach dem AgriTruck von Krone ist das ein weiteres Zeichen, wie Straßentransport und Landtechnik zusammenwachsen.",
+     "single": true,
+     "note": "Herstellerangaben",
+     "sources": [
+      {
+       "label": "profi",
+       "url": "https://www.profi.de/aktuell/neuheiten/kroger-erweitert-das-terraliner-programm-um-den-schwerlast-kippsattel-shp-32-20032279.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Messe",
+      "DLG"
+     ],
+     "title": "Agritechnica 2027 öffnet die Ausstelleranmeldung",
+     "text": "Die DLG hat die Anmeldung für die nächste Agritechnica gestartet. Sie läuft vom 14. bis 20. November 2027 in Hannover unter dem Motto „Connecting Agricultural Intelligence“. Das Digital Farm Center kehrt zurück, mit Schwerpunkten auf Autonomie und Robotik, auf KI und Daten sowie auf Effizienz und Wirtschaftlichkeit. Neu sind ein Start-up-Bereich und ein internationales Händlerzentrum.",
+     "why": "Autonomie und Vernetzung rücken vom Randthema in den Mittelpunkt der Leitmesse. Auch Elektro-, Hybrid-, Biokraftstoff- und Wasserstoffantriebe stehen auf dem Programm.",
+     "single": true,
+     "sources": [
+      {
+       "label": "top agrar",
+       "url": "https://topagrar.com/technik/news/agritechnica-2027-beschaftigt-sich-mit-ki-robotik-und-vernetzter-landwirtschaft-20032301.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Feldrobotik"
+     ],
+     "title": "Agrar-Robotik kurz notiert",
+     "points": [
+      "Burro hat 30 Mio. Dollar eingesammelt und will Anfang 2027 in Pennsylvania ein Werk für seine autonomen Transportkarren eröffnen.",
+      "Saga Robotics zählt Früchte jetzt per KI und plant für 2027 ein Gerät, das Raubmilben gegen Schädlinge ausbringt.",
+      "Jacto aus Brasilien hat von der Luftwaffe die Freigabe für ein System erhalten, das den Verkehr von Agrardrohnen koordiniert."
+     ],
+     "why": "Das Geld fließt derzeit vor allem in Maschinen mit eng umrissener Aufgabe, nicht in den universellen Feldroboter.",
+     "note": "Zusammenfassung eines Branchendienstes",
+     "single": true,
+     "sources": [
+      {
+       "label": "AgriBot News",
+       "url": "https://agribotnews.com/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {
+      "label": "John Deere",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "CNH · Case IH · New Holland · STEYR",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "AGCO · Fendt · Massey Ferguson · Valtra",
+      "text": "Die AGCO-Stiftung startet mit dem europäischen Junglandwirteverband CEJA ein dreijähriges Pilotprojekt zu psychischer Gesundheit in der Landwirtschaft. Neue Maschinen wurden nicht gemeldet.",
+      "sources": [
+       {
+        "label": "AGCO",
+        "url": "https://news.agcocorp.com/news"
+       }
+      ]
+     },
+     {
+      "label": "Kubota",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Krone",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "SDF/Deutz-Fahr",
+      "text": "Großauftrag über 70 Traktoren aus Lauingen (siehe oben).",
+      "sources": [
+       {
+        "label": "top agrar",
+        "url": "https://www.topagrar.com/technik/news/grossauftrag-deutz-fahr-ubergibt-70-traktoren-an-kohl-harvest-20032286.html"
+       }
+      ]
+     },
+     {
+      "label": "Grimme",
+      "text": "Rexor mit neuer Lenkung, mehr Kameras und KI-Assistent (siehe oben).",
+      "sources": [
+       {
+        "label": "profi",
+        "url": "https://www.profi.de/aktuell/neuheiten/grimme-rexor-2027-wenn-kunstliche-intelligenz-die-zuckerrubenernte-beschleunigt-20032126.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": [
+      "Notenbank",
+      "Zinsen"
+     ],
+     "title": "EZB heute: Dritte Zinserhöhung des Jahres erwartet",
+     "text": "Um 14:15 Uhr gibt die Europäische Zentralbank ihre Entscheidung bekannt. Alle 71 von Reuters befragten Ökonomen rechnen mit einem Schritt um 0,25 Punkte auf 2,75 Prozent beim Einlagenzins. 46 sehen darin den Höhepunkt, 25 erwarten Anfang 2027 einen weiteren. Die Inflation im Euroraum lag im November bei 3,7 Prozent.",
+     "why": "Höhere Zinsen verteuern Finanzierungen, auch für Maschinenkäufe. Wichtiger als der Schritt selbst dürfte Christine Lagardes Ausblick sein. Sie gibt ihr Amt am 7. Februar vorzeitig ab.",
+     "sources": [
+      {
+       "label": "cash-online",
+       "url": "https://www.cash-online.de/a/dritte-ezb-zinserhoehung-erwartet-fuer-46-von-71-oekonomen-ist-dann-schluss-733260/"
+      },
+      {
+       "label": "news.de",
+       "url": "https://www.news.de/panorama/860278543/17-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-17-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Börse",
+      "DAX"
+     ],
+     "title": "DAX fällt unter 25.000 Punkte",
+     "text": "Der DAX verlor 1,27 Prozent auf 24.823 Punkte. Vom Plus des Jahres 2026, das im November noch über zehn Prozent lag, sind rund 1,4 Prozent übrig. Es belasteten Zinssorgen, schwache Einkaufsmanagerdaten und Zweifel an den hohen KI-Investitionen. Rheinmetall war mit minus 5,2 Prozent Schlusslicht, Infineon mit plus 1,2 Prozent Spitzenreiter.",
+     "sources": [
+      {
+       "label": "ARIVA/dpa-AFX",
+       "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243885"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Börse",
+      "Tech-Konzerne"
+     ],
+     "title": "Chipwerte drehen die Stimmung in New York",
+     "text": "Der S&P 500 stieg um 1,17 Prozent, der Nasdaq Composite um 1,48 Prozent. Micron gewann nach dem Apple-Vertrag 7,9 Prozent, auch Nvidia, Intel und Broadcom legten zu. Fluggesellschaften litten unter dem höheren Ölpreis. Die Rendite zehnjähriger US-Staatsanleihen stieg auf 4,9 Prozent.",
+     "why": "Auf Wochensicht liegen alle drei großen Indizes weiter im Minus. Heute Abend stehen die Quartalszahlen von Micron an und damit der nächste Test.",
+     "sources": [
+      {
+       "label": "AP/Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+      },
+      {
+       "label": "Eurasia Business News",
+       "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Öl"
+     ],
+     "title": "Öl springt vom Viermonatstief um 3,6 Prozent nach oben",
+     "text": "Brent schloss bei 86,18 Dollar, die US-Sorte WTI bei 78,34 Dollar. Auslöser waren neue Angriffe auf Tanker und ein überraschender Rückgang der US-Lagerbestände. Laut US-Energiebehörde sanken sie um 2,1 Millionen auf 422,5 Millionen Barrel.",
+     "why": "Am Dienstag hatten noch Nachfragesorgen den Preis gedrückt. Die Lage auf See kann die Richtung binnen Stunden ändern, und damit auch den Dieselpreis.",
+     "sources": [
+      {
+       "label": "Eurasia Business News",
+       "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+      },
+      {
+       "label": "Gulf News",
+       "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Maschinenbau",
+      "VDMA"
+     ],
+     "title": "Maschinenbau: Mehr Aufträge, aber investiert wird im Ausland",
+     "text": "Zur Einordnung der schwachen Konjunkturdaten lohnt ein Blick auf die VDMA-Jahresbilanz vom 7. Dezember. Die Aufträge lagen von Januar bis Oktober real fünf Prozent im Plus. Die Produktion sinkt 2026 trotzdem um zwei Prozent, das vierte Minusjahr in Folge. Für 2027 erwartet der Verband plus drei Prozent.",
+     "why": "Knapp 65 Prozent der befragten Firmen wollen außerhalb Europas mehr investieren, aber nur rund 20 Prozent zusätzliche Kapazität in Deutschland aufbauen. China dürfte 2026 erstmals mehr Maschinen nach Deutschland liefern als umgekehrt.",
+     "note": "Nachtrag, Stand 07.12.",
+     "sources": [
+      {
+       "label": "ingenieur.de",
+       "url": "https://www.ingenieur.de/5-mehr-auftrage-nach-vier-jahren-krise-worauf-maschinenbauer-jetzt-setzen-98c825a3-bec9-4747-99f5-bd1dbaaf8670/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": [
+      "Nahost",
+      "Schifffahrt"
+     ],
+     "title": "Mehrere Tanker am Golf angegriffen",
+     "text": "In der Straße von Hormus sind laut Irans Revolutionsgarden vier Öltanker von Explosionen getroffen worden, zwei davon durch Minen. Vor dem irakischen Basra trafen Drohnen zwei weitere Schiffe. Die britische Meldestelle UKMTO berichtet zudem von einem Treffer vor Saudi-Arabien und einem versenkten Tanker vor Dschibuti mit mehreren Opfern. Irans Präsident Peseschkian zeigt sich offen für Gespräche mit Washington, will sich aber nicht beugen.",
+     "why": "Durch die Meerenge läuft ein großer Teil des weltweiten Ölhandels. Die Angaben der Revolutionsgarden sind nicht unabhängig bestätigt.",
+     "sources": [
+      {
+       "label": "Gulf News",
+       "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Ukraine",
+      "Russland"
+     ],
+     "title": "3.404 Kriegsgefangene kehren heim",
+     "text": "Der bisher größte Gefangenenaustausch des Krieges wurde am Mittwoch fortgesetzt. US-Vermittler Jared Kushner schrieb, 3.404 Gefangene kehrten nach Hause zurück. Bis Jahresende wollen beide Seiten laut russischen und belarussischen Staatsmedien je 700 weitere Soldaten freilassen. Die Angriffe gingen dennoch weiter: In der Nacht zu Mittwoch starben in der Ukraine elf Menschen, sieben davon in Kyjiw.",
+     "sources": [
+      {
+       "label": "onvista/Reuters",
+       "url": "https://www.onvista.de/news/2026/12-16-ukraine-und-russland-tauschen-unter-us-aufsicht-tausende-gefangene-aus-0-20-26593189"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Außerdem"
+     ],
+     "title": "Außerdem",
+     "points": [
+      "Brüssel: Präsident Selenskyj trifft heute EU-Ratspräsident Costa und Kommissionschefin von der Leyen.",
+      "Verbrenner-Regeln: Das Parlament hat seine Position, die EU-Staaten brauchen noch eine gemeinsame Linie. Ob es am Mittwoch eine Einigung gab, ließ sich bis Redaktionsschluss nicht bestätigen."
+     ],
+     "sources": [
+      {
+       "label": "news.de",
+       "url": "https://www.news.de/panorama/860278543/17-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-17-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+      },
+      {
+       "label": "GIGA",
+       "url": "https://www.giga.de/tech/verbrenner-aus-die-eu-schmeisst-hin--01M9X122H2H29TH5EFVMQCA7MB"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": [
+      "Sachsen-Anhalt",
+      "Medien"
+     ],
+     "title": "Landtag stimmt für den Ausstieg aus den Medienstaatsverträgen",
+     "text": "Mit 43 zu 39 Stimmen hat der Landtag in Magdeburg die Landesregierung beauftragt, die Kündigung der Medien- und Rundfunkstaatsverträge vorzubereiten. AfD und BSW stimmten gemeinsam dafür. Wirksam werden soll der Ausstieg Ende 2029.",
+     "why": "Die förmliche Kündigung steht noch aus, davor liegt eine vierwöchige Informationsfrist. Ob im Land danach der Rundfunkbeitrag von 18,36 Euro im Monat entfiele, ist rechtlich umstritten.",
+     "sources": [
+      {
+       "label": "Digital Fernsehen",
+       "url": "https://www.digitalfernsehen.de/news/medien-news/politik/landtag-in-sachsen-anhalt-stimmt-fuer-kuendigung-von-medien-und-rundfunkstaatsvertraegen-1193314"
+      },
+      {
+       "label": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-afd-abstimmung-medien-staatsvertraege-100.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Bundestag",
+      "Justiz"
+     ],
+     "title": "Heute: Mieterschutz im Bundestag, Urteil im Scheuer-Prozess",
+     "text": "Der Bundestag stimmt über strengere Regeln für möblierte Wohnungen, Kurzzeitverträge und Indexmieten ab. Mieter sollen eine ordentliche Kündigung wegen Rückständen abwenden können, wenn sie binnen zwei Monaten zahlen. Am Landgericht Berlin wird das Urteil gegen den früheren Verkehrsminister Andreas Scheuer und seinen Ex-Staatssekretär Gerhard Schulz erwartet. Es geht um den Vorwurf der Falschaussage im Untersuchungsausschuss zur Pkw-Maut.",
+     "single": true,
+     "sources": [
+      {
+       "label": "news.de",
+       "url": "https://www.news.de/panorama/860278543/17-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-17-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Bundesregierung",
+      "Energie"
+     ],
+     "title": "Kabinett befasst sich mit Kraft-Wärme-Kopplung",
+     "text": "Das Bundeskabinett hat am Mittwoch über eine Änderung des Kraft-Wärme-Kopplungsgesetzes und über Eckpunkte für ein Investitionsschutzgesetz im privaten Wohnungsbau beraten. Ohne Aussprache beschlossen wurde unter anderem eine Verordnung über Höchstpreise für Kraftstoffe. Einzelheiten nennt die Übersicht der Regierung nicht.",
+     "why": "Kraft-Wärme-Kopplung nutzt die Abwärme, die jedes Wärmekraftwerk zwangsläufig abgibt. Warum das so ist, steht gleich im nächsten Abschnitt.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Bundesregierung",
+       "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinettssitzungen/bundeskabinett-ergebnisse-2466770"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": [
+   "Thermodynamik",
+   "Energietechnik"
+  ],
+  "title": "Der Carnot-Wirkungsgrad: Warum Wärme nie ganz zu Arbeit wird",
+  "lede": "Ein Elektromotor kann über 95 Prozent der Energie nutzen, ein Dieselmotor nicht einmal die Hälfte. Das ist kein Versagen der Ingenieure. Für jede Maschine, die aus Wärme Arbeit macht, setzt die Natur eine Obergrenze, und sie hängt nur von zwei Temperaturen ab.",
+  "numbers": [
+   {
+    "value": "41,6 %",
+    "label": "Carnot-Grenze für 238 °C heißes Gestein bei 25 °C Umgebung"
+   },
+   {
+    "value": "≈ 24 %",
+    "label": "realistischer Richtwert für dasselbe Temperaturpaar bei maximaler Leistung"
+   },
+   {
+    "value": "58 kW",
+    "label": "Abwärme, die von 100 kW Wärme bei 238 °C mindestens übrig bleibt"
+   }
+  ],
+  "parts": [
+   {
+    "heading": "Das Wasserrad der Wärme",
+    "text": "Der französische Ingenieur Sadi Carnot fragte 1824, wie viel Arbeit eine Dampfmaschine höchstens leisten kann. Die besten schafften damals etwa drei Prozent. Als Bild hilft ein Wasserrad: Wasser leistet nur Arbeit, wenn es von oben nach unten fällt. Wärme leistet nur Arbeit, wenn sie von heiß nach kalt fließt. Eine heiße Quelle allein genügt also nicht, es braucht immer auch eine kalte Seite. Das Bild hat eine Grenze: Das Wasser kommt unten vollständig an, von der Wärme wird unterwegs ein Teil zu Arbeit."
+   },
+   {
+    "heading": "Warum immer etwas übrig bleibt",
+    "text": "Der Grund heißt Entropie. Sie ist ein Maß dafür, wie stark Energie verteilt ist, und in der Summe nimmt sie nie ab. Fließen 100 Kilowatt Wärme bei 238 Grad Celsius in eine Maschine, bringen sie eine bestimmte Menge Entropie mit: Leistung geteilt durch absolute Temperatur, hier 100 geteilt durch 511 Kelvin. Arbeit trägt keine Entropie. Die Maschine muss sie also mit Abwärme wieder loswerden. Bei 25 Grad Umgebung sind dafür mindestens 58 Kilowatt nötig. Höchstens 42 Kilowatt bleiben als Arbeit, auch bei einer perfekten Maschine ohne jede Reibung."
+   },
+   {
+    "heading": "Perfekt heißt unendlich langsam",
+    "text": "Die Carnot-Grenze gilt nur, wenn jeder Schritt umkehrbar abläuft. Wärme dürfte dann nur ohne Temperaturunterschied übergehen, und das dauert unendlich lange. Die Leistung wäre null. Echte Maschinen brauchen an den Wärmetauschern ein Gefälle und verschenken dort einen Teil. Verlangt man die größte Leistung statt des besten Wirkungsgrads, liefert ein vereinfachtes Modell eine zweite Formel mit einer Wurzel. Für unser Beispiel ergibt sie knapp 24 Prozent. Reale Geothermiekraftwerke liegen häufig noch darunter, weil Pumpen und Kühlung Strom brauchen und das Wasser beim Abkühlen immer weniger hergibt."
+   },
+   {
+    "heading": "Heißer oder kälter?",
+    "text": "Zwei Stellschrauben gibt es. Wird das Gestein um 50 Grad heißer, steigt die Grenze von 41,6 auf 46,8 Prozent. Wird die kalte Seite um nur 20 Grad kälter, steigt sie schon auf 45,6 Prozent. Pro Grad wirkt die kalte Seite stärker. Deshalb liefern Kraftwerke im Winter mehr Strom als an heißen Sommertagen und stehen gern an Flüssen. Weil man die Umgebung aber nicht wählen kann, treiben Ingenieure meist die obere Temperatur nach oben, mit besseren Legierungen, Keramikschichten und gekühlten Turbinenschaufeln."
+   },
+   {
+    "heading": "Wo die Grenze nicht gilt",
+    "text": "Elektromotor, Brennstoffzelle und Windrad sind keine Wärmekraftmaschinen und unterliegen dieser Grenze nicht. Für die Brennstoffzelle gelten eigene thermodynamische Grenzen, weil sie chemische Energie direkt in Strom umsetzt. Umgekehrt läuft die Wärmepumpe: Sie hebt Wärme mit Arbeit auf ein höheres Niveau, und derselbe Temperaturquotient bestimmt ihre beste Leistungszahl."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Carnot-Wirkungsgrad",
+    "expr": "η_{C} = 1 − T_{k} / T_{h}",
+    "legend": "Tk: kalte, Th: heiße Temperatur, beide in Kelvin (°C + 273,15). Beispiel: 1 − 298 / 511 = 0,416."
+   },
+   {
+    "label": "Richtwert bei maximaler Leistung (Curzon und Ahlborn)",
+    "expr": "η = 1 − (T_{k} / T_{h})^{1/2}",
+    "legend": "Gilt für ein idealisiertes Modell mit begrenztem Wärmeübergang. Beispiel: 1 − (298 / 511) hoch 1/2 = 0,236."
+   },
+   {
+    "label": "Mindestabwärme",
+    "expr": "Q_{k} = Q_{h} · T_{k} / T_{h}",
+    "legend": "Qh: zugeführte Wärme, Qk: abzugebende Wärme. Beispiel: 100 kW · 298 / 511 = 58 kW."
+   }
+  ],
+  "practice": {
+   "heading": "Im Traktor: Abwärme ist nicht gleich Abwärme",
+   "text": "Ein Dieselmotor mit 300 Kilowatt und 42 Prozent Wirkungsgrad setzt rund 714 Kilowatt Kraftstoffenergie um, also etwa 72 Liter pro Stunde. 414 Kilowatt gehen als Wärme verloren, vor allem über Kühler und Abgas. Aus 450 Grad heißem Abgas ließen sich theoretisch bis zu 59 Prozent der Wärme in Arbeit wandeln, wenn es dauerhaft bei dieser Temperatur bliebe. Aus 90 Grad warmem Kühlwasser wären es höchstens 18 Prozent. Deshalb sitzt der Turbolader im Abgas, während sich das Kühlwasser eher zum Heizen der Kabine lohnt."
+  },
+  "takeaway": "Nicht die Menge der Wärme entscheidet, sondern ihr Temperaturgefälle: Je heißer die Quelle und je kälter die Umgebung, desto mehr Arbeit steckt darin.",
+  "sources": [
+   {
+    "label": "MIT News",
+    "url": "https://news.mit.edu/2010/explained-carnot-0519.html"
+   },
+   {
+    "label": "Deseret News",
+    "url": "https://www.deseret.com/environment/2026/12/16/fervos-geothermal-cape-station-plant-receives-loan/"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "when": "Do 17.12.",
+   "cat": "markt",
+   "text": "EZB-Zinsentscheid um 14:15 Uhr; abends Quartalszahlen von Micron."
+  },
+  {
+   "when": "Do 17.12.",
+   "cat": "de",
+   "text": "Bundestag stimmt über das Mieterschutzpaket ab; Urteil im Scheuer-Prozess am Landgericht Berlin erwartet."
+  },
+  {
+   "when": "Fr 18.12.",
+   "cat": "tech",
+   "text": "Ariane 6 startet um 1:36 Uhr MEZ mit MetOp-SG B1; Übertragung der ESA ab 1:10 Uhr."
+  },
+  {
+   "when": "So 20.12.",
+   "cat": "tech",
+   "text": "Frühester Termin für Starship-Flug 16, Startfenster ab 22 Uhr MEZ (Stand Dienstag)."
+  },
+  {
+   "when": "Mi 06.01.",
+   "cat": "tech",
+   "text": "Technikmesse CES in Las Vegas (bis 09.01.)."
+  },
+  {
+   "when": "Fr 15.01.",
+   "cat": "agrar",
+   "text": "Grüne Woche in Berlin (bis 24.01.)."
+  },
+  {
+   "when": "Mi 20.01.",
+   "cat": "agrar",
+   "text": "Landtechnikmesse LAMMA 2027 in Birmingham (bis 21.01.)."
+  }
+ ],
+ "find": {
+  "title": "Eine Wärmekraftmaschine aus Sand und Rührwerk",
+  "text": "Drei Forscher aus Princeton, Duke und Alabama beschreiben eine Maschine, deren „Wärmebad“ Turbulenz ist. Feine Sandkörner in einem Rührbehälter ordnen sich an wie Gasteilchen in der Atmosphäre. Stärkeres Rühren wirkt wie eine höhere Temperatur. Wechselt man zwischen zwei Rührstufen, hebt der Sand einen Deckel und leistet Arbeit. Im Rechenbeispiel erreicht der Kreislauf 50 Prozent bei einer Carnot-Grenze von 60, den Strom fürs Rühren nicht mitgezählt.",
+  "sources": [
+   {
+    "label": "arXiv 2612.13966",
+    "url": "https://arxiv.org/abs/2612.13966"
+   }
+  ]
+ }
+}
