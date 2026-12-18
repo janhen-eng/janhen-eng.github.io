@@ -1,0 +1,808 @@
+{
+ "schema": 2,
+ "date": "2026-12-18",
+ "edition": "Freitagsausgabe · Meldungen der letzten 24 Stunden",
+ "brief": [
+  {
+   "cat": "tech",
+   "text": "Der Start der Ariane 6 mit dem Wettersatelliten MetOp-SG B1 ist in der Nacht kurz vor der Zündung abgebrochen worden, ein neuer Termin steht noch nicht fest."
+  },
+  {
+   "cat": "tech",
+   "text": "Forscher aus Berkeley und Stanford brennen Zementklinker mit Mikrowellen in 20 Sekunden statt in rund einer Stunde."
+  },
+  {
+   "cat": "tech",
+   "text": "Drei Teams melden Supraleitung bei etwa 270 Kelvin, also knapp unter dem Gefrierpunkt, allerdings nur unter extremem Druck."
+  },
+  {
+   "cat": "tech",
+   "text": "Rolls-Royce will die Haltbarkeit des A350-1000-Triebwerks bei Wüstenstaub verdoppeln und hat dafür 2.500 Testzyklen abgeschlossen."
+  },
+  {
+   "cat": "agrar",
+   "text": "Der Radladerbauer Atlas Weyhausen geht nach einem Cyberangriff in eine Sanierung in Eigenverwaltung."
+  },
+  {
+   "cat": "markt",
+   "text": "Nvidia springt um rund 12 Prozent, der Nasdaq um 4,14 Prozent; der DAX schließt wieder über 25.000 Punkten."
+  },
+  {
+   "cat": "welt",
+   "text": "Laut Insidern hat der Iran binnen eines Tages mindestens acht Öltanker getroffen, während die EU der Ukraine weitere Beitrittskapitel öffnet."
+  },
+  {
+   "cat": "de",
+   "text": "Ex-Verkehrsminister Andreas Scheuer ist wegen Falschaussage zu sechs Monaten auf Bewährung verurteilt worden, das Urteil ist nicht rechtskräftig."
+  }
+ ],
+ "markets": {
+  "asOf": "Schlusskurse Donnerstag, 17.12.2026; Brent: Stand Freitagmorgen, 18.12.; Bitcoin: Stand Donnerstagabend US-Zeit",
+  "quotes": [
+   {
+    "name": "DAX",
+    "value": "25.175,51",
+    "chg": 1.42,
+    "sub": "MDAX +0,52 % auf 29.932,34"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7.196,60",
+    "chg": 3.19,
+    "sub": "+222,52 Punkte"
+   },
+   {
+    "name": "Nasdaq Comp.",
+    "value": "24.420,18",
+    "chg": 4.14,
+    "sub": "+971,68 Punkte"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "48.973,79",
+    "chg": 2.21,
+    "sub": "seit Wochenbeginn noch hauchdünn im Minus"
+   },
+   {
+    "name": "Brent",
+    "value": "89,49 $",
+    "chg": -0.2,
+    "sub": "Freitagmorgen; Schlusskurs Mittwoch: 86,18 $"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "ca. 45.745 $",
+    "chg": 4.3,
+    "sub": "zwischenzeitlich über 46.000 $"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": [
+      "Raumfahrt",
+      "Wetter"
+     ],
+     "title": "Ariane 6 bleibt am Boden: Abbruch in der letzten Minute",
+     "text": "Der für heute 1:36 Uhr MEZ geplante Start in Kourou wurde abgesagt. Laut Clubic blieb der Countdown weniger als eine Minute vor dem Abheben stehen, noch bevor das Haupttriebwerk zünden sollte. Rakete, Satellit und Wetter waren im grünen Bereich, rot leuchtete die Anzeige der Bodenanlagen. Eine genaue Ursache und ein neuer Termin sind nicht bekannt.",
+     "how": "In der Schlussphase prüft ein automatischer Ablauf laufend alle Systeme. Meldet eines einen Fehler, stoppt er von selbst. Für diesen Flug gab es nur einen einzigen möglichen Startzeitpunkt: 1:36:45 Uhr. Wer ihn verpasst, muss auf einen anderen Tag warten.",
+     "why": "Der Abbruch vor der Zündung schont Rakete und Nutzlast. Auf die Eiswolken- und Mikrowellendaten des Satelliten müssen die Wetterdienste nun etwas länger warten. Weshalb das Fenster so schmal ist, erklärt der heutige Wissensbeitrag.",
+     "note": "Quellen widersprechen sich beim genauen Zeitpunkt des Abbruchs",
+     "sources": [
+      {
+       "label": "Clubic",
+       "url": "https://clubic.com/actualite-645025-ariane-6-et-metop-sgb1-restent-au-sol-le-lancement-est-reporte-apres-une-alerte-de-derniere-seconde.html"
+      },
+      {
+       "label": "Cosmic Herald",
+       "url": "https://cosmicherald.com/article/ariane-6-scrubs-metop-sgb1-launch-range-issue-december-2026"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Werkstoffe",
+      "Klima"
+     ],
+     "title": "Zement aus der Mikrowelle: Klinker in 20 Sekunden",
+     "text": "Ein Team aus Berkeley, Stanford und dem Lawrence Berkeley National Laboratory stellt Zementklinker in rund 20 Sekunden her. Üblich ist etwa eine Stunde im 1.450 Grad heißen Drehofen. Als Rohstoff taugt auch gemahlener alter Zementstein aus Abbruchbeton. Nach 28 Tagen war das Material so fest wie handelsüblicher Zement.",
+     "how": "Dem Rohmehl werden kurze Kohlenstofffasern beigemischt. Mikrowellen treiben elektrische Ladung an die Faserspitzen, dort springen Funken über und verschmelzen zu einem Plasma. Es heizt das Pulver auf bis zu 2.400 Grad. Beim schnellen Abkühlen entstehen Kristallfehler, durch die der Zement später besser mit Wasser reagiert. Die Fasern werden ausgesiebt und wiederverwendet.",
+     "why": "Zement verursacht rund 7,5 Prozent der weltweiten CO₂-Emissionen. Mit altem Zementstein und Ökostrom sollen es laut Team etwa 90 Prozent weniger sein. Bisher entstanden aber nur wenige Gramm pro Versuch, und die Kosten liegen noch über denen des Ofens.",
+     "note": "Nature-Studie; Einsparungen sind Schätzungen der Forscher",
+     "sources": [
+      {
+       "label": "Berkeley Engineering",
+       "url": "https://engineering.berkeley.edu/news/2026/11/researchers-develop-faster-more-sustainable-way-to-make-cement/"
+      },
+      {
+       "label": "ZME Science",
+       "url": "https://www.zmescience.com/research/inventions/researchers-found-a-completely-different-way-to-make-cement-it-takes-20-seconds-and-uses-microwaves/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Physik",
+      "Werkstoffe"
+     ],
+     "title": "Supraleitung knapp unter dem Gefrierpunkt",
+     "text": "Drei unabhängige Gruppen berichten in Nature über Supraleitung in einer Verbindung aus Lanthan, Scandium und Wasserstoff. Sie setzt bei etwa 270 Kelvin ein, das sind minus 3 Grad Celsius. Der bisherige Bestwert lag bei rund 250 Kelvin. Nötig ist aber ein Druck von etwa 250 Gigapascal, rund 2,5 Millionen Mal so hoch wie der Luftdruck.",
+     "how": "In einem Supraleiter bewegen sich Elektronen paarweise und ohne Widerstand. Schwingungen der sehr leichten Wasserstoffatome halten diese Paare auch bei hohen Temperaturen zusammen. Den Druck erzeugen zwei Diamantspitzen. Neu ist die Präzision: Ein Ionenstrahl schneidet die winzige Probe zu, ein computergesteuerter Greifer setzt sie auf die Elektroden.",
+     "why": "Für Stromkabel ist das unbrauchbar. Wichtig ist, dass mehrere Labore dasselbe finden, denn das Feld hatte lange ein Problem mit nicht wiederholbaren Ergebnissen. Welche Kristallstruktur genau supraleitet, ist noch offen.",
+     "sources": [
+      {
+       "label": "Max-Planck-Institut für Chemie",
+       "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
+      },
+      {
+       "label": "Science News",
+       "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Luftfahrt",
+      "Triebwerke"
+     ],
+     "title": "A350-1000: Triebwerk soll in der Wüste doppelt so lange halten",
+     "text": "Rolls-Royce hat die Bodentests der dritten Ausbaustufe des Trent XWB-97 abgeschlossen. In gut vier Monaten wurden 2.500 harte Einsatzzyklen mit Staub gefahren, das entspricht etwa vier Jahren Betrieb. In sandigen Regionen soll das Triebwerk dadurch doppelt so lange am Flügel bleiben, anderswo rund 50 Prozent länger. Flugtests folgen 2027, der Einsatz 2028.",
+     "how": "Angesaugter Staub schmilzt in der heißen Turbine, setzt sich als glasige Schicht ab und greift die Schutzbeschichtung an. Feine Partikel verstopfen außerdem Kühlkanäle. Rolls-Royce ändert deshalb die Kühlung in Schaufeln und Brennkammer, verwendet Dichtsegmente aus faserverstärkter Keramik und eine bessere Scheibenlegierung.",
+     "why": "Kurze Wartungsabstände sind für Fluglinien am Golf ein großer Kostenfaktor.",
+     "note": "Herstellerangaben",
+     "sources": [
+      {
+       "label": "Aviation Week",
+       "url": "https://aviationweek.com/aerospace/aircraft-propulsion/rolls-trent-xwb-97-durability-upgrade-set-flight-tests-2027"
+      },
+      {
+       "label": "ATC News",
+       "url": "https://atcnews.org/trent-xwb-97-phase-3-testing-complete/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI",
+      "Chips"
+     ],
+     "title": "17 Milliarden Dollar für Nvidia-Chips: Anthropic sucht Kreditgeber",
+     "text": "Das KI-Unternehmen Anthropic verhandelt laut Bloomberg über 17 Mrd. Dollar, um damit KI-Chips von Nvidia zu kaufen. Apollo, Blackstone und Goldman Sachs sprechen über die Ausgestaltung. Der Abschluss wird im neuen Jahr erwartet. Es wäre das erste Geschäft einer Partnerschaft über 500 Mrd. Dollar, bei der Nvidia für bis zu 25 Prozent bürgen kann.",
+     "how": "Statt die Chips aus der eigenen Kasse zu bezahlen, leihen sich KI-Firmen Geld. Springt der Chiphersteller als Bürge ein, sinkt das Risiko für die Banken. Kritiker sprechen von einem Kreislauf, weil der Lieferant so die eigene Nachfrage stützt.",
+     "why": "Der Ausbau der KI hängt zunehmend am Kapitalmarkt.",
+     "note": "Dieses Briefing wird mit Claude erstellt, einem Modell von Anthropic",
+     "single": true,
+     "sources": [
+      {
+       "label": "Investing.com/Bloomberg",
+       "url": "https://ng.investing.com/news/stock-market-news/anthropic-in-talks-to-buy-17-bln-nvidia-chips-bloomberg-2865405"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Batterien",
+      "Fertigung"
+     ],
+     "title": "Tesa und Trumpf lösen Klebeband per Laser von Batteriezellen",
+     "text": "Der Klebstoffhersteller Tesa und der Laserspezialist Trumpf entwickeln gemeinsam Verfahren, um isolierende Klebebänder auf Batteriezellen aufzubringen und gezielt wieder zu entfernen. Erste Versuche bei Kunden sind gelaufen. Die Serie halten die Partner kurz- bis mittelfristig für möglich, ein Datum nennen sie nicht.",
+     "how": "Im ersten Schritt reinigt der Laser die Aluminiumoberfläche, damit das Band besser haftet. Sitzt es falsch, bringt der Strahl später berührungslos genau so viel Energie ein, dass sich der Kleber löst. Die Zelle selbst soll dabei unversehrt bleiben.",
+     "why": "Heute landet eine Zelle mit schief geklebtem Band leicht im Ausschuss. Lösbare Klebungen erleichtern außerdem Reparatur und Recycling. Zahlen zur Einsparung fehlen bisher.",
+     "single": true,
+     "note": "Unternehmensangaben",
+     "sources": [
+      {
+       "label": "electrive",
+       "url": "https://electrive.net/2026/12/17/tesa-trumpf-laser-batteriefertigung"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Messtechnik",
+      "Physik"
+     ],
+     "title": "Die Kernuhr aus Braunschweig und Wien ist „Durchbruch des Jahres“",
+     "text": "Das Magazin Physics World kürt die erste Thorium-Kernuhr zum Durchbruch 2026. Ausgezeichnet werden die Physikalisch-Technische Bundesanstalt und die TU Wien sowie ein Team der Tsinghua-Universität in Peking. Im Sommer lief eine solche Uhr erstmals durchgehend. Vorgeschlagen hatten PTB-Forscher das Prinzip schon 2003.",
+     "how": "Atomuhren zählen die Schwingungen von Licht, das Elektronen in der Atomhülle anregt. Die Kernuhr regt den Atomkern selbst an. Bei Thorium-229 liegen zwei Kernzustände so dicht beieinander, dass ein Laser dafür reicht. Der Kern ist winzig und von seiner Hülle abgeschirmt, deshalb stören ihn äußere Felder weniger.",
+     "why": "Solche Uhren könnten genauer werden als heutige Atomuhren. Forscher wollen damit nach Dunkler Materie suchen und prüfen, ob Naturkonstanten wirklich konstant sind.",
+     "sources": [
+      {
+       "label": "PTB/EurekAlert",
+       "url": "https://www.eurekalert.org/news-releases/1156505"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI"
+     ],
+     "title": "KI kurz notiert",
+     "points": [
+      "Googles Sicherheitsmodell Gemini Titanium hat laut Konzern 140 unbekannte Schwachstellen in Chrome gefunden. Zugang erhalten nur geprüfte Partner.",
+      "Vier US-Bundesstaaten verklagen große KI-Firmen, darunter OpenAI und Anthropic. Sie verlangen unabhängige Sicherheitsprüfungen."
+     ],
+     "single": true,
+     "note": "Zusammenfassung eines Branchendienstes",
+     "sources": [
+      {
+       "label": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {
+      "label": "E-Mobilität",
+      "text": "Rund 94 Prozent der 2025 in Europa neu zugelassenen E-Autos aus einer Studie des Fraunhofer ISI fahren mit Zellen koreanischer oder chinesischer Hersteller, europäische kommen auf knapp 2 Prozent. BYD setzt im Hafen Qingdao ein fahrerloses Transportfahrzeug mit Natrium-Ionen-Akku ein, der bei Kälte mehr Leistung liefern soll.",
+      "sources": [
+       {
+        "label": "Battery-News (ISI)",
+        "url": "https://battery-news.de/2026/12/16/fraunhofer-isi-rund-94-der-neuen-e-autos-in-europa-fahren-mit-koreanischen-oder-chinesischen-zellen/"
+       },
+       {
+        "label": "Battery-News (BYD)",
+        "url": "https://battery-news.de/2026/12/17/byd-setzt-natrium-ionen-batterien-in-hafen-agv-in-qingdao-ein/"
+       }
+      ]
+     },
+     {
+      "label": "Robotik & Industrie",
+      "text": "Boston-Dynamics-Chef Rohit Prasad will den Humanoiden Atlas schneller in Fabriken bringen; ein US-Werk für bis zu 30.000 Roboter im Jahr ist für 2028 geplant. An der Northwestern University entstehen künstliche Muskeln als Faser: Silikonhülle und flüssige Elektrode kommen in einem Schritt aus einer Düse.",
+      "sources": [
+       {
+        "label": "TNW",
+        "url": "https://thenextweb.com/news/boston-dynamics-rohit-prasad-atlas-humanoid-first-interview"
+       },
+       {
+        "label": "BrightSurf",
+        "url": "https://www.brightsurf.com/news/8X5RJVO1/rapid-manufacturing-method-propels-robot-muscles-forward.html"
+       }
+      ]
+     },
+     {
+      "label": "3D-Druck",
+      "text": "Ab heute darf das US-Verteidigungsministerium keine neuen Verträge über 3D-Drucker von Herstellern aus China, Russland, Iran oder Nordkorea schließen. Laut einer zitierten Studie stammen 94 Prozent aller Desktop-Drucker aus China.",
+      "sources": [
+       {
+        "label": "3Druck.com",
+        "url": "https://3druck.com/forschung/bambu-lab-drucker-im-us-atomwaffenlabor-pentagon-stoppt-ab-18-dezember-kaeufe-chinesischer-3d-drucker-24167655/"
+       }
+      ]
+     },
+     {
+      "label": "Luft- & Raumfahrt",
+      "text": "Für Starship-Flug 16 liegt die Lizenz der US-Luftfahrtbehörde vor, inklusive der Fangversuche für beide Stufen; geplant ist er für Sonntag. UPS bestellt 20 Boeing-777-Frachter, darunter die neue 777-8F.",
+      "sources": [
+       {
+        "label": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-stock-edges-higher-faa-225630039.html"
+       },
+       {
+        "label": "FlightGlobal",
+        "url": "https://www.flightglobal.com/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": [
+      "Radlader",
+      "Sanierung"
+     ],
+     "title": "Atlas Weyhausen: Nach dem Cyberangriff in die Eigenverwaltung",
+     "text": "Der Hersteller der Weycor-Radlader aus Wildeshausen hat ein Sanierungsverfahren in Eigenverwaltung begonnen. Ein Cyberangriff hatte den Betrieb im November zwei Wochen lang weitgehend lahmgelegt. Betroffen sind rund 200 Beschäftigte, ihre Löhne sind für drei Monate gesichert. Bis Mitte 2027 will die Firma fertig sein, mit möglichen Investoren wird gesprochen.",
+     "how": "In der Eigenverwaltung bleibt die Geschäftsführung am Steuer und saniert das Unternehmen unter gerichtlicher Aufsicht selbst. In der klassischen Insolvenz übernimmt dagegen ein Verwalter.",
+     "why": "Auch AGCOs Sparte PTx wurde im November angegriffen. Ein Produktionsausfall trifft Firmen in der Flaute doppelt. Für Landwirte geht es um neun Modelle zwischen 3 und 15 Tonnen.",
+     "single": true,
+     "sources": [
+      {
+       "label": "profi",
+       "url": "https://www.profi.de/aktuell/aktuelle-meldungen/atlas-weyhausen-startet-sanierung-in-eigenverwaltung-20032337.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Feldrobotik",
+      "FarmDroid"
+     ],
+     "title": "FarmDroid setzt trotz Verlusten auf einen größeren Roboter",
+     "text": "Der dänische Hersteller investiert kräftig in den FD60, einen größeren Säh- und Hackroboter für größere Ackerbaubetriebe. Gezeigt wurde er auf der Messe Agromek, erste Auslieferungen sind für das erste Quartal 2027 geplant. Laut Future Farming wachsen zugleich die Verluste. Vom bisherigen Konzept sind mehr als 550 Roboter im Einsatz.",
+     "how": "FarmDroid merkt sich beim Säen per Satellitenortung, wo jedes Korn liegt. Beim Hacken braucht der Roboter deshalb keine Kamera, um Kultur und Unkraut zu unterscheiden. Er kann schon arbeiten, bevor die Pflanzen aufgelaufen sind.",
+     "why": "Langsame Roboter brauchen Arbeitsbreite, um auf große Flächen zu kommen. Ob sich damit Geld verdienen lässt, ist nach der Pleite von Pixelfarming im November die eigentliche Frage der Branche.",
+     "single": true,
+     "note": "Artikel teils hinter Bezahlschranke, Höhe der Verluste nicht einsehbar",
+     "sources": [
+      {
+       "label": "Future Farming",
+       "url": "https://www.futurefarming.com/tech-in-focus/field-robots/farmdroid-bets-on-bigger-robot-despite-mounting-financial-losses/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Traktoren",
+      "Getriebe"
+     ],
+     "title": "Traktoren 2027: Stufenlos bekommt Konkurrenz vom Schaltgetriebe",
+     "text": "Ein Vergleich von sieben Baureihen zwischen 134 und 340 PS zeigt zwei Lager. CLAAS beim AXION 8, Fendt und Deutz-Fahr setzen dort allein auf stufenlose Getriebe. John Deere, Valtra, New Holland und Case IH ergänzen Lastschaltgetriebe. Beim John Deere 6R sind es 19 Gänge unter Last, Case IH kombiniert im Puma acht Stufen mit einer Doppelkupplung.",
+     "how": "Ein stufenloses Getriebe führt einen Teil der Leistung über Hydraulik und kann jedes Tempo halten, verliert dabei aber etwas Energie. Ein Lastschaltgetriebe überträgt alles über Zahnräder. Eine Doppelkupplung legt den nächsten Gang schon ein, während der alte noch zieht, so reißt die Zugkraft nicht ab.",
+     "why": "Bei schwerer Zugarbeit und gleichmäßigem Tempo zählt der Wirkungsgrad, im Frontladereinsatz der Komfort. Unabhängige Tests unter gleichen Bedingungen gibt es laut Bericht noch nicht, auch Preise fehlen.",
+     "single": true,
+     "note": "Meldung vom 15.12., Leistungsangaben nicht direkt vergleichbar",
+     "sources": [
+      {
+       "label": "agrarwelt",
+       "url": "https://www.agrarwelt.com/neue-traktoren-2027-sieben-modellgruppen-im-grossen-vergleich/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Pflanzenschutz",
+      "China"
+     ],
+     "title": "Ironbull: Chinesischer Spotsprüher kommt nach Deutschland",
+     "text": "Zwei niederländische Importeure wollen das Gerät nächstes Jahr in den Niederlanden und Deutschland einführen. Es gibt Arbeitsbreiten von 2, 6 und 9 Metern. Erkannt werden bisher Zwiebeln, Rüben, Blumenkohl, Durchwuchskartoffeln und Ampfer. Ein Preis fehlt noch, dazu kommt eine jährliche Lizenzgebühr.",
+     "how": "Kameras und Lampen sitzen unter einer geschlossenen Haube, damit Sonne und Schatten die Bilderkennung nicht stören. Die Düsen liegen nur 3,5 Zentimeter auseinander. So wird gezielt ein kleiner Fleck behandelt statt der ganzen Fläche.",
+     "why": "Damit drängt ein weiterer Anbieter aus China nach Europa. Entscheidend werden Trefferquote und Service vor Ort.",
+     "single": true,
+     "note": "Nachtrag, Meldung vom 10.12.",
+     "sources": [
+      {
+       "label": "profi",
+       "url": "https://www.profi.de/aktuell/neuheiten/chinesischer-ironbull-will-mit-intelligentem-spot-spruhsystem-europa-erobern-20032104.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Agrarmärkte"
+     ],
+     "title": "Getreide und Raps geben weiter nach",
+     "text": "Die Erzeugerpreise sind in der laufenden Woche erneut gesunken. Raps verlor 10,92 Euro auf 494,91 Euro je Tonne. A-Weizen kostet 203,15 Euro, das sind 2,10 Euro weniger. Körnermais liegt bei 237,98 Euro. Nur Braugerste legte zu, um 1,69 auf 207,32 Euro.",
+     "why": "Niedrige Preise drücken auf die Einkommen der Ackerbauern und damit auf die Bereitschaft, in neue Maschinen zu investieren.",
+     "single": true,
+     "sources": [
+      {
+       "label": "agrarheute",
+       "url": "https://markt.agrarheute.com/marktfruechte/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {
+      "label": "CLAAS",
+      "text": "Keine neue Unternehmensmeldung. Der neue Geräteträger Delta W1000 von Lite-Trac mit 135 PS soll in der Serie eine Kabine von CLAAS bekommen (Meldung vom 08.12.).",
+      "sources": [
+       {
+        "label": "profi",
+        "url": "https://www.profi.de/aktuell/neuheiten/delta-w1000-lite-trac-entwickelt-neuen-leichten-geratetrager-20031978.html"
+       }
+      ]
+     },
+     {
+      "label": "John Deere",
+      "text": "Die Quartalsdividende steigt um knapp 5 Prozent auf 1,70 Dollar. Für 2027 erwartet der Konzern im Geschäft mit Großtechnik und Präzisionslandwirtschaft 5 bis 15 Prozent mehr Umsatz. Zölle kosteten 2026 gut 1,1 Mrd. Dollar vor Rückerstattungen.",
+      "sources": [
+       {
+        "label": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/17/deere-just-raised-its-dividend-nearly-5-as-the-farm-equipment-industry-shows-signs-of-recovery/"
+       }
+      ]
+     },
+     {
+      "label": "CNH · Case IH · New Holland · STEYR",
+      "text": "Die Bank of America stuft die Aktie von „neutral“ auf „kaufen“ hoch. Keine neuen Maschinen gemeldet.",
+      "sources": [
+       {
+        "label": "Defense World",
+        "url": "https://www.defenseworld.net/2026/12/16/cnh-industrial-nysecnh-stock-rating-raised-to-buy-at-bank-of-america.html"
+       }
+      ]
+     },
+     {
+      "label": "AGCO · Fendt · Massey Ferguson · Valtra",
+      "text": "AGCO wird den humanoiden Roboter Digit 2027 in seinem Werk in Kansas erproben. Massey Ferguson bietet für die Kleinballenpresse SB.1436DB eine Rutsche an, die zwei Ballen hintereinander ablegt und so Überfahrten beim Sammeln spart (Meldung vom 08.12.).",
+      "sources": [
+       {
+        "label": "TIKR/Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-soars-24-upbeat-225014531.html"
+       },
+       {
+        "label": "profi",
+        "url": "https://www.profi.de/aktuell/neuheiten/mf-fuhrt-ballen-ausrichtrutsche-fur-kleinballenpresse-mf-sb1436db-ein-20031958.html"
+       }
+      ]
+     },
+     {
+      "label": "Kubota",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Krone",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Krampe",
+      "text": "Der Hakenliftanhänger THL 12 L ersetzt den THL 11 L. Er ist 10 Zentimeter kürzer, hebt bis zu 14 Tonnen und kommt mit Traktoren ab 90 PS aus.",
+      "sources": [
+       {
+        "label": "profi",
+        "url": "https://www.profi.de/aktuell/neuheiten/krampe-ersetzt-den-hakenliftanhanger-thl-11-l-durch-kompakteren-thl-12-l-20032171.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": [
+      "Börse",
+      "Chips"
+     ],
+     "title": "Nvidia zieht die Wall Street nach oben",
+     "text": "Der S&P 500 gewann 3,19 Prozent, der Nasdaq Composite 4,14 Prozent. Nvidia legte um rund 12 Prozent zu, AMD und Arm ähnlich stark. Auslöser waren die Berichte über das Anthropic-Geschäft und die Hoffnung auf lockerere Regeln für Chip-Exporte nach China. US-Handelsminister Howard Lutnick sagte dazu im Kongress aus.",
+     "why": "Nach wochenlangem Druck auf KI-Aktien ist das eine kräftige Gegenbewegung. Die Rendite zehnjähriger US-Anleihen stieg gleichzeitig auf 4,97 Prozent, Geld bleibt also teuer.",
+     "sources": [
+      {
+       "label": "Motley Fool/Yahoo",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-220654811.html"
+      },
+      {
+       "label": "TechFlow",
+       "url": "https://www.techflowpost.com/en-US/newsletter/150284/us-stocks-close-dec17-2026-nasdaq-up-nvidia"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Speicherchips",
+      "Quartalszahlen"
+     ],
+     "title": "Micron: Umsatz fast verfünffacht, Aktie gibt trotzdem nach",
+     "text": "Der Speicherhersteller setzte im Quartal 63,61 Mrd. Dollar um, nach 13,64 Mrd. im Vorjahr. Erwartet waren 62,16 Mrd. Die bereinigte Bruttomarge lag bei 87 Prozent. Für das laufende Quartal stellt Micron 66,5 bis 69,5 Mrd. Dollar in Aussicht. Nachbörslich fiel die Aktie um rund 5 Prozent.",
+     "why": "Speicher für KI-Rechenzentren bleibt knapp und teuer.",
+     "sources": [
+      {
+       "label": "CoinDesk",
+       "url": "https://www.coindesk.com/de/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+      },
+      {
+       "label": "STL News",
+       "url": "https://www.stl.news/stock-market-closing-report-december-17-2026/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Notenbank",
+      "Zinsen"
+     ],
+     "title": "EZB erhöht auf 2,75 Prozent und rechnet mit zäher Inflation",
+     "text": "Wie erwartet hebt die Europäische Zentralbank die Zinsen um 0,25 Punkte an, es ist der dritte Schritt des Jahres. Er gilt ab dem 23. Dezember. Für 2027 erwartet sie nun 3,1 Prozent Inflation, erst 2029 soll das Ziel von 2 Prozent erreicht sein. Das Wachstum sieht sie 2027 bei 1,4 Prozent.",
+     "why": "Christine Lagarde nennt den Ausblick höchst unsicher. Händler rechnen bis Juni mit etwa einem weiteren Schritt. Kredite für Maschinen und Bauten bleiben damit teuer.",
+     "sources": [
+      {
+       "label": "aktiencheck",
+       "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-dezember-2026-ergebnis"
+      },
+      {
+       "label": "ARIVA/dpa-AFX",
+       "url": "https://www.ariva.de/news/roundup-ezb-kaempft-mit-dritter-zinserhoehung-gegen-12244998"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Börse",
+      "DAX"
+     ],
+     "title": "DAX wieder über 25.000, Deutsche Börse unter Druck",
+     "text": "Der DAX stieg um 1,42 Prozent auf 25.175,51 Punkte. Infineon gewann 6,1 Prozent, Siemens Energy 5,7 und Siemens 3,7 Prozent. Die Deutsche Börse verlor 1,9 Prozent: Ein US-Gericht verlangt, dass ihre Tochter Clearstream in einem Iran-Verfahren mindestens 1,98 Mrd. Dollar auf ein US-Treuhandkonto überträgt. Clearstream will Rechtsmittel einlegen.",
+     "sources": [
+      {
+       "label": "ARIVA/dpa-AFX",
+       "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-weiter-erholt-nach-12245388"
+      },
+      {
+       "label": "aktiencheck",
+       "url": "https://aktiencheck.de/artikel/dax-check-am-abend-infineon-siemens-energy-siemens-deutsche-bank-vorn-beiersdorf"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Konjunktur",
+      "Industrie"
+     ],
+     "title": "ifo-Index steigt minimal, die Industrie wird skeptischer",
+     "text": "Das Geschäftsklima kletterte im Dezember von 90,6 auf 90,7 Punkte. Die Firmen bewerten ihre Lage besser, blicken aber etwas pessimistischer auf das erste Halbjahr 2027. Im Verarbeitenden Gewerbe sank der Wert von minus 1,4 auf minus 3,1.",
+     "why": "Für den Maschinenbau ist das kein Rückenwind. Das ifo-Institut nennt die Erholung zum Jahresende verhalten.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ifo Institut",
+       "url": "https://www.ifo.de/fakten/2026-12-17/ifo-geschaeftsklimaindex-leicht-gestiegen-dezember-2026"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Unternehmen"
+     ],
+     "title": "Unternehmen kurz notiert",
+     "points": [
+      "Volkswagen zieht Sparziele mit einem „Sprintprogramm“ vor, die eigentlich für 2028 bis 2030 gedacht waren.",
+      "Zeiss steigerte den Umsatz im Geschäftsjahr 2025/26 um 10 Prozent auf 13,06 Mrd. Euro, getragen vom Halbleitergeschäft."
+     ],
+     "sources": [
+      {
+       "label": "onvista/dpa-AFX",
+       "url": "https://onvista.de/news/2026/12-17-dpa-afx-ueberblick-unternehmen-vom-17-12-2026-15-15-uhr-0-10-26593923"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": [
+      "Nahost",
+      "Schifffahrt"
+     ],
+     "title": "Iran trifft laut Insidern acht Tanker an einem Tag",
+     "text": "Binnen 24 Stunden sollen mindestens acht Öltanker in der Region angegriffen worden sein, die höchste Tageszahl seit der Eskalation im Februar. Getroffen wurden Schiffe vor Basra, vor Fudschaira und in der Straße von Hormus. Die Revolutionsgarden sprechen von einer neuen Phase der Kontrolle: Reeder sollen Fahrten vorab genehmigen lassen. Das US-Militär hatte zuletzt erklärt, die Hauptrouten seien von Minen geräumt.",
+     "why": "Brent notiert wieder bei rund 89 Dollar, nach 83 Dollar beim jüngsten Viermonatstief. Die Angaben beider Seiten lassen sich nicht unabhängig prüfen.",
+     "sources": [
+      {
+       "label": "Modern Diplomacy",
+       "url": "https://moderndiplomacy.eu/2026/12/17/iran-strikes-eight-oil-tankers-in-a-single-day-raising-fears-for-global-shipping/"
+      },
+      {
+       "label": "MarineLink/Reuters",
+       "url": "https://www.marinelink.com/news/iran-claims-two-tankers-hit-mines-545163"
+      },
+      {
+       "label": "Trading Economics",
+       "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "EU",
+      "Ukraine"
+     ],
+     "title": "EU öffnet der Ukraine die restlichen Beitrittskapitel",
+     "text": "Alle 27 Staaten haben zugestimmt, die noch ausstehenden Verhandlungsbereiche bis Jahresende zu eröffnen, darunter Umwelt und Landwirtschaft. Dazu kommen 2,9 Mrd. Euro aus der Ukraine-Fazilität. Das 22. Sanktionspaket gegen Russland ist in Kraft. Den Streit über den rund 2 Billionen Euro schweren EU-Haushalt vertagte der Gipfel auf Januar.",
+     "why": "Die Ukraine ist einer der größten Agrarproduzenten Europas. Das macht das Agrarkapitel heikel.",
+     "sources": [
+      {
+       "label": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/gipfel-eu-beitrittsverhandlung-ukraine-krieg-russland-100.html"
+      },
+      {
+       "label": "taz",
+       "url": "https://taz.de/Abgespeckter-EU-Gipfel/!6239407/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "USA",
+      "China"
+     ],
+     "title": "US-Kongress sperrt chinesische Autos aus",
+     "text": "Nach dem Repräsentantenhaus hat auch der Senat ein Verkaufsverbot für vernetzte Fahrzeuge chinesischer Hersteller beschlossen. Es soll bis mindestens 2042 gelten und liegt nun bei Präsident Trump. In der Fassung des Repräsentantenhauses betrifft es Firmen mit mehr als 20 Prozent chinesischem Anteil, egal wo sie bauen.",
+     "why": "Begründet wird das mit Datensicherheit. Chinesische Marken waren durch Zölle schon fast ausgeschlossen, dürften sich nun aber noch stärker auf Europa konzentrieren.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+      },
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/article/house-passes-a-bill-to-ban-chinese-cars-until-at-least-2042-223657436.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": [
+      "Justiz"
+     ],
+     "title": "Scheuer wegen Falschaussage verurteilt",
+     "text": "Das Landgericht Berlin hat den früheren Verkehrsminister Andreas Scheuer (CSU) und seinen Ex-Staatssekretär Gerhard Schulz zu je sechs Monaten auf Bewährung verurteilt. Es geht um ihre Aussagen im Untersuchungsausschuss zur Pkw-Maut. Die Staatsanwaltschaft hatte nur Geldstrafen gefordert, die Verteidigung Freispruch. Das Urteil ist nicht rechtskräftig.",
+     "sources": [
+      {
+       "label": "onvista/dpa-AFX",
+       "url": "https://www.onvista.de/news/2026/12-17-roundup-maut-prozess-scheuer-wegen-falschaussage-verurteilt-0-10-26593634"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Bundestag",
+      "Wohnen"
+     ],
+     "title": "Bundestag beschließt strengere Mietregeln",
+     "text": "Union und SPD stimmten dafür, Grüne und AfD dagegen, die Linke enthielt sich. Vermieter müssen Möbelzuschläge künftig ausweisen. Kurzzeitverträge sind auf sechs Monate begrenzt, mit Verlängerung um höchstens vier. Bei Indexmieten in angespannten Lagen zählt eine Steigerung über 3 Prozent nur noch zur Hälfte. Die Mietpreisbremse läuft bis Ende 2029.",
+     "single": true,
+     "sources": [
+      {
+       "label": "t-online/dpa",
+       "url": "https://www.t-online.de/finanzen/aktuelles/id_101582074/mieterschutz-bundestag-verabschiedet-groesste-reform-seit-zehn-jahren.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Heute"
+     ],
+     "title": "Heute in Berlin: IP-Adressen und AfD-Prüfung",
+     "text": "Der Bundestag stimmt in seiner letzten regulären Sitzung des Jahres über eine dreimonatige Speicherpflicht für IP-Adressen ab. Der Bundesrat entscheidet über eine Arbeitsgruppe von Bund und Ländern, die ein AfD-Verbot oder den Ausschluss von der Parteienfinanzierung prüfen soll. Am Nachmittag stellen sich Manuela Schwesig und Hubertus Heil vor, die die SPD führen sollen.",
+     "single": true,
+     "sources": [
+      {
+       "label": "news.de",
+       "url": "https://www.news.de/panorama/860281426/18-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-18-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": [
+   "Raumfahrttechnik",
+   "Bahnmechanik"
+  ],
+  "title": "Die sonnensynchrone Bahn: Warum Ariane 6 nur eine Sekunde hatte",
+  "lede": "Heute Nacht gab es für die Ariane 6 genau einen Startzeitpunkt: 1:36 Uhr und 45 Sekunden. Der Grund liegt in einer besonders eleganten Umlaufbahn. Sie dreht sich im Jahr einmal mit der Sonne mit, ganz ohne Treibstoff, weil die Erde am Äquator etwas zu dick ist.",
+  "numbers": [
+   {
+    "value": "0,986°",
+    "label": "muss sich die Bahnebene pro Tag drehen, damit sie der Sonne folgt"
+   },
+   {
+    "value": "98,6°",
+    "label": "Bahnneigung, die das in 800 km Höhe von selbst erledigt"
+   },
+   {
+    "value": "21 km",
+    "label": "ist der Erdradius am Äquator größer als am Pol"
+   },
+   {
+    "value": "33 m/s",
+    "label": "kostet es im Orbit, die Ebene um 0,25° zu drehen, also eine Minute Verspätung auszugleichen"
+   }
+  ],
+  "parts": [
+   {
+    "heading": "Immer zur selben Uhrzeit",
+    "text": "Ein Wettersatellit in 800 Kilometern Höhe umrundet die Erde in 101 Minuten, gut 14-mal am Tag. Er fliegt dabei fast über die Pole, während sich die Erde unter ihm weiterdreht. Bei jedem Umlauf liegt seine Spur am Äquator rund 2.800 Kilometer weiter westlich. So sieht er nach und nach den ganzen Planeten. Für Messungen ist wichtig, dass er einen Ort immer zur gleichen mittleren Ortszeit überquert. Dann fällt das Licht ähnlich ein, und Bilder von heute und letzter Woche lassen sich vergleichen."
+   },
+   {
+    "heading": "Das Problem: Die Erde wandert um die Sonne",
+    "text": "Eine Bahnebene behält ihre Lage im Raum eigentlich bei, wie ein Kreisel. Die Erde läuft aber in einem Jahr einmal um die Sonne. Nach drei Monaten hätte sich die Überflugzeit dadurch um sechs Stunden verschoben. Also muss sich die Ebene mitdrehen: 360 Grad in 365,24 Tagen, also knapp ein Grad pro Tag. Das mit Triebwerken zu erzwingen, wäre aussichtslos. Schon eine Drehung um 15 Grad kostet in dieser Höhe rund 1,9 Kilometer pro Sekunde an Geschwindigkeitsänderung."
+   },
+   {
+    "heading": "Der Bauch der Erde hilft",
+    "text": "Durch ihre Drehung ist die Erde abgeplattet. Der zusätzliche Wulst am Äquator zieht den Satelliten auf seinem Weg ein wenig in Richtung Äquatorebene. Dieses Drehmoment kippt die Bahn aber nicht. Sie weicht seitlich aus, genau wie ein Spielzeugkreisel, der unter der Schwerkraft nicht umfällt, sondern langsam im Kreis taumelt. Fachleute nennen das Präzession. Wie schnell und in welche Richtung sich die Ebene dreht, hängt von Höhe und Neigung ab. Bei der Raumstation mit 51,6 Grad Neigung wandert sie nach Westen, genau über die Pole gar nicht. Erst bei mehr als 90 Grad dreht sie nach Osten, also der Sonne hinterher."
+   },
+   {
+    "heading": "Eine Zahl, die alles festlegt",
+    "text": "Damit lässt sich die passende Neigung ausrechnen. In 500 Kilometern Höhe sind es 97,4 Grad, in 800 Kilometern 98,6 und in 1.000 Kilometern 99,5. Mit der Höhe wird die Wirkung des Wulstes schwächer, deshalb muss die Bahn stärker geneigt sein. Bei rund 6.000 Kilometern ist Schluss. Genau muss das Ganze auch sein: Schon 0,1 Grad Fehler in der Neigung verschieben die Überflugzeit um etwa 17 Minuten im Jahr. Satelliten führen deshalb Treibstoff für Korrekturen mit, weil auch Sonne und Mond die Neigung langsam verändern."
+   },
+   {
+    "heading": "Warum das Startfenster so schmal ist",
+    "text": "Die Rakete muss den Satelliten in genau diese eine Ebene bringen. Der Startplatz dreht sich mit der Erde unter der gewünschten Ebene hindurch, in jeder Minute um 0,25 Grad. Zum richtigen Zeitpunkt passt beides zusammen. Wer eine Minute später startet, landet ohne Korrektur in einer leicht verdrehten Ebene, und der Satellit käme dauerhaft eine Minute später. Manche Raketen können im Aufstieg gegensteuern, das kostet aber Treibstoff und Nutzlast. Oft legt man den Flug deshalb auf einen einzigen Moment aus. Wird der Countdown angehalten, ist die Chance für diesen Tag vorbei. Am nächsten Tag kommt sie zur fast gleichen Uhrzeit wieder, sofern Technik und Wetter mitspielen."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Nötige Drehung der Bahnebene",
+    "expr": "ω_{S} = 360° / 365,24 d = 0,986° pro Tag",
+    "legend": "So schnell wandert die Sonne, von der Erde aus gesehen, im Mittel vor den Sternen."
+   },
+   {
+    "label": "Drehung durch den Äquatorwulst (Kreisbahn)",
+    "expr": "ω = − (3/2) · J_{2} · (R / a)^{2} · n · cos i",
+    "legend": "J2 = 0,00108263: Maß für die Abplattung; R = 6.378 km: Äquatorradius; a = R + Höhe: Bahnradius; n: Winkelgeschwindigkeit des Satelliten; i: Bahnneigung. Über 90° ist cos i negativ, die Drehung wird positiv."
+   },
+   {
+    "label": "Passende Neigung",
+    "expr": "cos i = − (a / 12.352 km)^{7/2}",
+    "legend": "Folgt aus den beiden oberen Formeln. Beispiel: a = 6.378 + 800 = 7.178 km ergibt cos i = −0,150 und damit i = 98,6°."
+   },
+   {
+    "label": "Aufwand für eine Ebenendrehung",
+    "expr": "Δv = 2 · v · sin(Δ / 2)",
+    "legend": "v: Bahngeschwindigkeit, hier 7.452 m/s; Δ: Drehwinkel der Ebene, vereinfacht für eine fast polare Bahn. Für 0,25° ergeben sich rund 33 m/s."
+   }
+  ],
+  "practice": {
+   "heading": "Auf dem Acker: Warum Biomassekarten vergleichbar sind",
+   "text": "Auch die europäischen Sentinel-2-Satelliten fliegen sonnensynchron, in 786 Kilometern Höhe. Sie überqueren den Äquator stets gegen 10:30 Uhr mittlerer Ortszeit. Aus ihren Bildern entstehen Biomassekarten für die teilflächenspezifische Düngung und Aussaat. Wechselte die Uhrzeit ständig, würden sich Schatten und Lichteinfall im Bestand von Bild zu Bild ändern, und die Software könnte einen Nährstoffmangel leicht mit einem langen Schatten verwechseln. Gegen Wolken hilft die Bahn allerdings nicht. Dafür braucht es Radar oder einen Sensor direkt am Traktor."
+  },
+  "takeaway": "Eine sonnensynchrone Bahn nutzt die Abplattung der Erde als kostenlosen Antrieb: Die richtige Neigung dreht die Bahnebene genau einmal im Jahr mit der Sonne, doch treffen muss man sie auf die Sekunde.",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sun-synchronous_orbit"
+   },
+   {
+    "label": "NASA Orbit Primer",
+    "url": "https://science.nasa.gov/wp-content/uploads/2023/05/GDC_OrbitPrimer.pdf"
+   },
+   {
+    "label": "Clubic",
+    "url": "https://clubic.com/actualite-645025-ariane-6-et-metop-sgb1-restent-au-sol-le-lancement-est-reporte-apres-une-alerte-de-derniere-seconde.html"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "when": "Fr 18.12.",
+   "cat": "de",
+   "text": "Bundestag stimmt über die Speicherung von IP-Adressen ab, der Bundesrat über eine Arbeitsgruppe zum AfD-Verbot."
+  },
+  {
+   "when": "Fr 18.12.",
+   "cat": "markt",
+   "text": "Großer Verfallstag an den Börsen; um 16 Uhr kommt die Verbraucherstimmung der Universität Michigan."
+  },
+  {
+   "when": "So 20.12.",
+   "cat": "tech",
+   "text": "Geplanter Starship-Flug 16, Startfenster ab 22 Uhr MEZ für 75 Minuten; Ausweichtermine 21. und 22. Dezember."
+  },
+  {
+   "when": "Mi 06.01.",
+   "cat": "tech",
+   "text": "Technikmesse CES in Las Vegas (bis 09.01.)."
+  },
+  {
+   "when": "Fr 15.01.",
+   "cat": "agrar",
+   "text": "Grüne Woche in Berlin (bis 24.01.)."
+  },
+  {
+   "when": "Mi 20.01.",
+   "cat": "agrar",
+   "text": "Landtechnikmesse LAMMA 2027 in Birmingham (bis 21.01.)."
+  },
+  {
+   "when": "Do 04.02.",
+   "cat": "markt",
+   "text": "Nächster Zinsentscheid der EZB, der letzte unter Christine Lagarde."
+  }
+ ]
+}
