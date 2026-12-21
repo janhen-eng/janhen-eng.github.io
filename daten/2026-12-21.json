@@ -1,0 +1,713 @@
+{
+ "schema": 2,
+ "date": "2026-12-21",
+ "edition": "Montagsausgabe · Meldungen seit Freitag",
+ "brief": [
+  {
+   "cat": "tech",
+   "text": "Ein Leck in der bodenseitigen Betankungsanlage hat den Starship-Flug 16 am Sonntag rund 20 Minuten vor dem Start gestoppt, neuer Versuch heute ab 22 Uhr MEZ."
+  },
+  {
+   "cat": "tech",
+   "text": "Höhenwinde verschieben den Ariane-6-Start mit dem Wettersatelliten Metop-SGB1 erneut, jetzt auf Dienstag, 1:36 Uhr MEZ."
+  },
+  {
+   "cat": "tech",
+   "text": "Der US-Senat hat ohne Gegenstimme drei Gesetze verabschiedet, nach denen exportierte KI-Chips unter anderem ihren Standort nachweisen müssen."
+  },
+  {
+   "cat": "tech",
+   "text": "First Light Fusion meldet aus Simulationen einen Energiegewinn am Brennstoffziel von mehr als dem 1.000-Fachen, gemessen ist das noch nicht."
+  },
+  {
+   "cat": "tech",
+   "text": "Bosch und Microsoft wollen zur CES ein Auto zeigen, das auf Zuruf einparkt: Der KI-Sprachassistent greift direkt auf die Fahrerassistenz zu."
+  },
+  {
+   "cat": "agrar",
+   "text": "Die Stimmung der europäischen Landtechnikhersteller ist laut CEMA auf dem tiefsten Stand seit zwei Jahren, nur noch neun Prozent erwarten mehr Aufträge."
+  },
+  {
+   "cat": "markt",
+   "text": "Brent hat die Woche mit gut 5 Prozent Plus bei 90,02 Dollar beendet, nachdem der Iran an einem Tag mindestens acht Tanker angegriffen hatte."
+  },
+  {
+   "cat": "de",
+   "text": "Die Bundesbank hebt ihre Wachstumsprognose für 2027 auf 1,1 Prozent an, erwartet aber auch eine Inflation von 3,2 Prozent."
+  }
+ ],
+ "markets": {
+  "asOf": "Schlusskurse Freitag, 18.12.2026 (Handel am Montag noch nicht eröffnet); Bitcoin: Stand Sonntag, 20.12., nachmittags",
+  "quotes": [
+   {
+    "name": "DAX",
+    "value": "25.464,88",
+    "chg": 1.15,
+    "sub": "Woche rund +0,6 %"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7.301,33",
+    "chg": 1.46,
+    "sub": "Woche +3,3 %"
+   },
+   {
+    "name": "Nasdaq Comp.",
+    "value": "24.888,18",
+    "chg": 1.92,
+    "sub": "Woche +5,5 %"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "49.574,63",
+    "chg": 1.23,
+    "sub": "Woche +1,2 %"
+   },
+   {
+    "name": "Brent",
+    "value": "90,02 $",
+    "chg": 0.4,
+    "sub": "Woche +5,5 %"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "46.461 $",
+    "chg": -1.2,
+    "sub": "Sonntag, Stimmungsindex bei 13 („extreme Angst“)"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": [
+      "Raumfahrt",
+      "Starship"
+     ],
+     "title": "Starship: Leck am Boden, zweiter Anlauf heute Abend",
+     "text": "SpaceX hat den Start von Flug 16 am Sonntag während der Betankung abgebrochen, etwa 20 Minuten vor dem Abheben. Sprecher Dan Huot nannte ein Leck „auf der Bodenseite“ im Betankungssystem, die Rakete selbst war nicht betroffen. Elon Musk sprach außerdem von unsicherem Wetter und Schiffen zu nah an der Flugbahn. Neues Fenster: heute, Montag, 22 Uhr bis 23:15 Uhr MEZ, Ersatztermin Dienstag, danach erst wieder ab 4. Januar.",
+     "how": "Super Heavy und Starship werden mit tiefkaltem flüssigem Methan und Sauerstoff betankt, zusammen mehrere tausend Tonnen in gut einer Stunde. Leitungen, Ventile und Pumpen am Turm müssen dabei extremen Temperaturen und hohem Durchsatz standhalten. Ein Leck am Boden ist ungefährlicher als eines in der Rakete, lässt sich aber nicht während des Countdowns beheben.",
+     "why": "Geplant ist der erste Fang beider Stufen derselben Mission am Turm: der Booster nach etwa 6,5 Minuten, die Oberstufe nach rund 22,5 Stunden und mehr als 14 Erdumläufen. Gelänge das, wäre erstmals eine ganze Orbitalrakete vollständig geborgen. An Bord sind 24 Starlink-Satelliten der dritten Generation.",
+     "sources": [
+      {
+       "label": "Cosmic Herald",
+       "url": "https://cosmicherald.com/article/starship-flight-16-scrubbed-ground-propellant-leak-retry-december-2026"
+      },
+      {
+       "label": "Drive Tesla",
+       "url": "https://driveteslacanada.ca/news/starship-flight-16-scrub-monday-retry/"
+      },
+      {
+       "label": "Spaceflight Now",
+       "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Raumfahrt",
+      "Ariane 6"
+     ],
+     "title": "Metop-SGB1: Ariane 6 wartet auf ruhigere Höhenwinde",
+     "text": "Der Start des europäischen Wettersatelliten Metop-SGB1 ist laut Startkalender von Sonntag auf Dienstag, 22. Dezember, 1:36 Uhr MEZ verschoben worden, Grund sind starke Winde in großer Höhe. Bereits am 17. Dezember war ein Versuch an einem Problem der Bodenanlagen gescheitert. Gestartet wird in Kourou.",
+     "how": "Beim Aufstieg durchfliegt die Rakete Schichten, in denen der Wind seine Richtung und Stärke schnell ändert. Diese Windscherung belastet die Struktur quer zur Flugrichtung und muss von der Schubvektorsteuerung ausgeglichen werden.",
+     "why": "Metop-SGB1 trägt unter anderem Mikrowelleninstrumente, die Wolkeneis und Niederschlag messen. Die Daten fließen direkt in die Wettervorhersage, auch für die Landwirtschaft.",
+     "single": true,
+     "sources": [
+      {
+       "label": "KeepTrack Space Brief",
+       "url": "https://keeptrack.space/space-brief/space-brief-2026-12-20"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI",
+      "Chips"
+     ],
+     "title": "US-Senat: KI-Chips sollen ihren Standort verraten",
+     "text": "Der US-Senat hat in einer Nachtsitzung am Sonntag drei Gesetze ohne Einspruch verabschiedet. Der Chip Security Act verlangt für exportierte Hochleistungschips eine Standortprüfung oder andere Nachverfolgung, der AI Overwatch Act verschärft Exporte nach China, der MATCH Act soll Exportregeln für Chipfertigungsanlagen mit Verbündeten abstimmen. Das Repräsentantenhaus soll laut Al Jazeera schon heute über ähnliche Texte abstimmen.",
+     "how": "Standortnachweis kann zum Beispiel über Laufzeitmessungen funktionieren: Der Chip beantwortet signierte Anfragen bekannter Server, aus der Antwortzeit lässt sich die Entfernung grob abschätzen. Eine Fälschung ist schwer, weil sich Signale nicht schneller als das Licht bewegen. Wie genau die Pflicht technisch umgesetzt wird, regelt das Gesetz nicht im Detail.",
+     "why": "Hintergrund ist ein Skandal um Nvidia-Chips, die trotz Beschränkungen nach China gelangt sein sollen, samt Anhörungen von Konzernchef Jensen Huang. Für Chiphersteller und Ausrüster wie ASML bedeutet das mehr Pflichten, für Rechenzentrumsbetreiber mehr Nachweise.",
+     "sources": [
+      {
+       "label": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+      },
+      {
+       "label": "Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Kernfusion",
+      "Forschung"
+     ],
+     "title": "First Light Fusion: 1.000-facher Gewinn – im Rechner",
+     "text": "Das britische Unternehmen First Light Fusion hat Simulationen seines Konzepts FLARE vorgestellt, nach denen das Brennstoffziel mehr als das 1.000-Fache der zugeführten Energie freisetzen könnte. Simuliert wurde, dass 15 Megajoule gespeicherte Energie Deuterium-Tritium-Brennstoff auf 50 Gramm pro Kubikzentimeter verdichten und mehr als 30 Prozent davon verbrennen. Für das Gesamtkraftwerk nach elektrischen und Laserverlusten erwartet die Firma ein Q von etwa 30.",
+     "how": "Statt den Brennstoff nur mit Lasern zu komprimieren, trennt FLARE Verdichtung und Zündung: Ein elektrischer Puls presst die Brennstoffkapsel zusammen, ein Laser zündet danach gezielt einen heißen Fleck. Weil die Verdichtung billiger als Laserenergie ist, kann der Laser kleiner ausfallen. Ein Test 2025 mit schwerem Wasser als Ersatz erreichte etwa zehnfache Kompression.",
+     "why": "Zum Vergleich: Die US-Anlage NIF erreichte im April 2025 einen Gewinn von 4,13. Bis zum Beweis ist es weit, integrierte Versuche sind für 2029 geplant, die Begutachtung durch Fachkollegen für Anfang 2027.",
+     "note": "Unternehmensangabe, nur Simulation",
+     "single": true,
+     "sources": [
+      {
+       "label": "New Atlas",
+       "url": "https://newatlas.com/energy/first-light-fusion-flare-simulations-target-gain/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rechenzentren",
+      "Energie"
+     ],
+     "title": "Rechenzentren mit eigenem Gasmotor: Das Methan-Problem",
+     "text": "Laut einer Auswertung von Cleanview gibt es in den USA rund 100 Vorhaben für netzunabhängige Rechenzentrumskraftwerke mit zusammen mehr als 115 Gigawatt. Über 50 davon setzen auf Hubkolbenmotoren mit mehr als 40 Gigawatt. Solche Motoren lassen laut EPA-Werten unter Volllast rund 2,8 Prozent des Methans unverbrannt entweichen, Gasturbinen nur etwa 0,02 Prozent.",
+     "how": "Im Viertakt-Gasmotor gelangt ein Teil des Gemischs in Spalte zwischen Kolben und Zylinder und während der Ventilüberschneidung direkt in den Auspuff, ohne zu verbrennen. In der Turbine brennt das Gas dagegen in einer stetigen Flamme fast vollständig aus. Methan wirkt über 20 Jahre gerechnet gut 80-mal so stark auf das Klima wie CO2.",
+     "why": "Motoren sind schnell lieferbar, „Speed to Power“ zählt für die Entwickler am meisten. Ein Szenario mit 50 Gigawatt und 3 Prozent Schlupf entspräche jährlich 380 Millionen Tonnen CO2. Das ist ein Szenario, keine Prognose.",
+     "single": true,
+     "sources": [
+      {
+       "label": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Auto",
+      "KI"
+     ],
+     "title": "„Park hinter dem Wagen da“: Bosch und Microsoft koppeln KI und Assistenz",
+     "text": "Bosch und Microsoft wollen auf der CES in Las Vegas (6. bis 9. Januar) einen KI-Sprachassistenten zeigen, der nicht nur Musik und Termine steuert, sondern auch Fahrerassistenzfunktionen auslöst. Beispiel: Der Satz „Park hinter dem Fahrzeug da“ startet ein automatisches Einparkmanöver. Welche Autohersteller das System übernehmen und wann, ist offen.",
+     "how": "Der Assistent nutzt die Umfeldsensoren des Autos, also Kameras, Radar und Ultraschall, um zu verstehen, welches Fahrzeug gemeint ist. Die Rechenarbeit teilt sich ein lokales KI-Modell im Auto mit der Microsoft-Cloud. Sicherheitsrelevante Befehle werden vor der Ausführung geprüft, damit kein Missverständnis zur Fahrbewegung führt.",
+     "why": "Bisher trennen Hersteller Infotainment und Fahrfunktionen streng. Die Kopplung ist ein Schritt hin zu Fahrzeugen, deren Funktionen per Software und Sprache zusammenwachsen, und ein Feld, auf dem Zulieferer wie Bosch gegen Tech-Konzerne bestehen wollen.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Autogazette",
+       "url": "https://autogazette.de/bosch/ki/neuwagen/bosch-und-microsoft-koppeln-ki-assistent-und-fahrerassistenz-989436057.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Wasserstoff",
+      "Industrie"
+     ],
+     "title": "Elektrolyseure: Ein Hersteller insolvent, ein anderer liefert 150 MW",
+     "text": "Über den norwegischen Elektrolyseurbauer HydrogenPro ist ein Insolvenzverfahren eröffnet worden. Der Vorstand fand nach siebenmonatiger Prüfung keine tragfähige Lösung, die Liquidität hätte nur bis Ende Februar 2027 gereicht. Zugleich liefert thyssenkrupp nucera für ein Projekt von Repsol und Enagás in Tarragona alkalische Elektrolyseure mit 150 Megawatt, die jährlich mehr als 22.000 Tonnen Wasserstoff erzeugen sollen.",
+     "how": "Alkalische Elektrolyseure spalten Wasser in einer Kalilauge zwischen zwei Elektroden, getrennt durch ein Diaphragma, das die Gase auseinanderhält. Die Technik ist erprobt und kommt ohne teure Edelmetalle aus. Druckelektrolyseure liefern das Gas schon verdichtet, was spätere Kompressorarbeit spart.",
+     "why": "HydrogenPro nennt als Gründe einen langsamer als erwartet wachsenden Markt, unsichere Regeln, Finanzierungsprobleme und fehlende langfristige Abnahmeverträge. Der Markt sortiert sich: Große Projekte mit fester Abnahme in Raffinerien kommen, kleinere Anbieter geraten unter Druck.",
+     "sources": [
+      {
+       "label": "H2-news",
+       "url": "https://h2-news.de/wirtschaft-unternehmen/insolvenzverfahren-ueber-elektrolyseur-hersteller-hydrogenpro-eroeffnet/"
+      },
+      {
+       "label": "ad-hoc-news",
+       "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/repsol-aktie-150-mw-elektrolyseur-geht-in-die-umsetzung/70665985"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "E-Mobilität",
+      "Laden"
+     ],
+     "title": "E-Mobilität: Rekordmonat weltweit, Schnellladen bei Aral wird billiger",
+     "text": "Im November wurden weltweit so viele Elektro- und Plug-in-Autos verkauft wie noch nie, angeführt von Europa, reine Batterieautos lagen vor Plug-in-Hybriden. In Deutschland senkt Aral Pulse ab Januar alle Ladetarife um 3 Cent je Kilowattstunde, der günstigste Tarif liegt dann bei 38 Cent, spontanes Schnellladen ohne Vertrag bei 76 Cent. BMW bestätigt zudem, dass der iX3 nach mehreren Schnellladungen hintereinander die Ladeleistung vorübergehend drosseln kann, betroffen seien weniger als 1 Prozent der ausgewerteten Fahrzeuge.",
+     "how": "Beim Schnellladen erwärmt sich die Batterie durch ihren Innenwiderstand, die Wärme wächst mit dem Quadrat des Stroms. Wird die Zelle zu warm, senkt das Batteriemanagement den Strom, um Alterung durch Lithium-Abscheidung und Zersetzung des Elektrolyten zu vermeiden. Mehrere Ladungen am Stück lassen der Kühlung wenig Zeit.",
+     "why": "Sinkende Ladepreise und hohe Verkaufszahlen machen das Elektroauto im Alltag wirtschaftlicher. Thermisches Management bleibt der Engpass für Langstrecke mit vielen Ladestopps.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Latest EV News, 19.12.",
+       "url": "https://www.latestevnews.com/briefing/2026-12-19"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {
+      "label": "Rechenzentren",
+      "text": "Nscale hat laut MIT Technology Review die Entwicklung seines bis zu 8 Gigawatt großen Campus Monarch in West Virginia vorübergehend heruntergefahren.",
+      "sources": [
+       {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+       }
+      ]
+     },
+     {
+      "label": "Luft- & Raumfahrt",
+      "text": "Kasachstan hat als 79. Staat die Artemis-Vereinbarungen unterzeichnet. Voyager 1 sendet nach einer Störung seit dem 8. Dezember wieder technische Daten, die wissenschaftlichen Daten werden noch wiederhergestellt.",
+      "sources": [
+       {
+        "label": "SpaceNexus, 18.12.",
+        "url": "https://spacenexus.us/briefing/2026-12-18.md"
+       },
+       {
+        "label": "KeepTrack Space Brief",
+        "url": "https://keeptrack.space/space-brief/space-brief-2026-12-20"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": [
+      "Markt",
+      "Konjunktur"
+     ],
+     "title": "Landtechnik-Barometer auf Zweijahrestief",
+     "text": "Der Geschäftsklimaindex des europäischen Herstellerverbands CEMA ist im Dezember um 6 Punkte auf minus 37 gefallen. Nur noch 9 Prozent der Unternehmen rechnen mit steigenden Aufträgen, 40 Prozent erwarten sinkende Umsätze, für 2027 liegt die Umsatzprognose im Mittel bei null. Der Auftragsbestand reichte im November nur für 2,9 Produktionsmonate, so wenig wie seit sieben Jahren nicht zur Saison. Die Lage für Ackerbautechnik bewerten die Firmen so schlecht wie nie in der Umfrage, bei Technik für die Tierhaltung sind dagegen 77 Prozent zufrieden.",
+     "points": [
+      "Personal: 26 Prozent der Hersteller planen, Stammpersonal abzubauen, 53 Prozent wollen Leiharbeit reduzieren.",
+      "Händler in Deutschland: 13. Umsatzrückgang in Folge, neue Maschinen minus 7,5 Prozent, gebrauchte minus 4,1 Prozent.",
+      "Kleiner Lichtblick: Im November wurden in Deutschland 1.741 neue Traktoren zugelassen, die Agrarzeitung sieht „kleine Lichtblicke“, aber nicht in allen Leistungsklassen."
+     ],
+     "why": "Für CLAAS und alle Mähdrescher- und Häckslerhersteller ist die Ackerbau-Schwäche der entscheidende Wert: Getreidepreise und Zinsen drücken auf Investitionen. Händler locken mit Frühbezugsrabatten, Kverneland etwa mit 6 Prozent auf Boden- und Sätechnik bis Ende Dezember.",
+     "sources": [
+      {
+       "label": "agrarwelt",
+       "url": "https://www.agrarwelt.com/landtechnik-konjunktur-im-tief-was-kaeufer-2027-erwarten-koennen/"
+      },
+      {
+       "label": "Agrarzeitung",
+       "url": "https://agrarzeitung.de/technik/nachrichten/vdma-landtechnik-zulassungen-fuer-traktoren-im-november-160693"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI",
+      "Autonomie"
+     ],
+     "title": "Jahresbilanz USA: KI-Spritzen wächst, Autonomie spart Maschinen",
+     "text": "Deeres See & Spray kam 2026 in den USA und Kanada auf etwa 6,5 Millionen Acres, rund 2,6 Millionen Hektar, 30 Prozent mehr als im Vorjahr, die zweite Generation folgt 2027. Ein Landwirt in Kentucky säte 900 Acres Mais autonom mit einem John Deere 6130E und einem Nachrüstsatz von Sabanto für rund 70.000 Dollar. Er verkaufte daraufhin zwei 40-Fuß-Sämaschinen, zwei große Traktoren und einen Mähdrescher.",
+     "how": "Kameras am Spritzgestänge erkennen in Echtzeit grüne Pflanzen zwischen den Reihen, ein neuronales Netz unterscheidet Unkraut von Kultur. Jede Düse wird einzeln per Magnetventil geschaltet, nur dort wird gespritzt. Bei der Nachrüst-Autonomie übernehmen RTK-GPS, Lenkaktor und Sensoren zur Hinderniserkennung die Fahrt, der Landwirt überwacht per Tablet.",
+     "why": "AGCO hat seinem Nachrüstsystem PTx Trimble OutRun im Dezember den Nachtbetrieb hinzugefügt, Case IH bietet SenseApply an. Die Skepsis bleibt: In einer Purdue-Umfrage unter 400 Landwirten sahen 52 Prozent keinen nennenswerten Nutzen durch KI.",
+     "single": true,
+     "sources": [
+      {
+       "label": "DTN Progressive Farmer",
+       "url": "https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/12/18/farmers-put-ai-autonomy-test-2026"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Messen",
+      "Traktoren"
+     ],
+     "title": "LAMMA-Vorschau Teil 2: AGCO-Traktoren und Spot-Spritze mit 222 Düsen",
+     "text": "Zur Landtechnikmesse LAMMA im Januar bringt Massey Ferguson den MF 7S Mark 2 mit sechs Modellen von 170 bis 245 PS, AGCO-Power-Sechszylinder Core75 und Dyna-VT, er ist bereits „Machine of the Year“ der Messe. Valtra zeigt eine neue T-Serie im selben Leistungsbereich mit demselben Motor. Kverneland stellt Rundballenpressen vor, darunter die Festkammerpresse 6500F mit 18 Walzen und die FastBale, die ohne Anhalten presst und wickelt.",
+     "how": "Opicos Frontspritze Rumex RXF900 arbeitet auf 9 Metern mit sechs Kameras, zwölf Leuchten und 222 einzeln geschalteten Flachstrahldüsen im Abstand von 40 Millimetern. Die Beleuchtung macht die Bilderkennung unabhängig vom Tageslicht, so kann auch nachts gezielt gegen Ampfer gespritzt werden.",
+     "why": "Mittelklasse-Traktoren um 200 PS sind das Volumensegment in Europa, CLAAS konkurriert hier mit dem Arion. Dass AGCO zwei Marken mit demselben Motor und Getriebekonzept parallel erneuert, zeigt, wie stark Plattformen über Marken hinweg geteilt werden.",
+     "sources": [
+      {
+       "label": "top agrar",
+       "url": "https://www.topagrar.com/technik/news/das-sind-die-spannenden-landtechnikneuheiten-auf-der-lamma-2027-20032235.html"
+      },
+      {
+       "label": "Agriland",
+       "url": "https://www.agriland.ie/farming-news/lamma-2027-awards-all-the-innovation-winners/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Agritechnica",
+      "Digitalisierung"
+     ],
+     "title": "Agritechnica 2027 steht unter „Connecting Agricultural Intelligence“",
+     "text": "Die Weltleitmesse Agritechnica im November 2027 in Hannover hat ihr Leitthema: „Connecting Agricultural Intelligence“. Die Agrarzeitung sieht damit eine neue Entwicklungsstufe eingeläutet, in der Maschinen zunehmend mitdenken. John Deere hat nach eigenen Angaben inzwischen fast 1,3 Millionen vernetzte Maschinen im Feld.",
+     "how": "Vernetzte Maschinen senden Positions-, Maschinen- und Ertragsdaten per Mobilfunk oder Satellit an Plattformen wie Deeres Operations Center oder CLAAS connect. Dort werden sie mit Karten und Wetterdaten verknüpft. KI-Assistenten sollen diese Daten künftig per Frage und Antwort zugänglich machen.",
+     "why": "Die Messe setzt den Rahmen für die Neuheiten der nächsten zwei Jahre.",
+     "sources": [
+      {
+       "label": "Agrarzeitung",
+       "url": "https://agrarzeitung.de/technik/nachrichten/ausblick-2027-immer-mehrmaschinen-denken-mit-160774"
+      },
+      {
+       "label": "AgNavigator",
+       "url": "https://www.agnavigator.com/Article/2026/12/01/john-deeres-innovation-agenda-for-2027-insights-from-matt-percy/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {
+      "label": "John Deere",
+      "text": "Deere will 2027 in den USA und Kanada den Kauf und die Verlängerung von Technik-Lizenzen per Selbstbedienung ermöglichen. Die Satellitenverbindung JDLink Boost ist nun auch in Kanada und Australien verfügbar.",
+      "sources": [
+       {
+        "label": "AgNavigator",
+        "url": "https://www.agnavigator.com/Article/2026/12/01/john-deeres-innovation-agenda-for-2027-insights-from-matt-percy/"
+       }
+      ]
+     },
+     {
+      "label": "CNH · Case IH · New Holland · STEYR",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "AGCO · Fendt · Massey Ferguson · Valtra",
+      "text": "Neben MF 7S Mark 2 und Valtra T (siehe oben) erhält die Fendt Forage Quality Cam Bronze bei den LAMMA-Innovationspreisen.",
+      "sources": [
+       {
+        "label": "Agriland",
+        "url": "https://www.agriland.ie/farming-news/lamma-2027-awards-all-the-innovation-winners/"
+       }
+      ]
+     },
+     {
+      "label": "Kubota",
+      "text": "Kverneland gewährt bis Ende Dezember 6 Prozent Frühbezugsrabatt auf Boden- und Sätechnik, im Januar und Februar noch 3 Prozent.",
+      "sources": [
+       {
+        "label": "agrarwelt",
+        "url": "https://www.agrarwelt.com/landtechnik-konjunktur-im-tief-was-kaeufer-2027-erwarten-koennen/"
+       }
+      ]
+     },
+     {
+      "label": "Krone",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Pöttinger, Väderstad",
+      "text": "Pöttinger zeigt auf der LAMMA die pneumatische Sämaschine Aerosem M mit geteiltem Tank bis 2.000 Liter, Väderstad die Einzelkornsämaschine Tempo T 6–7.",
+      "sources": [
+       {
+        "label": "top agrar",
+        "url": "https://www.topagrar.com/technik/news/das-sind-die-spannenden-landtechnikneuheiten-auf-der-lamma-2027-20032235.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": [
+      "Öl",
+      "Iran"
+     ],
+     "title": "Öl: Stärkste Woche seit zwei Monaten",
+     "text": "Brent schloss am Freitag bei 90,02 Dollar je Barrel und damit 5,5 Prozent über dem Vorwochenstand, die US-Sorte WTI bei 81,25 Dollar. Auslöser waren Angriffe des Iran auf mindestens acht Tanker an einem einzigen Tag, so viele wie seit Kriegsbeginn im Februar nicht. Der Jahreshöchststand lag Ende April bei 118,03 Dollar.",
+     "why": "Höhere Energiepreise schlagen über Diesel und Dünger direkt auf die Kosten der Landwirtschaft durch. Laut Internationaler Energieagentur sank das weltweite Ölangebot im November um 2,3 Millionen Barrel pro Tag.",
+     "single": true,
+     "sources": [
+      {
+       "label": "The National",
+       "url": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rechenzentren",
+      "Energie"
+     ],
+     "title": "Goldman: 28 Gigawatt mehr für US-Rechenzentren im Jahr 2027",
+     "text": "Goldman Sachs erwartet, dass die Leistung der US-Rechenzentren 2027 um 28 Gigawatt auf 92 Gigawatt steigt, ein Plus von 44 Prozent. 2026 kamen nur 18 Gigawatt hinzu, für 2028 zeigen die Planungen sogar 52 Gigawatt. Die durchschnittliche Anlagengröße wächst von 31 auf 49 Megawatt, Virginia und Texas stellen gut ein Drittel des Zubaus.",
+     "why": "Der Ausbau treibt Aufträge für Turbinen, Transformatoren, Kühlung und Schaltanlagen, ein Geschäft für Siemens Energy, ABB und Schneider. Die Analysten warnen: Je weiter ein Termin in der Zukunft liegt, desto höher das Risiko, dass er sich verschiebt.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Tribune India/ANI",
+       "url": "https://tribuneindia.com/news/ai-infrastructure-buildout/us-data-center-power-capacity-likely-to-rise-by-28-gw-in-2027-goldman-sachs"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Börse",
+      "Termine"
+     ],
+     "title": "Drei Handelstage bis Weihnachten",
+     "text": "In Frankfurt wird nur bis Mittwoch gehandelt, Xetra öffnet nach den Feiertagen am 28. Dezember wieder. Wichtigste Termine: heute der Bundesbank-Monatsbericht, am Dienstag Zahlen von Hornbach und das US-Verbrauchervertrauen, am Mittwoch um 14:30 Uhr US-Wachstum, Einkommen und der Preisindex PCE. Am Mittwoch tritt auch die Zinserhöhung der EZB in Kraft, der Einlagensatz steigt auf 2,75 Prozent.",
+     "why": "Bei dünnem Handel vor den Feiertagen können einzelne Daten stärkere Ausschläge auslösen. Der DAX liegt nach dem Schlussspurt am Freitag rund 6 Prozent unter seinem Rekord vom November.",
+     "single": true,
+     "sources": [
+      {
+       "label": "MS Aktuell",
+       "url": "https://ms-aktuell.de/welt/dax-wochenausblick-18-12-2026/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Industrie",
+      "Siemens"
+     ],
+     "title": "Siemens-Chef wirbt in Brüssel für schlankere Datenregeln",
+     "text": "Roland Busch fordert von der EU Nachbesserungen am Data Act und mehr Tempo bei Reformen in Deutschland. Siemens investiert nach seinen Angaben 500 Mio. Euro in Erlangen, 200 Mio. in Amberg und 300 Mio. in Frankfurt und Offenbach. Über die Abspaltung des 34,1-Prozent-Anteils an Siemens Healthineers stimmt die Hauptversammlung am 11. Februar ab.",
+     "why": "Für Industriekonzerne mit vernetzten Maschinen regelt der Data Act, wer die Betriebsdaten nutzen darf, das betrifft auch Landtechnikhersteller.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ad-hoc-news",
+       "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/siemens-chief-presses-brussels-on-data-rules-as-analysts-weigh-healthineers-vote/70685795"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Krypto"
+     ],
+     "title": "Bitcoin pendelt um 46.000 Dollar, Anleger flüchten aus ETFs",
+     "text": "Bitcoin notierte am Sonntag bei rund 46.461 Dollar, gut 9 Prozent über dem Tief vom Mittwoch bei 42.450 Dollar. Aus US-Bitcoin-ETFs flossen in der vergangenen Woche netto rund 902 Mio. Dollar ab. Der Angst-und-Gier-Index steht bei 13, das gilt als „extreme Angst“.",
+     "why": "Zinserhöhungen von Fed, EZB und Bank of Japan im Dezember entziehen spekulativen Anlagen Geld.",
+     "sources": [
+      {
+       "label": "FinanceFeeds",
+       "url": "https://financefeeds.com/de/bitcoin-kurs-haelt-wiedererholung-fear-greed-index/"
+      },
+      {
+       "label": "The Coin Republic",
+       "url": "https://www.thecoinrepublic.com/de/2026/12/20/der-bitcoin-kurs-strebt-die-48-600-dollar-marke-an-waehrend-die-bullen-vor-einem-entscheidenden-erneuten-test-stehen/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": [
+      "Iran",
+      "Schifffahrt"
+     ],
+     "title": "Revolutionsgarden drohen Umladungen auf See",
+     "text": "Die iranischen Revolutionsgarden wollen Umladungen von Rohöl zwischen Schiffen künftig „mit größerer Sensibilität“ überwachen. US-Präsident Trump hatte gesagt, die US-Blockade habe die iranischen Ölexporte über See von rund 2 Millionen Barrel täglich auf „absolut null“ gedrückt. Für die Meerenge gilt nach der wetterbedingten Sperrung am Wochenende bis Montagmittag eine weitere Sturmwarnung.",
+     "why": "Öleinnahmen machen etwa ein Drittel des iranischen Haushalts aus, Umladungen auf See sind ein Weg, die Blockade zu umgehen. Ein Experte sieht bei den jüngsten Angriffen Drohnen statt Minen als Waffe.",
+     "sources": [
+      {
+       "label": "The National",
+       "url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/"
+      },
+      {
+       "label": "Iran International",
+       "url": "https://www.iranintl.com/en/202612207717"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Ukraine",
+      "Russland"
+     ],
+     "title": "Erneuter Großangriff auf die Krimbrücke",
+     "text": "Die Ukraine hat die bereits beschädigte Krimbrücke nach russischen Angaben mit mehr als 200 Drohnen und Raketen angegriffen, der Verkehr ist eingestellt. Kiews Armee meldet Treffer an Bogen, Pfeiler und Gleisen. Beide Seiten haben zugleich dreitägige Feuerpausen vereinbart: vom 24. bis 26. Dezember, zu Neujahr und vom 6. bis 8. Januar.",
+     "why": "Die Brücke ist die wichtigste Landverbindung Russlands zur Krim, für Nachschub wie für Zivilverkehr. Ob die Feuerpausen halten, ist der nächste Test für die Verhandlungen.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ABC News/AFP",
+       "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "USA",
+      "Kuba"
+     ],
+     "title": "Washington erhöht den Druck auf Havanna",
+     "text": "Kuba hat angekündigt, mehr als 700 Gefangene zu begnadigen oder freizulassen, offiziell als humanitäre Geste. Das Pentagon plant derweil rund 200 zusätzliche Soldaten in Guantanamo, laut Verteidigungsministerium zu Übungszwecken. Trump sagte, mit Kuba werde in den nächsten zwei Jahren „etwas passieren“, an Militär denke er „noch nicht“.",
+     "why": "Seit Jahresbeginn gilt eine faktische US-Ölblockade gegen die Insel. Die Gespräche zwischen beiden Ländern sind laut kubanischer Seite festgefahren.",
+     "single": true,
+     "sources": [
+      {
+       "label": "NPR",
+       "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": [
+      "Konjunktur",
+      "Bundesbank"
+     ],
+     "title": "Bundesbank: Mehr Wachstum, aber auch mehr Inflation",
+     "text": "Die Bundesbank erwartet für 2026 ein Wachstum von 1,0 Prozent und für 2027 von 1,1 Prozent, im Juni hatte sie für 2027 noch 0,8 Prozent vorhergesagt. Zugleich soll die Inflation 2027 auf 3,2 Prozent steigen, nach 2,7 Prozent in diesem Jahr. Treiber sind höhere Staatsausgaben und steigende Exporte, die Preise zieht vor allem die teurere Energie nach oben.",
+     "why": "Präsident Joachim Nagel nennt die Konjunktur „stärker als in der Juni-Prognose erwartet“. Bremsend wirken Demografie, Bürokratie und Konkurrenz aus China, das Potenzialwachstum liegt nur bei etwa 0,4 Prozent pro Jahr. Heute um 12 Uhr folgt der Monatsbericht.",
+     "sources": [
+      {
+       "label": "Bundesbank",
+       "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294"
+      },
+      {
+       "label": "ARIVA/dpa-AFX",
+       "url": "https://www.ariva.de/news/bundesbank-erwartet-anhaltenden-aufschwung-in-deutschland-12246164"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Bahn",
+      "Unfall"
+     ],
+     "title": "Tödlicher ICE-Unfall bei Potsdam, Umleitungen dauern an",
+     "text": "Kurz nach Mitternacht zum Samstag hat der ICE 655 von Bonn nach Berlin an einem Bahnübergang zwischen Potsdam und Werder ein Auto mit zwei Insassen erfasst. Der Triebkopf entgleiste und wurde per Kran zurück aufs Gleis gehoben, die rund 120 Fahrgäste blieben unverletzt. Ein Gleis ist wieder frei, Züge aus Hannover und Kassel werden über Golm und Saarmund umgeleitet, auch ICE-Verbindungen nach Frankfurt und Stuttgart sind eingeschränkt.",
+     "why": "Kurz vor Weihnachten trifft die Störung eine der meistbefahrenen Fernverkehrsachsen. Wann die Umleitungen enden, hat die Bahn noch nicht mitgeteilt.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ARIVA/dpa-AFX",
+       "url": "https://www.ariva.de/news/roundup-weiter-verzoegerungen-im-zugverkehr-nach-toedlichem-12247432"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": [
+   "Strömungslehre",
+   "Hydraulik",
+   "Raketentechnik"
+  ],
+  "title": "Kavitation: Wenn Wasser kalt kocht",
+  "lede": "Die Turbopumpen eines Starship-Triebwerks fördern Treibstoff in gewaltigen Mengen, die Hydraulikpumpe eines Traktors arbeitet viel bescheidener. Beide kämpfen gegen denselben Feind: Kavitation. Dabei siedet eine Flüssigkeit, ohne heiß zu sein, und die zusammenfallenden Dampfblasen fressen sich in Stahl.",
+  "numbers": [
+   {
+    "value": "2,3 kPa",
+    "label": "Dampfdruck von Wasser bei 20 °C, unterhalb dieses Drucks beginnt es zu sieden"
+   },
+   {
+    "value": "14 m/s",
+    "label": "reichen rechnerisch, damit ruhendes Wasser bei 1 bar seinen Druck nach Bernoulli bis auf den Dampfdruck verliert"
+   },
+   {
+    "value": "rund 10 m",
+    "label": "beträgt die theoretisch größte Saughöhe für kaltes Wasser, bei 60 °C nur noch etwa 8,3 m"
+   },
+   {
+    "value": "92 µs",
+    "label": "dauert der Kollaps einer 1-Millimeter-Dampfblase bei 1 bar Druckunterschied (Rayleigh-Formel)"
+   }
+  ],
+  "parts": [
+   {
+    "heading": "Sieden ohne Hitze",
+    "text": "Wasser siedet, wenn sein Druck unter den Dampfdruck fällt. Auf Meereshöhe liegt dieser Punkt bei 100 °C, weil dort der Dampfdruck 1 bar erreicht. Senkt man umgekehrt den Druck, siedet Wasser schon bei Zimmertemperatur: Bei 20 °C genügen 2,3 Kilopascal, gut zwei Prozent des Luftdrucks. Genau das passiert in schnellen Strömungen. Nach Bernoulli tauscht eine Strömung statischen Druck gegen Geschwindigkeit. Wo die Flüssigkeit beschleunigt, an der Saugseite eines Pumpenrads, hinter einer Ventilkante oder an einer Propellerspitze, kann der lokale Druck unter den Dampfdruck sinken. Dann bilden sich schlagartig Dampfblasen, die Flüssigkeit kavitiert, vom lateinischen cavitas für Hohlraum."
+   },
+   {
+    "heading": "Der Kollaps ist das Problem",
+    "text": "Die Blasen selbst wären harmlos. Gefährlich wird es, wenn sie mit der Strömung in Bereiche höheren Drucks wandern. Dort kondensiert der Dampf, und die umgebende Flüssigkeit stürzt in den Hohlraum. Lord Rayleigh berechnete 1917, wie schnell das geht: Eine Blase mit einem Millimeter Radius fällt bei einem Bar Druckunterschied in etwa 92 Mikrosekunden zusammen. Sitzt die Blase an einer Wand, kollabiert sie unsymmetrisch und schießt einen feinen Flüssigkeitsstrahl gegen die Oberfläche. Die örtlichen Druckspitzen sind so hoch, dass sie bei millionenfacher Wiederholung selbst gehärteten Stahl ermüden. Übrig bleibt die typische schwammartige, wie angefressen wirkende Oberfläche."
+   },
+   {
+    "heading": "Woran man Kavitation erkennt",
+    "text": "Kavitierende Pumpen klingen, als würden sie Kies fördern: ein prasselndes, knatterndes Geräusch. Gleichzeitig sinken Förderhöhe und Wirkungsgrad, weil Dampf statt Flüssigkeit Raum einnimmt. Vibrationen belasten Lager und Dichtungen. Bei Schiffspropellern erzeugt Kavitation Lärm, den U-Boote um jeden Preis vermeiden, und bei Wasserturbinen ist sie einer der Hauptgründe für Instandsetzungen. Es gibt auch eine verwandte Erscheinung in Ölen: Hydrauliköl enthält gelöste Luft, die bei Unterdruck ausperlt. Diese Gaskavitation, auch Pseudokavitation genannt, setzt schon bei höheren Drücken ein als die echte Dampfkavitation und schadet ebenfalls."
+   },
+   {
+    "heading": "Die Kennzahl: NPSH",
+    "text": "Pumpenbauer arbeiten mit dem NPSH-Wert, der Haltedruckhöhe. Sie gibt an, wie viele Meter Flüssigkeitssäule am Pumpeneintritt über dem Dampfdruck übrig sind. Die Anlage stellt einen Wert bereit, NPSH verfügbar, die Pumpe braucht einen Mindestwert, NPSH erforderlich, den der Hersteller misst. Ist der verfügbare Wert kleiner, kavitiert die Pumpe. In der Praxis rechnet man mit einem Sicherheitsabstand von einem halben bis einem Meter. Verfügbare Haltedruckhöhe kostet alles, was den Eintrittsdruck senkt: große Saughöhe, lange und enge Saugleitungen, Filter, Bögen und warme Flüssigkeit mit hohem Dampfdruck."
+   },
+   {
+    "heading": "Raketen: Tanks unter Druck",
+    "text": "Raketentriebwerke treiben die Sache auf die Spitze. Ihre Turbopumpen drehen mit zehntausenden Umdrehungen pro Minute, und der Treibstoff ist tiefkalt nahe seinem Siedepunkt gelagert, hat also wenig Abstand zum Dampfdruck. Zwei Maßnahmen helfen: Die Tanks werden mit Gas unter Überdruck gesetzt, beim Starship mit verdampftem eigenen Treibstoff, und vor dem Hauptlaufrad sitzt ein Inducer, ein schraubenförmiges Vorlaufrad. Es hebt den Druck behutsam an und toleriert dabei selbst etwas Kavitation, damit das Hauptrad blasenfrei arbeitet. Auch die Beschleunigung der Rakete hilft, weil sie die Flüssigkeitssäule im Tank schwerer macht und so den Druck am Pumpeneintritt erhöht."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Bernoulli entlang einer Stromlinie",
+    "expr": "p_{1} + ½ · ρ · v_{1}^{2} = p_{2} + ½ · ρ · v_{2}^{2}",
+    "legend": "p statischer Druck, ρ Dichte, v Geschwindigkeit; wo v steigt, fällt p"
+   },
+   {
+    "label": "Kavitationszahl",
+    "expr": "σ = (p − p_{D}) / (½ · ρ · v^{2})",
+    "legend": "p_{D} Dampfdruck; je kleiner σ, desto eher kavitiert die Strömung"
+   },
+   {
+    "label": "Verfügbare Haltedruckhöhe (Pumpe über dem Flüssigkeitsspiegel)",
+    "expr": "NPSH_{a} = (p_{0} − p_{D}) / (ρ · g) − H_{s} − h_{V}",
+    "legend": "p_{0} Druck auf dem Flüssigkeitsspiegel, H_{s} geodätische Saughöhe, h_{V} Verlusthöhe der Saugleitung"
+   },
+   {
+    "label": "Kollapszeit einer Blase (Rayleigh)",
+    "expr": "t_{c} ≈ 0,915 · R_{0} · √(ρ / Δp)",
+    "legend": "R_{0} Anfangsradius, Δp Druckunterschied zwischen Umgebung und Blase"
+   }
+  ],
+  "practice": {
+   "heading": "Auf dem Hof: Güllepumpe, Feldspritze, Hydraulik im Winter",
+   "text": "Eine Kreiselpumpe saugt Wasser aus 4 Metern Tiefe, die Saugleitung verliert 1,5 Meter. Bei 20 °C bleiben rechnerisch 10,1 − 4 − 1,5 = 4,6 Meter NPSH verfügbar. Braucht die Pumpe laut Datenblatt 5 Meter, kavitiert sie, obwohl sie scheinbar ordentlich arbeitet. Bei 60 °C warmem Wasser schrumpft der Wert sogar auf 2,8 Meter. Abhilfe schaffen kürzere, weitere Saugschläuche, saubere Filter und eine Pumpe, die tiefer sitzt. Im Winter kommt beim Traktor ein Sonderfall hinzu: Kaltes Hydrauliköl ist zähflüssig, die Druckverluste in der Saugleitung steigen stark, und die Pumpe kann direkt nach dem Kaltstart Gas- und Dampfblasen ziehen. Deshalb empfehlen Hersteller, Hydraulik und Zapfwelle erst nach kurzer Warmlaufphase voll zu belasten und auf die vorgeschriebene Ölviskosität zu achten."
+  },
+  "takeaway": "Kavitation entsteht, wenn eine Flüssigkeit so schnell strömt oder so schwach angesaugt wird, dass ihr Druck unter den Dampfdruck fällt. Gegenmittel sind immer dieselben: Druck am Eintritt hoch halten, Strömung beruhigen, Verluste klein halten und die Flüssigkeit kühl.",
+  "sources": [
+   {
+    "label": "Cosmic Herald (Starship-Flug 16)",
+    "url": "https://cosmicherald.com/article/starship-flight-16-scrubbed-ground-propellant-leak-retry-december-2026"
+   },
+   {
+    "label": "Wikipedia: Kavitation",
+    "url": "https://de.wikipedia.org/wiki/Kavitation"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "when": "Mo 21.12.",
+   "cat": "tech",
+   "text": "Starship-Flug 16, Startfenster 22 bis 23:15 Uhr MEZ, Übertragung etwa 30 Minuten vorher. Um 12 Uhr erscheint der Monatsbericht der Bundesbank."
+  },
+  {
+   "when": "Di 22.12.",
+   "cat": "tech",
+   "text": "Ariane 6 mit Metop-SGB1 um 1:36 Uhr MEZ aus Kourou. Ersatztermin für Starship, danach Pause bis 4. Januar."
+  },
+  {
+   "when": "Di 22.12.",
+   "cat": "markt",
+   "text": "Quartalszahlen von Hornbach, US-Verbrauchervertrauen um 16 Uhr. Der Agrarhändler BayWa legt um 14 Uhr Zahlen vor."
+  },
+  {
+   "when": "Mi 23.12.",
+   "cat": "markt",
+   "text": "US-Wachstum, Einkommen und PCE-Preisindex um 14:30 Uhr. Zinserhöhung der EZB tritt in Kraft, letzter Handelstag in Frankfurt vor Weihnachten."
+  },
+  {
+   "when": "Do 24.12.",
+   "cat": "welt",
+   "text": "Beginn der vereinbarten dreitägigen Feuerpause zwischen Russland und der Ukraine (bis 26.12.)."
+  },
+  {
+   "when": "Mi 06.01.",
+   "cat": "tech",
+   "text": "Technikmesse CES in Las Vegas (bis 09.01.), unter anderem mit dem KI-Assistenten von Bosch und Microsoft."
+  },
+  {
+   "when": "Mi 20.01.",
+   "cat": "agrar",
+   "text": "Landtechnikmesse LAMMA 2027 in Birmingham (bis 21.01.). Die Grüne Woche in Berlin läuft bereits ab 15.01."
+  }
+ ]
+}
