@@ -1,0 +1,674 @@
+{
+ "schema": 2,
+ "date": "2026-12-23",
+ "edition": "Mittwochsausgabe · Meldungen der letzten 24 Stunden",
+ "brief": [
+  {
+   "cat": "tech",
+   "text": "SpaceX hat erstmals eine komplette Orbitalrakete zurückgeholt: Nach rund 22,5 Stunden im All fing der Startturm in Texas auch die Starship-Oberstufe Ship 43, die beim Wiedereintritt nur wenige Hitzeschutzkacheln verlor."
+  },
+  {
+   "cat": "tech",
+   "text": "Laut Reuters haben ByteDance, Alibaba und Tencent zugesagt, mehr als 2 Millionen KI-Chips vom Typ Crescent Island bei Intel abzunehmen, während Nvidia seine China-Lieferungen ausgesetzt hat."
+  },
+  {
+   "cat": "tech",
+   "text": "Das Lufttaxi von Embraer-Tochter Eve hat zum ersten Mal den vollständigen Übergang vom Schwebe- in den Flügelflug geschafft und erreichte dabei 85 Knoten."
+  },
+  {
+   "cat": "tech",
+   "text": "Toyota hält an seinem Zeitplan fest und will Festkörperbatterien 2027 oder 2028 auf den Markt bringen, zunächst in kleinen Stückzahlen."
+  },
+  {
+   "cat": "tech",
+   "text": "In der EU wurden von Januar bis November gut 2,5 Millionen Elektroautos neu zugelassen, 51 Prozent mehr als im Vorjahr; im November lag der Marktanteil bei fast 32 Prozent."
+  },
+  {
+   "cat": "agrar",
+   "text": "CLAAS hat auf seinem Campus in Omaha ein neues Entwicklungs- und Testzentrum eröffnet, das nun alle nordamerikanischen Erprobungen bündelt."
+  },
+  {
+   "cat": "markt",
+   "text": "Das US-Gesetz gegen KI-Chip-Exporte nach China drückte den Nasdaq um 1,08 Prozent, Nvidia verlor 4,6 Prozent und wurde zusätzlich von S&P auf AA- herabgestuft."
+  },
+  {
+   "cat": "welt",
+   "text": "US-Präsident Trump will heute um 22 Uhr MEZ das erste große Agrargesetz seit 2018 unterzeichnen, das über zehn Jahre rund 1,4 Billionen Dollar umfasst."
+  }
+ ],
+ "markets": {
+  "asOf": "Schlusskurse Dienstag, 22.12.2026; Brent: Settlement Februar-Kontrakt; Bitcoin: Stand Mittwoch, 23.12., 1 Uhr MEZ",
+  "quotes": [
+   {
+    "name": "DAX",
+    "value": "25.939,93",
+    "chg": 0.59,
+    "sub": "vierter Gewinntag in Folge"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7.318,07",
+    "chg": -0.42,
+    "sub": "Gewinnserie nach vier Tagen beendet"
+   },
+   {
+    "name": "Nasdaq Comp.",
+    "value": "24.745,98",
+    "chg": -1.08,
+    "sub": "Chipwerte unter Druck"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "49.781,23",
+    "chg": -0.04,
+    "sub": "nahezu unverändert"
+   },
+   {
+    "name": "Brent",
+    "value": "93,90 $",
+    "chg": 3.6,
+    "sub": "höchster Schluss seit 2. Dezember"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "47.932 $",
+    "chg": 6.45,
+    "sub": "24-Stunden-Änderung; Stimmungsindex bei 10"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": [
+      "Raumfahrt",
+      "Starship"
+     ],
+     "title": "Starship: Erstmals eine ganze Orbitalrakete zurück am Turm",
+     "text": "Was am Montag mit dem Fang des Boosters begann, hat SpaceX am Dienstagabend vollendet: Rund 22,5 Stunden nach dem Start von Flug 16 fingen die Greifarme des Startturms in Starbase auch die Oberstufe Ship 43, laut Starlust gegen 20:47 Uhr MEZ. Zuvor hatte das Schiff 24 Starlink-Satelliten der dritten Generation ausgesetzt. Beim Wiedereintritt mit Temperaturen um 1.425 Grad Celsius gingen nach Angaben von Universe Today nur ein paar Hitzeschutzkacheln verloren. Elon Musk schrieb, beide Stufen seien in gutem Zustand und würden erneut fliegen.",
+     "how": "Die Oberstufe fällt im Bauchflug durch die Atmosphäre und bremst dabei mit ihrem keramischen Hitzeschild von rund 7,8 Kilometern pro Sekunde fast vollständig ab. Klappen an Bug und Heck steuern sie wie ein Fallschirmspringer. Erst kurz vor dem Boden zünden die Triebwerke, drehen das Schiff in die Senkrechte und lassen es zwischen die Turmarme schweben, die es an seitlichen Zapfen auffangen.",
+     "why": "Bisher wurde bei jeder Orbitalrakete mindestens eine Stufe weggeworfen. Kann SpaceX beide Stufen schnell und ohne große Überholung wieder starten, sinken die Kosten pro Kilogramm drastisch. Als nächste Schritte nennt SpaceX Starts vom Kennedy Space Center ab 2027 und möglicherweise schon im Frühjahr die erste Treibstoffübergabe zwischen zwei Schiffen im Orbit, die für die Mondpläne der NASA nötig ist.",
+     "sources": [
+      {
+       "label": "Universe Today",
+       "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability"
+      },
+      {
+       "label": "Starlust",
+       "url": "https://starlust.org/spacex-starship-flight-16-the-holy-grail-of-rocketry-is-finally-achieved/"
+      },
+      {
+       "label": "The Next Web",
+       "url": "https://thenextweb.com/news/starship-flight-16-booster-catch-ship-tuesday-operational"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI-Chips",
+      "China"
+     ],
+     "title": "Intel springt in Chinas Nvidia-Lücke",
+     "text": "Nach einem Reuters-Bericht, der sich auf drei Quellen stützt, haben ByteDance, Alibaba und Tencent zugesagt, mehr als 2 Millionen KI-Chips vom Typ Crescent Island bei Intel abzunehmen. Feste Bestellungen gibt es noch nicht, der Wert wird auf 16 bis 22 Milliarden Dollar geschätzt, der Stückpreis auf 8.000 bis 11.000 Dollar. Intel will mehr als 500.000 Chips pro Jahr liefern können und strebt eine Million an, die Serienfertigung soll im zweiten Quartal 2027 beginnen. Nvidia hat die Auslieferung seiner China-Variante RTX Pro 5500 ausgesetzt.",
+     "how": "Crescent Island ist ein Grafikprozessor, der nicht für das Training großer Modelle, sondern für die Inferenz gedacht ist, also das Ausführen fertiger Modelle. Solche Chips brauchen vor allem viel und günstigen Speicher und eine gute Energieeffizienz, weniger die extreme Rechenleistung und die schnellen Chip-zu-Chip-Verbindungen der Trainingsbeschleuniger. Damit können sie unter den Leistungsschwellen der US-Exportregeln bleiben.",
+     "why": "Der Bericht zeigt, wie schnell sich der Markt verschiebt, wenn Washington die Regeln verschärft: Was Nvidia nicht liefern darf oder will, übernehmen andere. Für Intel, das mehr als ein Fünftel seines Umsatzes in China macht, wäre es der erste große Erfolg im KI-Beschleunigergeschäft. Intel erklärte nur, man halte sich strikt an geltendes Recht.",
+     "single": true,
+     "note": "Bericht auf Basis anonymer Quellen",
+     "sources": [
+      {
+       "label": "The Next Web (Reuters)",
+       "url": "https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Luftfahrt",
+      "eVTOL"
+     ],
+     "title": "Eve-Lufttaxi fliegt erstmals ganz auf dem Flügel",
+     "text": "Der Prototyp des elektrischen Lufttaxis von Embraer-Tochter Eve hat in Gavião Peixoto in Brasilien den vollständigen Übergang vom senkrechten Schwebeflug in den Flügelflug geschafft. Der unbemannte Erprobungsträger erreichte 85 Knoten, knapp unter dem Jahresziel von 90 Knoten. Es war der achte und letzte Flug der Transitions-Testreihe, gut ein Jahr nach dem Erstflug. Anfang 2027 beginnt der Bau von sechs serienkonformen Prototypen, bemannte Flüge sind für die zweite Jahreshälfte geplant, die Zulassung in Brasilien für 2028.",
+     "how": "Acht Hubrotoren tragen das Fluggerät beim Start, ein Schubpropeller am Heck beschleunigt es nach vorn. Mit wachsender Geschwindigkeit übernimmt der Flügel immer mehr Auftrieb, bis die Flugsteuerung die Hubrotoren abschaltet. Zur Landung schaltet sie die Rotoren automatisch wieder zu. Mehr zur Physik dahinter im heutigen Wissensbeitrag.",
+     "why": "Die Transition ist die heikelste Phase jedes Lufttaxis mit getrennten Hub- und Vortriebssystemen: Der Flügel trägt erst bei genug Fahrt, die Rotoren kosten viel Energie. Wer diesen Übergang sicher beherrscht, kann im Reiseflug effizient fliegen und kommt mit kleineren Batterien aus.",
+     "sources": [
+      {
+       "label": "AIN",
+       "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-22/eve-achieves-full-evtol-wing-borne-transition-flight"
+      },
+      {
+       "label": "Aviation Week",
+       "url": "https://aviationweek.com/aerospace/advanced-air-mobility/eve-achieves-year-end-uncrewed-evtol-transition-objective"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Batterie",
+      "E-Mobilität"
+     ],
+     "title": "Toyota bleibt bei Festkörperakkus für 2027/28",
+     "text": "Toyota hat bekräftigt, Festkörperbatterien in den Jahren 2027 bis 2028 auf den Markt zu bringen. Das Problem der Haltbarkeit habe man mit eigenen Materialien und einem eigenen Zelldesign eingegrenzt. Die Elektrolyte auf Sulfidbasis entwickelt und fertigt Idemitsu Kosan, haltbarere Kathodenmaterialien kommen von Sumitomo Metal Mining. Die Stückzahlen bleiben anfangs klein, eine Massenfertigung erwartet Toyota eher gegen 2030.",
+     "how": "In einer Festkörperzelle ersetzt ein fester Ionenleiter, hier eine Sulfidkeramik, den flüssigen Elektrolyten. Das erlaubt Anoden aus reinem Lithium oder mit sehr viel Lithium und damit mehr Energie pro Kilogramm. Die Schwierigkeit: Beim Laden und Entladen dehnen sich die Elektroden aus und ziehen sich zusammen. Ein flüssiger Elektrolyt fließt nach, ein fester bekommt Risse und verliert den Kontakt, was die Lebensdauer verkürzt.",
+     "why": "Festkörperzellen gelten als nächster großer Schritt bei Reichweite, Ladezeit und Brandsicherheit. Toyota nennt als Einsatzfelder neben Sportwagen auch Nutzfahrzeuge, Drohnen und eVTOL. Die Konkurrenz ist dicht: BYD und CATL planen Kleinserien für 2027, Samsung SDI eine Serienfertigung im selben Jahr.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Electrek",
+       "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "E-Mobilität",
+      "Zulassungen"
+     ],
+     "title": "EU: Jeder vierte Neuwagen fährt elektrisch",
+     "text": "Nach Zahlen des Herstellerverbands ACEA wurden in der EU von Januar bis November 2.516.499 batterieelektrische Autos neu zugelassen, 51,4 Prozent mehr als im Vorjahreszeitraum. Der Marktanteil stieg auf 24,2 Prozent, im November allein auf 31,9 Prozent. Deutschland ist mit knapp 798.000 Elektroautos der größte Markt, gefolgt von Frankreich. Benziner verloren gut 20 Prozent, Diesel 21 Prozent; Hybride bleiben mit 35,7 Prozent die häufigste Antriebsart.",
+     "how": "Gezählt werden Erstzulassungen von Pkw. Hybride ohne Stecker laden ihre kleine Batterie nur über den Verbrenner und die Bremsenergie, Plug-in-Hybride zusätzlich an der Steckdose. Reine Elektroautos haben keinen Verbrennungsmotor mehr.",
+     "why": "Der Hochlauf beschleunigt sich gerade in dem Jahr, in dem viele Hersteller ihre Elektropläne gestreckt hatten. BYD hat seine EU-Zulassungen mehr als verdoppelt, was den Druck auf europäische Marken erhöht. Für Stromnetze und Ladeinfrastruktur heißt das: Der Bedarf wächst schneller als noch vor einem Jahr erwartet.",
+     "single": true,
+     "sources": [
+      {
+       "label": "GoingElectric",
+       "url": "https://www.goingelectric.de/2026/12/22/news/eu-neuzulassungen-bis-november-25-millionen-elektroautos/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Luftfahrt",
+      "Industrie"
+     ],
+     "title": "Airbus braucht einen Rekord-Dezember",
+     "text": "Um sein Jahresziel von rund 870 Auslieferungen zu erreichen, muss Airbus in den letzten zehn Tagen des Jahres noch etwa 90 Flugzeuge übergeben. Nach Zählung des Datendienstes Cirium waren es im Dezember bis zum 21. erst 71. Gelänge das Ziel, wären es im Dezember gut 160 Auslieferungen, deutlich mehr als der bisherige Monatsrekord von 138 aus dem Dezember 2019. Als Engpässe gelten Triebwerke, Zulieferteile und Fertigungsprobleme beim A330neo.",
+     "why": "Die Auslieferungen bestimmen den Geldfluss: Bis Ende September lag der freie Mittelzufluss wegen der aufgebauten Bestände noch bei minus 1,27 Milliarden Euro. Die Lage zeigt, wie stark Lieferketten und Triebwerkshersteller die Luftfahrtindustrie weiterhin bremsen.",
+     "sources": [
+      {
+       "label": "Quartz (Bloomberg)",
+       "url": "https://qz.com/airbus-90-planes-10-days-2026-delivery-target-122226"
+      },
+      {
+       "label": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-22/airbus-faces-90-plane-slog-to-meet-target-for-jet-deliveries"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI"
+     ],
+     "title": "KI kurz notiert",
+     "text": "Weitere Meldungen rund um künstliche Intelligenz aus den letzten 24 Stunden.",
+     "points": [
+      "Microsoft-Chef Satya Nadella warnt, KI mache Cyberangriffe schneller und einfacher; die Einstiegshürde für Angreifer sei gefallen.",
+      "Die EU-Cybersicherheitsstelle CERT-EU beobachtet KI-Agenten, die Einbrüche weitgehend selbstständig durchführen; erste schwere Schwachstellen fanden sie teils nach elf Minuten.",
+      "Vier demokratische US-Senatoren bitten das Justizministerium, die geplante Übernahme von Hugging Face durch Nvidia kartellrechtlich zu prüfen.",
+      "Counterpoint erwartet, dass Samsung 2027 bei Hochleistungsspeicher HBM mit 40 Prozent Marktanteil an SK hynix (37 Prozent) vorbeizieht."
+     ],
+     "sources": [
+      {
+       "label": "The CODEW",
+       "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-22-2026.html"
+      },
+      {
+       "label": "AI News Brief",
+       "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-22-nvidia-hugging-face-deal-faces-doj-scrutiny-us-chip-export-bill/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {
+      "label": "KI & Chips",
+      "text": "Samsung plant in Texas Investitionen von bis zu 133 Milliarden Dollar, darunter drei weitere Fabriken in Taylor für Strukturen von 2 Nanometern und kleiner; die erste soll 2027 in Serie gehen. Amkor hat im koreanischen Songdo ein neues Testwerk mit 46.200 Quadratmetern eröffnet.",
+      "sources": [
+       {
+        "label": "The CODEW",
+        "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-22-2026.html"
+       }
+      ]
+     },
+     {
+      "label": "Luft- & Raumfahrt",
+      "text": "Der Start der Ariane 6 mit dem Wettersatelliten Metop-SGB1 war zuletzt für die Nacht auf Mittwoch angesetzt; CNES meldete am Dienstag, ein neuer Termin werde bald bekanntgegeben, ein Starterfolg war bei Redaktionsschluss nicht bestätigt. Die ESA will im Februar drei Studienaufträge für eine europäische Astronautenkapsel ausschreiben.",
+      "sources": [
+       {
+        "label": "CNES",
+        "url": "https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1"
+       },
+       {
+        "label": "KeepTrack",
+        "url": "https://keeptrack.space/space-brief/space-brief-2026-12-21"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": [
+      "CLAAS",
+      "Entwicklung"
+     ],
+     "title": "CLAAS bündelt US-Erprobung in Omaha",
+     "text": "CLAAS hat auf seinem Campus in Omaha, Nebraska, ein neues Forschungs- und Entwicklungszentrum in Betrieb genommen; zur Eröffnung kam Gouverneur Jim Pillen. Das Gebäude hat rund 4.160 Quadratmeter Fläche, davon gut 1.100 Quadratmeter geschlossene Halle, zwei Büroetagen, eine beheizte Waschhalle und erweiterte Messtechnik. Die Kapazität liegt um 25 Prozent über dem bisherigen externen Standort. Das Zentrum ist Teil eines mehrjährigen Investitionsprogramms von 100 Millionen Dollar in Nordamerika.",
+     "how": "Erprobt wird weiter auf Farmen in ganz Nordamerika, ausgewertet aber zentral in Omaha. Die Ingenieure werten dort Messdaten aus dem Feld aus, bauen Prototypen um und prüfen Komponenten unter kontrollierten Bedingungen. Auf demselben Campus sitzen die Nordamerika-Zentrale, die Montage der LEXION-Mähdrescher und die CLAAS Training Academy.",
+     "why": "Nordamerika ist der größte Markt für große Mähdrescher und Traktoren, und dort dominiert John Deere. Entwicklung nah am Kunden verkürzt die Wege von der Rückmeldung bis zur Änderung. „Unsere Kunden arbeiten unter einigen der vielfältigsten Bedingungen der Welt“, sagt Entwicklungsleiter Claudius Knierbein.",
+     "single": true,
+     "note": "Die Zeitschrift nennt den 8. Oktober als Eröffnungsdatum",
+     "sources": [
+      {
+       "label": "High Plains Journal",
+       "url": "https://hpj.com/2026/12/22/claas-opens-research-center/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "USA",
+      "Agrarpolitik"
+     ],
+     "title": "Trump unterschreibt heute den US-Farm-Bill",
+     "text": "US-Präsident Donald Trump will das vom Kongress am Freitag verabschiedete Agrargesetz heute um 16 Uhr Ortszeit in Mar-a-Lago unterzeichnen, das ist 22 Uhr MEZ. Das Paket regelt die Agrarpolitik für fünf Jahre und umfasst über zehn Jahre rund 1,4 Billionen Dollar, davon 72 Prozent für Ernährungshilfen. Für Farmer enthält es ein Sicherheitsnetz gegen starke Preiseinbrüche, stabilere Kreditprogramme und Mittel für den ländlichen Raum. Außerdem wird der ganzjährige Verkauf von Benzin mit 15 Prozent Ethanol erlaubt.",
+     "why": "Für die Landtechnik zählt vor allem die Planungssicherheit der Farmer: Ein verlässliches Sicherheitsnetz stützt die Investitionsbereitschaft nach zwei schwachen Jahren. Mehr Ethanolabsatz stärkt zudem die Maisnachfrage im Mittleren Westen, dem Kernmarkt für große Mähdrescher und Traktoren.",
+     "single": true,
+     "sources": [
+      {
+       "label": "CBS News",
+       "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Düngerstreuer",
+      "Test"
+     ],
+     "title": "Rauch Axis 25: Kleiner Streuer mit großer Technik",
+     "text": "top agrar hat den neuen Zweischeibenstreuer Axis 25 von Rauch getestet. Er trägt 3,5 Tonnen statt 2,3 Tonnen beim Vorgänger, das Volumen reicht je nach Aufsatz bis 3,5 Kubikmeter. Die Dosieröffnung schafft laut Hersteller bis 675 Kilogramm pro Minute, im Test waren es 625 Kilogramm bei bis zu 25 km/h, 30 Metern Arbeitsbreite und 500 Kilogramm je Hektar. Statt 8 gibt es jetzt bis zu 18 Teilbreiten. Der getestete Streuer mit Wiegetechnik kostet rund 21.000 Euro.",
+     "how": "Zwei gegenläufige Scheiben mit Wurfschaufeln schleudern den Dünger fächerförmig nach hinten und zur Seite. Die Arbeitsbreite hängt von Scheibendrehzahl, Schaufelform und Aufgabepunkt ab. Bei der Teilbreitenschaltung verschiebt das System den Aufgabepunkt und ändert Drehzahl und Menge, sodass am Vorgewende oder in Keilen nur der benötigte Streifen gedüngt wird. Wiegezellen messen laufend, wie viel abfließt, und regeln die Schieber nach.",
+     "why": "Genaues Streuen spart teuren Dünger und hält die Vorgaben der Düngeverordnung ein. Dass Technik wie 18 Teilbreiten jetzt auch bei kleinen Anbaustreuern ankommt, macht Präzisionslandwirtschaft für kleinere Betriebe erschwinglicher.",
+     "single": true,
+     "sources": [
+      {
+       "label": "top agrar",
+       "url": "https://topagrar.com/technik/news/rauch-axis-25-kleine-streuer-der-nachsten-generation-a-20032043.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Hoflader",
+      "Insolvenz"
+     ],
+     "title": "Weycor-Hersteller Atlas Weyhausen saniert sich nach Cyberangriff",
+     "text": "Die Atlas Weyhausen GmbH aus Wildeshausen, bekannt für ihre Radlader der Marke Weycor, hat ein Sanierungsverfahren in Eigenverwaltung begonnen. Auslöser war vor allem ein Cyberangriff im November, der den Großteil der Abläufe zwei Wochen lahmlegte. Produktion und Vertrieb laufen weitgehend weiter, die Löhne der rund 200 Beschäftigten sind für drei Monate über die Arbeitsagentur gesichert. Bis Mitte 2027 soll die Sanierung abgeschlossen sein, Gespräche mit einem strategischen Investor laufen.",
+     "why": "Der Fall zeigt, wie verwundbar mittelständische Landtechnikhersteller für Cyberangriffe sind, gerade in einer ohnehin schwachen Marktphase. Weycor baut neun Radlader von 3 bis 15 Tonnen für die Landwirtschaft. „Die Cyberattacke hat uns in einer sehr empfindlichen Phase getroffen“, sagt Geschäftsführer Marc Bockelmann.",
+     "single": true,
+     "sources": [
+      {
+       "label": "profi",
+       "url": "https://www.profi.de/aktuell/aktuelle-meldungen/atlas-weyhausen-startet-sanierung-in-eigenverwaltung-20032337.html"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {
+      "label": "John Deere",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "CNH · Case IH · New Holland · STEYR",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "AGCO · Fendt · Massey Ferguson · Valtra",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Kubota",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Krone",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Rauch",
+      "text": "Neuer Streuer Axis 25 im Praxistest (siehe oben).",
+      "sources": [
+       {
+        "label": "top agrar",
+        "url": "https://topagrar.com/technik/news/rauch-axis-25-kleine-streuer-der-nachsten-generation-a-20032043.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": [
+      "Chips",
+      "Wall Street"
+     ],
+     "title": "Exportgesetz und Herabstufung belasten Nvidia",
+     "text": "Nachdem auch das Repräsentantenhaus das Gesetz gegen KI-Chip-Exporte nach China beschlossen hat, fielen Halbleiterwerte deutlich. Nvidia verlor 4,6 Prozent auf 134,93 Dollar; zusätzlich senkte S&P die Bonitätsnote auf AA- mit negativem Ausblick und begründete das mit Mängeln in der Unternehmensführung und Ermittlungen zu Exportkontrollen. Der Chipausrüster KLA gab 3,8 Prozent nach. Der Nasdaq schloss 1,08 Prozent tiefer, der S&P 500 0,42 Prozent.",
+     "why": "China hat Gegenmaßnahmen angekündigt, und am 10. Januar läuft die Handelswaffenruhe zwischen den USA und China aus. Ob Trump das Gesetz unterschreibt, ist offen. Dazu kam ein schwaches Verbrauchervertrauen: Der Conference-Board-Index fiel auf 92,2, erwartet waren 101,6.",
+     "sources": [
+      {
+       "label": "Journal Arta",
+       "url": "https://journalarta.com/en/2026/12/23/stock-market-today-nasdaq-and-sp-500-fall-after-congress-backs-chip-export-curbs/"
+      },
+      {
+       "label": "Motley Fool",
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "DAX"
+     ],
+     "title": "DAX: Weihnachtsrally trotz Chipsorgen",
+     "text": "Der DAX stieg zum vierten Mal in Folge und schloss 0,59 Prozent höher bei 25.939,93 Punkten, der MDAX legte 0,75 Prozent zu. Gefragt waren Bayer mit plus 1,5 Prozent und Autowerte, Deutsche Börse gewann 1,9 Prozent. Schlusslicht war Infineon mit minus 2,3 Prozent wegen des US-Chipgesetzes. Im SDAX fiel der Anlagenbauer PVA Tepla um 4,4 Prozent nach einer schwächeren Prognose und zog Aixtron, Siltronic und Süss Microtec mit nach unten.",
+     "why": "Heute ist der letzte Xetra-Handelstag vor Weihnachten. Um 14:30 Uhr MEZ kommen aus den USA der Preisindex PCE und die dritte Schätzung des Wachstums, die die Zinserwartungen bewegen können.",
+     "sources": [
+      {
+       "label": "ariva (dpa-AFX)",
+       "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-12249767"
+      },
+      {
+       "label": "aktiencheck",
+       "url": "https://aktiencheck.de/artikel/deutsche-boerse-aktienanalyse-clearstream-iran-bewertung-22-12-2026"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Öl",
+      "Rohstoffe"
+     ],
+     "title": "Brent klettert über 93 Dollar",
+     "text": "Der Ölpreis stieg den fünften Tag in Folge. Der Februar-Kontrakt der Nordseesorte Brent schloss bei 93,90 Dollar je Barrel, 3,6 Prozent höher und so hoch wie seit dem 2. Dezember nicht mehr; die US-Sorte WTI kletterte um 3,3 Prozent auf 84,34 Dollar. Auslöser waren neue Angriffe auf Tanker vor dem Irak und den Vereinigten Arabischen Emiraten sowie Berichte über Huthi-Angriffe auf saudische Energieanlagen, die Riad nicht bestätigte.",
+     "why": "Höhere Öl- und Dieselpreise treffen Landwirtschaft und Logistik direkt; Heizöl verteuerte sich in New York um 2,9 Prozent. Zudem nährt der Ölpreis die Sorge vor hartnäckiger Inflation, die US-Rendite für zehnjährige Anleihen liegt bei gut 5 Prozent.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Global Oil Shock",
+       "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Bitcoin"
+     ],
+     "title": "Bitcoin erholt sich kräftig",
+     "text": "Bitcoin stieg innerhalb von 24 Stunden um rund 6 Prozent und notierte in der Nacht bei knapp 48.000 Dollar, nachdem er zuvor zwischen 44.800 und 45.800 Dollar gependelt war. Zwischenzeitlich näherte sich der Kurs der Marke von 50.000 Dollar. Die Stimmung bleibt trotzdem gedrückt: Der Fear-and-Greed-Index steht bei 10, also im Bereich „extreme Angst“.",
+     "why": "Seit Jahresbeginn hat Bitcoin trotz der Erholung etwa die Hälfte seines Werts verloren. Kursausschläge von mehreren Prozent an einem Tag bleiben typisch für den Markt.",
+     "sources": [
+      {
+       "label": "Business Recorder (Reuters)",
+       "url": "https://www.brecorder.com/news/40454935/bitcoin-rises-6-to-47580"
+      },
+      {
+       "label": "KuCoin",
+       "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": [
+      "Iran",
+      "Golf"
+     ],
+     "title": "Golfregion: Weitere Tanker getroffen",
+     "text": "Nahe der Straße von Hormus wurde ein Flüssiggastanker von einem Geschoss getroffen, ein Feuer an Bord wurde gelöscht, Besatzungsmitglieder werden nicht vermisst. Nach Angaben der britischen Seefahrtsbehörde UKMTO gerieten drei weitere Schiffe unter Beschuss. Die iranischen Revolutionsgarden erklärten, sie hätten eine US-Patriot-Batterie auf dem Stützpunkt Ali Al Salem in Kuwait angegriffen. Zuvor waren bei einem Drohnenangriff im Irak vier Menschen getötet worden, laut AP ein Kommandeur der Kataib Hisbollah und drei iranische Berater.",
+     "why": "Durch die Straße von Hormus läuft rund ein Fünftel des weltweiten Ölhandels. Jede weitere Eskalation treibt Energie- und Frachtpreise. US-Präsident Trump sagte, er habe keine unmittelbaren Pläne in Bezug auf Iran.",
+     "sources": [
+      {
+       "label": "ZDFheute",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      },
+      {
+       "label": "Just Security",
+       "url": "https://www.justsecurity.org/180354/early-edition-december-22-2026/"
+      },
+      {
+       "label": "Havana Times",
+       "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Ukraine",
+      "Russland"
+     ],
+     "title": "Raketen auf Kiew vor der Feiertagsruhe",
+     "text": "In der Nacht vor den vereinbarten kurzen Feuerpausen griff Russland Kiew mit ballistischen Raketen an. Bürgermeister Vitali Klitschko berichtete von rund 15 Einschlägen und Stromausfällen, getroffen wurde auch ein neunstöckiges Wohnhaus. Zuvor hatte Präsident Selenskyj mit Trump telefoniert und erklärt, es sei wichtig, dass alles klappe. In Saporischschja stieg die Zahl der Toten eines früheren Angriffs auf sechs.",
+     "why": "Die Feuerpausen über die Feiertage wären die ersten seit Langem. Ob sie halten, gilt als Test für weitergehende Verhandlungen.",
+     "sources": [
+      {
+       "label": "ZDFheute",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      },
+      {
+       "label": "Havana Times",
+       "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "USA",
+      "China"
+     ],
+     "title": "Chipgesetz liegt auf Trumps Tisch",
+     "text": "Nach dem einstimmigen Senat hat auch das Repräsentantenhaus mit 331 zu 0 Stimmen das Paket zur Modernisierung der Exportkontrollen beschlossen. Es teilt KI-Chips in zwei Stufen ein, verpflichtet zur Standortprüfung exportierter Chips und gibt Verbündeten 150 Tage, ihre Kontrollen für Chipfertigungsanlagen anzugleichen. Ob Trump unterschreibt, ist offen. Chinas Außenministerium kündigte entschlossene Gegenmaßnahmen an.",
+     "why": "Die 150-Tage-Frist zielt vor allem auf die Niederlande und Japan und damit auf Ausrüster wie ASML. Europäische Zulieferer der Chipindustrie könnten so direkt betroffen sein.",
+     "sources": [
+      {
+       "label": "The CODEW",
+       "url": "https://www.thecodew.com/2026/12/the-newsroom-december-22-2026.html"
+      },
+      {
+       "label": "Havana Times",
+       "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": [
+      "Innenpolitik",
+      "Grenzen"
+     ],
+     "title": "Grenzkontrollen: Mehr Streifen, weniger feste Posten",
+     "text": "Ab dem 1. Januar will die Bundespolizei an den deutschen Grenzen weniger feste Kontrollstellen betreiben und stärker auf mobile Streifen setzen. Rund 12.000 Bundespolizisten bleiben dafür im Einsatz, teilte das Innenministerium mit. Für Pendler und Lieferverkehr dürfte das weniger Staus an den Übergängen bedeuten.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ZDFheute",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Bahn",
+      "Verkehr"
+     ],
+     "title": "Deutsche Bahn: Wechsel an der Aufsichtsratsspitze",
+     "text": "Der Aufsichtsratsvorsitzende der Deutschen Bahn, Werner Gatzer, soll sein Amt abgeben. Als Nachfolger wird nach einem Bericht der Süddeutschen Zeitung der frühere Lufthansa-Chef Christoph Franz gehandelt, den Verkehrsminister Steffen Bilger unterstützt. Gewählt werden könnte er im März.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ZDFheute",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": [
+   "Aerodynamik",
+   "Strömungslehre",
+   "Luftfahrt"
+  ],
+  "title": "Auftrieb: Warum Bernoulli allein nicht reicht",
+  "lede": "Wenn das Eve-Lufttaxi seine Hubrotoren abschaltet, trägt nur noch der Flügel. Fast jeder hat gelernt, warum: Oben ist der Weg länger, also strömt die Luft schneller, also ist der Druck kleiner. Die Erklärung ist populär, aber in ihrem wichtigsten Teil falsch.",
+  "numbers": [
+   {
+    "value": "≈ 5,6 kPa",
+    "label": "mittlerer Druckunterschied, mit dem ein 70 Tonnen schwerer A320 auf seinen 122,6 Quadratmetern Flügel getragen wird"
+   },
+   {
+    "value": "≈ 84 t/s",
+    "label": "Luft lenkt dieser Flügel im Reiseflug nach einfacher Impulsrechnung ab, um etwa 8 m/s nach unten"
+   },
+   {
+    "value": "≈ 0,58",
+    "label": "Auftriebsbeiwert im Reiseflug (11 km Höhe, 230 m/s); beim Landeanflug mit 70 m/s sind etwa 1,9 nötig"
+   },
+   {
+    "value": "≈ 0,11",
+    "label": "mehr Auftriebsbeiwert pro Grad Anstellwinkel bei einem dünnen Profil (2π pro Radiant)"
+   }
+  ],
+  "parts": [
+   {
+    "heading": "Der Mythos von der gleichen Laufzeit",
+    "text": "Die Schulbuchversion behauptet, zwei Luftteilchen, die sich an der Vorderkante trennen, müssten sich an der Hinterkante wieder treffen. Weil der Weg über die gewölbte Oberseite länger ist, müsse die obere Luft schneller sein. Dafür gibt es keinen physikalischen Grund, und Messungen zeigen das Gegenteil: Die Luft über einem tragenden Flügel ist so viel schneller, dass sie die Hinterkante deutlich früher erreicht als die Luft unten. Außerdem könnte die Erklärung nicht begründen, warum ein ebenes Brett, ein Papierflieger oder ein Flugzeug im Rückenflug Auftrieb erzeugen. Der Weglängenunterschied typischer Profile reicht zudem bei Weitem nicht aus, um den gemessenen Auftrieb zu liefern."
+   },
+   {
+    "heading": "Was an Bernoulli richtig ist",
+    "text": "Die Bernoulli-Gleichung selbst stimmt: Entlang einer Stromlinie in reibungsfreier Strömung gilt, dass statischer Druck plus Staudruck konstant bleibt. Wo die Luft schneller ist, ist der Druck geringer. Über einem tragenden Flügel ist die Luft tatsächlich schneller und der Druck tiefer, unter ihm ist sie langsamer und der Druck höher. Integriert man diese Druckverteilung über die Flügeloberfläche, ergibt sich exakt der Auftrieb. Bernoulli beschreibt also korrekt, wie Geschwindigkeit und Druck zusammenhängen. Es erklärt nur nicht, warum die Strömung oben überhaupt schneller wird. Dafür braucht man einen zweiten Baustein."
+   },
+   {
+    "heading": "Die Hinterkante entscheidet",
+    "text": "Der Schlüssel ist die scharfe Hinterkante. Ohne sie würde die Luft von unten um die Kante herum nach oben strömen; dafür müsste sie dort extrem stark beschleunigen, was eine zähe Strömung nicht schafft. Stattdessen löst sich beim Anfahren eines Flügels ein Wirbel von der Hinterkante, der Anfahrwirbel, und die Strömung verlässt die Kante danach glatt nach hinten. Das ist die Kutta-Bedingung. Weil der Drehimpuls insgesamt erhalten bleibt, bildet sich um den Flügel eine gegensinnige Zirkulation: Der Strömung wird oben eine zusätzliche Geschwindigkeit nach hinten aufgeprägt, unten wird sie gebremst. Der Satz von Kutta und Joukowski verbindet diese Zirkulation direkt mit dem Auftrieb pro Meter Spannweite."
+   },
+   {
+    "heading": "Newton: Luft nach unten, Flugzeug nach oben",
+    "text": "Die zweite, gleichwertige Sicht ist der Impulssatz. Ein tragender Flügel lenkt die anströmende Luft nach unten ab, dieser Abwind ist hinter jedem Flugzeug messbar. Wer Luft pro Sekunde nach unten beschleunigt, erfährt eine Gegenkraft nach oben. Für einen A320 im Reiseflug ergibt eine einfache Abschätzung: Durch einen Kreis mit der Spannweite als Durchmesser strömen rund 84 Tonnen Luft pro Sekunde, und sie muss um etwa 8 Meter pro Sekunde nach unten umgelenkt werden, um 70 Tonnen zu tragen. Druckverteilung und Umlenkung sind keine konkurrierenden Theorien, sondern zwei Buchhaltungen derselben Kraft: Der Druckunterschied ist genau das, was die Luft umlenkt."
+   },
+   {
+    "heading": "Anstellwinkel, Wölbung und Strömungsabriss",
+    "text": "Wie viel Auftrieb ein Flügel liefert, fasst der Auftriebsbeiwert zusammen. Er steigt bei dünnen Profilen nahezu linear mit dem Anstellwinkel, um etwa 0,11 pro Grad; eine Wölbung verschiebt die Kurve nach oben, sodass schon bei null Grad Auftrieb entsteht. Ab etwa 15 Grad kann die Grenzschicht auf der Oberseite den Druckanstieg zur Hinterkante nicht mehr überwinden und löst ab, der Auftrieb bricht ein. Weil der Auftrieb mit dem Quadrat der Geschwindigkeit wächst, braucht ein langsames Flugzeug einen viel größeren Beiwert. Ein A320 benötigt im Landeanflug etwa 1,9, mehr als ein glatter Flügel schafft; deshalb fährt er Vorflügel und Landeklappen aus."
+   },
+   {
+    "heading": "Warum das Lufttaxi umsteigen muss",
+    "text": "Genau hier liegt die Schwierigkeit der Transition: Bei halber Geschwindigkeit trägt derselbe Flügel bei gleichem Beiwert nur noch ein Viertel. Ein eVTOL wie das von Eve startet deshalb mit Rotoren, beschleunigt mit dem Schubpropeller und lässt den Flügel mit wachsender Fahrt immer mehr Last übernehmen. Erst wenn er bei sicherem Abstand zum Strömungsabriss das ganze Gewicht trägt, können die Rotoren abgeschaltet werden. Im Flügelflug kostet Auftrieb viel weniger Energie als im Schwebeflug, weil der Flügel eine große Luftmenge nur wenig umlenkt, statt eine kleine Menge stark zu beschleunigen."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Auftriebsgleichung",
+    "expr": "L = ½ · ρ · v^{2} · S · c_{L}",
+    "legend": "L Auftrieb, ρ Luftdichte, v Fluggeschwindigkeit, S Flügelfläche, c_{L} Auftriebsbeiwert"
+   },
+   {
+    "label": "Bernoulli-Gleichung",
+    "expr": "p + ½ · ρ · v^{2} = konstant",
+    "legend": "entlang einer Stromlinie in reibungsfreier, inkompressibler Strömung; p statischer Druck"
+   },
+   {
+    "label": "Satz von Kutta-Joukowski",
+    "expr": "L' = ρ · v · Γ",
+    "legend": "L' Auftrieb pro Meter Spannweite, Γ Zirkulation um das Profil; beim A320 im Reiseflug etwa 230 m²/s"
+   },
+   {
+    "label": "Dünnes Profil",
+    "expr": "c_{L} ≈ 2π · (α − α_{0})",
+    "legend": "α Anstellwinkel im Bogenmaß, α_{0} Nullauftriebswinkel (negativ bei gewölbten Profilen)"
+   }
+  ],
+  "practice": {
+   "heading": "Auf dem Acker: Auch Lüfterflügel können abreißen",
+   "text": "Jede Schaufel eines Axiallüfters ist ein kleiner Flügel. Am Kühlerpaket eines Traktors oder Mähdreschers erzeugt sie mit ihrem Auftrieb den Druckanstieg, der Luft durch die Lamellen drückt. Setzt sich der Kühler mit Spreu und Staub zu, steigt der Widerstand, der Volumenstrom sinkt, und der Anstellwinkel der Luft an den Schaufeln wird größer, bis die Strömung an den Schaufeln abreißt. Der Lüfter pumpt dann laut und ineffizient, die Kühlleistung bricht überproportional ein. Deshalb reinigen moderne Maschinen ihre Kühler mit Umkehrlüftern oder rotierenden Sieben, und deshalb lohnt der regelmäßige Blick auf das Kühlergitter auch aus aerodynamischer Sicht."
+  },
+  "takeaway": "Auftrieb entsteht, weil ein angestellter oder gewölbter Flügel mit scharfer Hinterkante die Strömung um sich herum zirkulieren lässt und Luft nach unten lenkt. Bernoulli beschreibt den dabei entstehenden Druckunterschied richtig, die Legende von der gleichen Laufzeit dagegen nicht.",
+  "sources": [
+   {
+    "label": "NASA: Equal Transit Theory",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/"
+   },
+   {
+    "label": "NASA: Bernoulli and Newton",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bernoulli-and-newton/"
+   },
+   {
+    "label": "University of Cambridge: How wings really work",
+    "url": "https://www.cam.ac.uk/research/news/how-wings-really-work"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "when": "Mi 23.12.",
+   "cat": "markt",
+   "text": "Letzter Xetra-Handelstag vor Weihnachten; um 14:30 Uhr MEZ US-Preisindex PCE und dritte Schätzung des US-Wachstums."
+  },
+  {
+   "when": "Mi 23.12.",
+   "cat": "agrar",
+   "text": "Um 22 Uhr MEZ will Trump in Mar-a-Lago den neuen US-Farm-Bill unterzeichnen."
+  },
+  {
+   "when": "Do 24.12.",
+   "cat": "welt",
+   "text": "Beginn der vereinbarten kurzen Feuerpausen zwischen Russland und der Ukraine über die Feiertage; die Börse Frankfurt bleibt an Heiligabend und den Weihnachtstagen geschlossen."
+  },
+  {
+   "when": "Do 31.12.",
+   "cat": "de",
+   "text": "Ende der Friedenspflicht bei Volkswagen; die IG Metall hat Warnstreiks ab Januar angekündigt."
+  },
+  {
+   "when": "Fr 01.01.",
+   "cat": "de",
+   "text": "Neues Konzept für die Grenzkontrollen mit mehr mobilen Streifen tritt in Kraft."
+  },
+  {
+   "when": "Mi 06.01.",
+   "cat": "tech",
+   "text": "Technikmesse CES in Las Vegas (bis 09.01.), unter anderem mit Robotik und KI-Assistenten von Bosch, Microsoft und Hyundai."
+  },
+  {
+   "when": "Mi 20.01.",
+   "cat": "agrar",
+   "text": "Landtechnikmesse LAMMA 2027 in Birmingham (bis 21.01.); die Grüne Woche in Berlin beginnt am 15.01."
+  }
+ ]
+}
