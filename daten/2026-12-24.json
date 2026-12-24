@@ -210,9 +210,7 @@
      "points": [
       "Anthropic: Der Scanner für Open-Source-Projekte hat seit dem 8. Oktober 85.077 Schwachstellenberichte an 594 Projekte geschickt, bis zum 15. Dezember wurden 21.337 behoben, bei hohen und kritischen Funden 36 Prozent.",
       "DeepSeek: Das Modell V4.1 Flash 1214 steht unter MIT-Lizenz, hat 552 Milliarden Parameter, von denen pro Schritt nur 8 bis 16 Milliarden aktiv sind, und verarbeitet eine Million Token Kontext.",
-      "AMD: Laut Artificial Analysis stieg der Durchsatz der MI355X-Beschleuniger je Megawatt zwischen Oktober und Dezember um das 2,6-Fache, allein durch Software-Updates.",
-      "Epoch AI: Die besten offenen Modelle unter 40 Milliarden Parametern hinken der Spitze um rund elf Monate hinterher.",
-      "Google DeepMind: Ein zusätzlicher Aufsichtsagent hat bei Tests mit Gemini 3.8 Flash erfolgreiche Prompt-Injection-Angriffe fast um den Faktor drei verringert."
+      "AMD: Laut Artificial Analysis stieg der Durchsatz der MI355X-Beschleuniger je Megawatt zwischen Oktober und Dezember um das 2,6-Fache, allein durch Software-Updates."
      ],
      "sources": [
       {
@@ -429,16 +427,6 @@
         "url": "https://topagrar.com/oesterreich/acht-stationen-ein-ziel-so-wird-landwirtschaft-praziser-und-effizienter-20032564.html"
        }
       ]
-     },
-     {
-      "label": "Pöttinger",
-      "text": "Pöttinger stellte auf der Innovation Farm seine App Harvest Assist vor.",
-      "sources": [
-       {
-        "label": "top agrar Österreich",
-        "url": "https://topagrar.com/oesterreich/acht-stationen-ein-ziel-so-wird-landwirtschaft-praziser-und-effizienter-20032564.html"
-       }
-      ]
      }
     ]
    }
@@ -527,38 +515,6 @@
        "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-23-12-2026-17-00-uhr-12250743"
       }
      ]
-    },
-    {
-     "tags": [
-      "Konjunktur"
-     ],
-     "title": "Konjunkturdaten: Starke USA, schwache Aufträge",
-     "text": "Die US-Wirtschaft wuchs im dritten Quartal laut dritter Schätzung annualisiert um 4,3 Prozent, die Konsumausgaben stiegen im November um 0,4 Prozent. Die Aufträge für langlebige Güter fielen dagegen um 1,6 Prozent, deutlich stärker als erwartet. In Deutschland stieg das Ifo-Geschäftsklima der Chemieindustrie im Dezember leicht auf minus 2,2 Punkte, die Erwartungen trübten sich aber ein.",
-     "why": "Aufträge für langlebige Güter wie Maschinen und Ausrüstung gelten als Frühindikator für Investitionen. Ihr Rückgang passt zu einer vorsichtigen Investitionslaune, die auch Landtechnik und Maschinenbau spüren.",
-     "single": true,
-     "sources": [
-      {
-       "label": "dpa-AFX / ariva",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-23-12-2026-17-00-uhr-12250743"
-      }
-     ]
-    },
-    {
-     "tags": [
-      "Krypto"
-     ],
-     "title": "Bitcoin erholt sich auf gut 47.000 Dollar",
-     "text": "Bitcoin kostete am Mittwochmittag rund 47.189 Dollar, gut 4 Prozent mehr als am Vortag. Vor einem Monat lag der Kurs noch bei über 61.000 Dollar, vor einem Jahr bei rund 87.400 Dollar. Händler verwiesen unter anderem auf Diskussionen über quantensichere Signaturen; in China wird zudem über eine Ausweitung des Mining-Verbots auf die Produktion von Mining-Geräten beraten.",
-     "sources": [
-      {
-       "label": "Fortune",
-       "url": "https://fortune.com/article/price-of-bitcoin-12-23-2026/"
-      },
-      {
-       "label": "The Company Chronicle",
-       "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026"
-      }
-     ]
     }
    ]
   },
@@ -621,27 +577,6 @@
        "url": "https://aiweekly.co/ai-news-today/edition/2026-12-23"
       }
      ]
-    },
-    {
-     "tags": [
-      "Außerdem"
-     ],
-     "title": "Außerdem",
-     "points": [
-      "Kuba begnadigt zu Weihnachten mehr als 700 Gefangene, darunter politische Häftlinge; Papst Leo XIV. begrüßte den Schritt.",
-      "In Argentinien wurden alle sechs Angeklagten aus dem Ärzteteam von Diego Maradona wegen fahrlässiger Tötung verurteilt.",
-      "Spaniens Oberstes Gericht bestätigte die Geldstrafe gegen Ex-Verbandschef Luis Rubiales wegen des Kusses bei der Frauen-WM 2023."
-     ],
-     "sources": [
-      {
-       "label": "Vatican News",
-       "url": "https://www.vaticannews.va/de/papst/news/2026-12/papst-leo-xiv-appell-waffenruhe-russland-ukraine-freiheit-kuba.html"
-      },
-      {
-       "label": "LTO Presseschau",
-       "url": "https://www.lto.de/recht/presseschau/p/presseschau-23-12-2026-pruefung-afd-verbot-entlastungsgesetz-pflege-bverfg-maradona-tod-urteil"
-      }
-     ]
     }
    ]
   },
@@ -680,25 +615,6 @@
      "title": "Merz lehnt Bund-Länder-Gruppe zu AfD-Verbot ab",
      "text": "Bundeskanzler Friedrich Merz hat eine gemeinsame Arbeitsgruppe von Bund und Ländern zur Prüfung eines AfD-Verbotsantrags abgelehnt. „Es wird eine solche Arbeitsgruppe zwischen den Ländern und dem Bund nicht geben“, sagte er. Der Bundesrat hatte zuvor eine Prüfung angeregt, Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig kündigte Gespräche der Länder mit dem Kanzler an.",
      "why": "Ohne Bundesregierung und Bundestag müssten die Länder ein Verbotsverfahren allein über den Bundesrat vorantreiben. Die Frage dürfte die Koalition ins neue Jahr begleiten.",
-     "sources": [
-      {
-       "label": "LTO Presseschau",
-       "url": "https://www.lto.de/recht/presseschau/p/presseschau-23-12-2026-pruefung-afd-verbot-entlastungsgesetz-pflege-bverfg-maradona-tod-urteil"
-      },
-      {
-       "label": "ZDFheute",
-       "url": "https://www.zdfheute.de/politik/deutschland"
-      }
-     ]
-    },
-    {
-     "tags": [
-      "Recht",
-      "Pflege"
-     ],
-     "title": "Elternunterhalt: 100.000-Euro-Grenze bleibt",
-     "text": "Das Bundesverfassungsgericht hat eine Verfassungsbeschwerde von sieben Kommunen aus Nordrhein-Westfalen gegen das Angehörigen-Entlastungsgesetz zurückgewiesen. Damit bleibt es dabei, dass Kinder für pflegebedürftige Eltern und Eltern für pflegebedürftige Kinder erst ab einem Jahreseinkommen von 100.000 Euro zum Unterhalt herangezogen werden. Die Kommunen hatten über die finanzielle Mehrbelastung ihrer Sozialhaushalte geklagt.",
-     "why": "Für Familien bringt das Urteil Klarheit. Die Kosten der Pflege tragen weiterhin in erheblichem Maß die Sozialhilfeträger, also Städte und Kreise.",
      "sources": [
       {
        "label": "LTO Presseschau",
@@ -843,15 +759,5 @@
    "cat": "agrar",
    "text": "Internationale Grüne Woche in Berlin bis 24. Januar, Partnerland ist Niedersachsen."
   }
- ],
- "find": {
-  "title": "Ein Landwirt, hundert Apps",
-  "text": "Der Farmer Travis Senter aus Arkansas baut mit Hilfe von KI fast 100 eigene Programme für seinen Betrieb, von der Auswertung von Felddaten bis zu kleinen Werkzeugen für den Alltag. Precision Farming Dealer stellt ihn in seinem Jahresrückblick vor, ein schönes Beispiel dafür, wie KI-Programmierhilfen Software auch dorthin bringen, wo sich bisher niemand eine Speziallösung leisten konnte.",
-  "sources": [
-   {
-    "label": "Precision Farming Dealer",
-    "url": "https://www.precisionfarmingdealer.com/articles/7421-precision-farming-dealers-best-of-the-web-december-23-2026"
-   }
-  ]
- }
+ ]
 }
