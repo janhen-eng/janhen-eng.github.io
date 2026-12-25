@@ -1,0 +1,349 @@
+{
+ "schema": 2,
+ "date": "2026-12-25",
+ "edition": "Freitagsausgabe · Meldungen der letzten 24 Stunden",
+ "brief": [
+  {"cat": "tech", "text": "Zwei Astronauten haben an Heiligabend sechs Stunden und 20 Minuten lang an der ausgefallenen Ammoniakpumpe der ISS gearbeitet, mussten aber wegen einer klemmenden Leitungskupplung abbrechen, bevor die Pumpe getauscht war."},
+  {"cat": "tech", "text": "Samsungs Robotik-Tochter Rainbow Robotics hat als erster Humanoiden-Hersteller mit Sitz außerhalb der USA eine bedingte Freigabe des US-Verteidigungsministeriums für den Verkauf ihres Roboters RB-Y1 erhalten."},
+  {"cat": "tech", "text": "Volkswagen will in der Gläsernen Manufaktur in Dresden eine eigene Familie von Autochips namens Lambda 51° entwickeln, gefertigt werden sollen sie bei Auftragsfertigern."},
+  {"cat": "tech", "text": "In China sind reine Elektroautos inzwischen für mehr als die Hälfte aller Pkw-Verkäufe verantwortlich."},
+  {"cat": "agrar", "text": "Im Reparatur-Vergleich mit John Deere über 99 Millionen Dollar sind bis Mitte Dezember 23.935 Anträge eingegangen, die Frist endet am 31. Dezember."},
+  {"cat": "markt", "text": "Die Wall Street hat den verkürzten Heiligabend-Handel mit Gewinnen beendet, der Dow Jones schloss 0,86 Prozent höher bei 50.539 Punkten."},
+  {"cat": "welt", "text": "Die erste Weihnachtswaffenruhe in der Ukraine hält nach Angaben beider Seiten weitgehend, Moskau lehnt eine Verlängerung bis zum 8. Januar aber ab."},
+  {"cat": "de", "text": "Bundespräsident Steinmeier hat in seiner letzten Weihnachtsansprache Dankbarkeit als Gegenmittel gegen Hass und „Dauerempörung“ empfohlen."}
+ ],
+ "markets": {
+  "asOf": "US-Börsen: Schluss Donnerstag, 24.12.2026 (verkürzter Handel); DAX: Schluss Mittwoch, 23.12. (Xetra bis 28.12. geschlossen); Brent: Settlement Februar-Kontrakt 24.12.; Bitcoin: 25.12., 1 Uhr MEZ",
+  "quotes": [
+   {"name": "DAX", "value": "26.305,62", "chg": 1.41, "sub": "Stand 23.12., nächster Handelstag 28.12."},
+   {"name": "S&P 500", "value": "7.430,93", "chg": 0.71, "sub": "zweite Gewinnwoche in Folge"},
+   {"name": "Nasdaq Comp.", "value": "25.187,15", "chg": 0.63, "sub": "Dell +2,5 %"},
+   {"name": "Dow Jones", "value": "50.539,15", "chg": 0.86, "sub": "+432,69 Punkte"},
+   {"name": "Brent", "value": "90,80 $", "chg": 0.17, "sub": "WTI 80,93 $ (−0,4 %)"},
+   {"name": "Bitcoin", "value": "49.120 $", "chg": 4.57, "sub": "ggü. Vortag; Ether 1.561 $"}
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": ["Raumfahrt", "Kühlung"],
+     "title": "ISS: Notfall-Außeneinsatz an Heiligabend, Pumpe noch nicht getauscht",
+     "text": "Um 13:22 Uhr MEZ an Heiligabend stiegen der NASA-Astronaut Anil Menon und der Kanadier Joshua Kutryk aus der Luftschleuse Quest, um eine ausgefallene Ammoniakpumpe am linken Gittermast der Raumstation zu ersetzen. Nach sechs Stunden und 20 Minuten hatten sie zwei der vier Ammoniakleitungen und drei der fünf elektrischen Stecker gelöst sowie die Befestigungsbolzen der defekten und der Ersatzpumpe gelockert. An der dritten Leitung ließ sich jedoch eine Haltevorrichtung nicht öffnen, weder mit dem Griff noch mit einem großen Steckschlüssel oder einer Art Brecheisen. Die Pumpe des Kühlkreises B war am 21. Dezember nach einer Spannungsspitze stehen geblieben, ein vorgeschalteter Schutzschalter hatte ausgelöst. Der nächste Ausstieg war für Samstag geplant, die NASA prüft die Termine nun neu.",
+     "how": "Die ISS hat außen zwei getrennte Ammoniakkreisläufe, A und B. Wärme aus Laboren und Elektronik sammelt sich zunächst in Wasserkreisläufen im Inneren und wird über Wärmetauscher an das Ammoniak übergeben, das sie zu großen Radiatoren pumpt, die sie ins All abstrahlen. Ammoniak wird verwendet, weil es erst bei minus 77,7 Grad gefriert und viel Wärme aufnehmen kann. Das Pumpenmodul ist etwa so groß wie ein Kühlschrank und wiegt rund 354 Kilogramm; vor dem Ausfall drehte sein Laufrad mit etwa 11.700 Umdrehungen pro Minute.",
+     "why": "Solange nur Kreis A läuft, fehlt der Station die Redundanz bei der Kühlung. Nicht zwingend nötige Geräte in den Modulen Harmony, Columbus und Kibo sind abgeschaltet, Lebenserhaltung und Probenkühlschränke laufen weiter. Es ist erst das dritte Mal nach 2010 und 2013, dass ein solches Pumpenmodul getauscht werden muss. Wie Raumfahrzeuge ihre Wärme überhaupt loswerden, erklärt der heutige Wissensbeitrag.",
+     "sources": [
+      {"label": "Spaceflight Now (Ausfall)", "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"},
+      {"label": "Spaceflight Now (Außeneinsatz)", "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"},
+      {"label": "Interesting Engineering", "url": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk"},
+      {"label": "NASA", "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/"}
+     ]
+    },
+    {
+     "tags": ["Robotik", "USA"],
+     "title": "Samsung-Tochter darf Humanoiden in den USA verkaufen",
+     "text": "Rainbow Robotics, an der Samsung beteiligt ist, hat am 23. Dezember eine bedingte Freigabe des US-Verteidigungsministeriums für ihren zweiarmigen Roboter RB-Y1 bekommen. Die US-Fernmeldebehörde FCC strich das Modell daraufhin von ihrer Liste der Geräte, die als Risiko für die nationale Sicherheit gelten. Nach Angaben der Zeitung Seoul Economic Daily ist Rainbow der erste Hersteller humanoider Roboter für Forschung und Fertigung mit Sitz außerhalb der USA, der diese Hürde nimmt. Die endgültige FCC-Zertifizierung erwartet das Unternehmen in zwei bis vier Wochen.",
+     "how": "Seit Juli stehen im Ausland gebaute fortschrittliche Roboter auf der FCC-Liste, weil sie Kameras, Funk und Software enthalten, über die Daten abfließen könnten. Freikommen kann ein Hersteller auf zwei Wegen: Mindestens 65 Prozent der Teile müssen nach Kosten aus den USA stammen, oder das Verteidigungsministerium erteilt nach einer Sicherheitsprüfung eine bedingte Genehmigung. Rainbow hatte Ende September beantragt.",
+     "why": "Der US-Markt gilt als wichtigster Absatzmarkt für Fabrik-Humanoide. Samsung will auf der CES im Januar einen eigenen Fertigungs-Humanoiden zeigen, der in seinem Chipwerk in Austin und im Hausgerätewerk in Newberry arbeiten könnte. Die Regeln zeigen zugleich, wie stark Robotik inzwischen als Sicherheitsfrage behandelt wird, ähnlich wie zuvor Netzwerktechnik und Drohnen.",
+     "single": true,
+     "sources": [
+      {"label": "Seoul Economic Daily", "url": "https://en.sedaily.com/business/2026/12/24/samsung-opens-us-humanoid-path-as-rainbow-robotics-clears"}
+     ]
+    },
+    {
+     "tags": ["Halbleiter", "Auto"],
+     "title": "VW entwickelt eigene Chips in Dresden",
+     "text": "Volkswagen will in seiner Gläsernen Manufaktur in Dresden eine eigene Familie von Ein-Chip-Systemen namens Lambda 51° entwickeln. Gefertigt werden sollen die Chips bei externen Halbleiterherstellern, eine eigene Fabrik plant VW nicht. Eingesetzt werden sollen sie ab der ersten Hälfte der 2030er-Jahre in Konzernfahrzeugen für Fahrerassistenz und automatisiertes Fahren, Infotainment, Telematik und KI-Funktionen. Am Standort arbeiten derzeit rund 280 Menschen, perspektivisch sollen mehrere Hundert Stellen dazukommen; Investitionssumme und genaue Stellenzahl stehen noch nicht fest.",
+     "how": "Ein Ein-Chip-System, kurz SoC, vereint Rechenkerne, Grafikeinheit, KI-Beschleuniger, Speicheranbindung und Schnittstellen auf einem Stück Silizium. Der Entwickler legt die Architektur fest und liefert den Bauplan, ein Auftragsfertiger wie TSMC belichtet die Wafer. Dieses Modell nutzen auch Apple, Tesla und Nvidia, weil eine eigene Spitzenfabrik zweistellige Milliardenbeträge kosten würde.",
+     "why": "Wer den zentralen Rechner selbst entwirft, kann Software und Hardware enger verzahnen und ist weniger abhängig von einzelnen Zulieferern, eine Lehre aus der Chipkrise. Als Partner werden Rivian und das chinesische Unternehmen Horizon Robotics genannt. Für Dresden ist es eine neue Aufgabe, nachdem dort Ende 2025 die Produktion des ID.3 endete.",
+     "single": true,
+     "sources": [
+      {"label": "Latest EV News", "url": "https://www.latestevnews.com/articles/vw-brings-in-house-automotive-chip-development-to-dresden"}
+     ]
+    },
+    {
+     "tags": ["E-Mobilität", "China"],
+     "title": "China: Mehr als jedes zweite neue Auto fährt rein elektrisch",
+     "text": "Reine Batterie-Elektroautos machen in China inzwischen mehr als die Hälfte der Pkw-Verkäufe aus, berichtet die South China Morning Post. Plug-in-Hybride sind dabei nicht mitgezählt. Analysten führen den Sprung auf ausgereifte Batterietechnik und das dichte Ladenetz zurück. Nio-Chef William Li erwartet, dass bis 2030 acht von zehn Neuwagen in China rein elektrisch fahren.",
+     "how": "Ein wichtiger Treiber sind günstige Lithium-Eisenphosphat-Zellen, die ohne Nickel und Kobalt auskommen und in großen Blöcken direkt ins Fahrzeug integriert werden. Dazu kommen Schnelllader mit mehreren Hundert Kilowatt Leistung, die eine Ladung in gut zehn Minuten ermöglichen.",
+     "why": "China ist der größte Automarkt der Welt. Der Kipppunkt verschiebt Skaleneffekte bei Zellen und Antrieben weiter nach Asien, was europäische Hersteller unter Kostendruck setzt. Die gleiche Batterietechnik wandert inzwischen auch in Baumaschinen und kleinere Traktoren.",
+     "single": true,
+     "sources": [
+      {"label": "South China Morning Post", "url": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads"}
+     ]
+    },
+    {
+     "tags": ["Wasserstoff", "Lkw"],
+     "title": "Toyota darf bei Brennstoffzellen-Firma cellcentric einsteigen",
+     "text": "Die EU-Kommission hat ohne Auflagen genehmigt, dass Toyota gemeinsam mit Daimler Truck und Volvo die Kontrolle über den Brennstoffzellen-Hersteller cellcentric übernimmt. Nach der im Juli geschlossenen Vereinbarung soll jeder der drei Konzerne ein Drittel halten. Wettbewerbsbedenken sah die Kommission nicht, weil mehrere konkurrierende Entwicklungsprojekte laufen und Brennstoffzellen-Lkw ohnehin mit Diesel und Batterie konkurrieren. Abgeschlossen werden soll der Einstieg um den Jahreswechsel.",
+     "how": "In einer PEM-Brennstoffzelle wird Wasserstoff an der Anode in Protonen und Elektronen gespalten. Die Protonen wandern durch eine dünne Polymermembran zur Kathode, die Elektronen fließen als Strom durch den Motor und verbinden sich dort mit Sauerstoff und Protonen zu Wasser. Hunderte solcher Zellen werden zu einem Stapel verschaltet, der in schweren Lkw mehrere Hundert Kilowatt liefern soll.",
+     "why": "Das 2021 gegründete Gemeinschaftsunternehmen will Brennstoffzellen für schwere Lkw in Großserie bauen; mit Toyota kommt der erfahrenste Hersteller dieser Technik dazu. Für Langstrecken und hohe Dauerleistung, auch bei großen Landmaschinen, gilt der Wasserstoff-Antrieb als Alternative zu sehr schweren Batterien.",
+     "single": true,
+     "sources": [
+      {"label": "The EV Report", "url": "https://theevreport.com/toyota-cellcentric-eu-approval-fuel-cell"}
+     ]
+    },
+    {
+     "tags": ["Batterien", "Sicherheit"],
+     "title": "Tesla drosselt zurückgerufene Hausspeicher auf 50 Prozent",
+     "text": "Tesla begrenzt einen Teil der zurückgerufenen Heimspeicher Powerwall 2 auf höchstens 50 Prozent Ladestand, statt sie wie bisher ganz abzuschalten. Grund ist ein vermuteter Fehler in Zellen eines Zulieferers, der zum Ausfall oder zur Überhitzung führen kann, in Einzelfällen mit Rauch oder Feuer. Der US-Rückruf betrifft rund 10.500 Geräte aus den Jahren 2020 bis 2022. Tesla will sie kostenlos durch eine Powerwall 3 ersetzen, was bis zu zwölf Monate dauern kann.",
+     "how": "Ein Lithium-Ionen-Akku speichert bei halbem Ladestand nur etwa die Hälfte der Energie, die im Fehlerfall frei werden kann. Zudem ist die Spannung niedriger und die Elektroden sind weniger belastet, sodass interne Kurzschlüsse seltener in ein thermisches Durchgehen münden.",
+     "why": "Hausspeicher stehen meist in Kellern und Garagen, ein Brand kann dort großen Schaden anrichten. Die Drosselung lässt Kunden einen Teil der Funktion, etwa als Notstrom, bis zum Tausch. Ob Geräte in Deutschland betroffen sind, ist noch unklar.",
+     "single": true,
+     "sources": [
+      {"label": "Latest EV News", "url": "https://www.latestevnews.com/articles/tesla-powerwall-2-recalled-batteries-capped-at-50percent"}
+     ]
+    },
+    {
+     "tags": ["KI", "Sicherheit"],
+     "title": "KI kurz notiert",
+     "text": "Weitere Meldungen aus der KI-Welt, überwiegend Angaben der Unternehmen, berichtet von KI-Newslettern; die Primärquellen konnten nicht in allen Fällen geprüft werden.",
+     "points": [
+      "Cloudflare: Die Anrufe bei der eigenen Notfall-Einsatztruppe für Cyberangriffe sind seit dem 1. Dezember um 3.000 Prozent gestiegen; das Unternehmen führt das auf KI-gestützte Angriffe zurück.",
+      "Palo Alto Networks will das zwei Jahre alte israelische Start-up Terra Security für rund 550 Millionen Dollar kaufen, dessen KI-Agenten Angriffe simulieren.",
+      "OpenAI: Jeder Forschungsauftrag, der Modelle laufen lässt, braucht künftig einen genehmigten Sicherheitsnachweis zu Ausrichtung, Abschottung und Überwachung.",
+      "Microsoft rollt seit dem 22. Dezember die Modelle Claude Opus 5.6 und Sonnet 5.6 in Copilot, Word, Excel und PowerPoint aus.",
+      "Die US-Kartellbehörden FTC und Justizministerium stellen klar, dass Lizenz-Deals mit Übernahme von Schlüsselpersonal, sogenannte Reverse Acquihires, als anmeldepflichtige Übernahmen gelten können."
+     ],
+     "sources": [
+      {"label": "Cloudflare", "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"},
+      {"label": "Calcalist", "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"},
+      {"label": "ai.info", "url": "https://ai.info/daily/2026-12-24"},
+      {"label": "FTC/DOJ", "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf"}
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {"label": "KI & Chips", "text": "Trump sagte am Donnerstag, er werde das parteiübergreifende Gesetz zu Exportkontrollen für KI-Chips unterschreiben. Die Nvidia-Aktie legte im verkürzten Handel um gut ein Prozent zu.", "sources": [{"label": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"}]},
+     {"label": "E-Mobilität", "text": "Hyundai-Fahrer in Europa sollen über die Hersteller-App Zugang zu mehr als 20.000 Tesla-Superchargern in 26 Ländern bekommen, Preise sind noch offen. In Los Angeles hat Einride die ersten Tesla-Semi-Lkw in Betrieb genommen, geplant sind 500.", "sources": [{"label": "Latest EV News", "url": "https://www.latestevnews.com/briefing/2026-12-24"}, {"label": "The EV Report", "url": "https://theevreport.com/einride-tesla-semi-los-angeles-first-trucks"}]},
+     {"label": "Wasserstoff & Energie", "text": "Die installierte Solarleistung in den USA hat im dritten Quartal 300 Gigawatt überschritten, getrieben von Großanlagen; Texas liegt vorn, Engpass sind die Netzanschlüsse.", "sources": [{"label": "Latest EV News", "url": "https://www.latestevnews.com/articles/us-solar-capacity-surpasses-300-gw-as-texas-takes-the-lead"}]},
+     {"label": "Luft- & Raumfahrt", "text": "Arianespace hat die Startkampagne für den Wettersatelliten Metop-SGB1 auf der Ariane 6 bis Anfang Januar unterbrochen; zuvor hatten Höhenwinde und ein Problem am Bodensystem mehrere Versuche verhindert.", "sources": [{"label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"}]}
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": ["John Deere", "Reparatur"],
+     "title": "Deere-Vergleich: Erst jeder zehnte Berechtigte hat Geld beantragt",
+     "text": "Im Sammelklage-Vergleich um das Recht auf Reparatur bei John Deere hat der Verwalter bis zum 17. Dezember 23.935 Anträge gezählt. Die Liste der möglichen Berechtigten umfasst 270.062 Einträge, die Klägeranwälte schätzen die Gruppe auf rund 200.000 Betriebe. Im Topf liegen 99 Millionen Dollar plus Zinsen, inzwischen über 100 Millionen. Beantragt sind davon 37 Millionen Dollar Anwaltshonorar und knapp 4,7 Millionen Kosten. Laut dem Agrardienst DTN bestätigte ein Experte Fehler in den Unterlagen des Vergleichs, die sich aber beheben ließen. Die Frist endet am 31. Dezember, die Anhörung zur endgültigen Genehmigung ist am 19. Januar in Rockford, Illinois.",
+     "how": "Berechtigt ist, wer zwischen dem 10. Januar 2018 und dem 18. Mai 2026 Reparaturen an großen Deere-Landmaschinen bezahlt hat, etwa bei einem Vertragshändler. Bei einer Sammelklage verhandeln wenige Kläger stellvertretend für alle; wer sich nicht abgemeldet hat, ist an den Vergleich gebunden, bekommt aber nur Geld, wenn er einen Antrag stellt. Bei gleichmäßiger Verteilung auf die bisherigen Anträge kämen nach einer Beispielrechnung rund 2.400 Dollar pro Antrag heraus, eine Prognose ist das nicht.",
+     "why": "Neben dem Geld hatte sich Deere im Vergleich verpflichtet, Diagnose-Software und Reparaturinformationen breiter zugänglich zu machen. Das Verfahren gilt als Präzedenzfall für die Debatte, wie weit Hersteller die Reparatur ihrer Maschinen an eigene Händler binden dürfen, eine Frage, die alle Landtechnikhersteller betrifft.",
+     "sources": [
+      {"label": "Settlement Insight", "url": "https://settlementinsight.com/news/john-deere-antitrust-settlement-23935-claims-filed-claim-deadline-december-31"},
+      {"label": "DTN", "url": "https://dtnpf.com/agriculture/web/ag/news/business-inputs/article/2026/12/24/expert-confirms-errors-john-deere"}
+     ]
+    },
+    {
+     "tags": ["Markt", "Ausblick"],
+     "title": "Landtechnik 2027: Erholung ja, aber nicht überall gleichzeitig",
+     "text": "Eine Analyse des Branchenblogs AGInsights vergleicht die jüngsten Zahlen der großen Hersteller. Deere erwartet für das Geschäftsjahr 2027 bei großen Landmaschinen in den USA und Kanada ein Plus von 5 bis 15 Prozent, in Europa dagegen minus 5 Prozent bis Stagnation. Bei CNH sank der Agrarumsatz im dritten Quartal um 2 Prozent, das bereinigte Ergebnis stieg aber um 26 Prozent, auch dank Zollerstattungen. AGCO verlor 8,6 Prozent Umsatz, die Marge fiel von 7,5 auf 6,1 Prozent. Kubota wuchs in neun Monaten um 12,4 Prozent, etwa zur Hälfte durch den schwachen Yen.",
+     "how": "Die Autoren unterscheiden drei Erholungen, die selten gleichzeitig kommen: Hersteller profitieren zuerst, wenn die Lager der Händler abgebaut sind und wieder normal produziert wird. Händler brauchen dazu steigende Verkäufe und stabile Gebrauchtpreise. Landwirte investieren erst, wenn Erzeugerpreise und Kosten wieder Luft lassen. Ein Warnsignal: Bei Kubota stieg der Anteil der mehr als 90 Tage überfälligen Forderungen von 1,1 auf 2,1 Prozent.",
+     "why": "Für 2027 rechnet die Analyse mit einer selektiven Erholung, getragen vom nordamerikanischen Großmaschinengeschäft. Europa, wo CLAAS den Großteil seines Umsatzes macht, bleibt nach Deeres Einschätzung schwach; CLAAS selbst hatte für 2027 ein weitgehend stabiles Geschäft angekündigt.",
+     "note": "Analyse vom 25.11.2026",
+     "single": true,
+     "sources": [
+      {"label": "AGInsights", "url": "https://www.aginsights.blog/deere-cnh-agco-and-kubota-the-downcycle-is-losing-momentum-but-who-will-drive-the-agricultural-machinery-recovery-in-2027/"}
+     ]
+    },
+    {
+     "tags": ["Händler", "Werkstatt"],
+     "title": "Werkstatt-Techniker: Zuhören zählt mehr als der Lohn",
+     "text": "Eine neue Vergleichsstudie des US-Anbieters SATISFYD unter 557 Technikern von Landtechnik- und Baumaschinenhändlern zeigt: Über die Bezahlung klagen fast alle, sie unterscheidet die Betriebe aber kaum. Ob Techniker ihren Arbeitgeber weiterempfehlen würden, hängt vor allem davon ab, ob Vorgesetzte sie unterstützen und ihre Arbeit anerkennen.",
+     "how": "Die Befragung arbeitet mit einer Weiterempfehlungsfrage, ähnlich dem bei Kunden üblichen Net Promoter Score. Verglichen werden Händler, deren Techniker überwiegend zustimmen, mit solchen, bei denen die Kritiker überwiegen.",
+     "why": "Fachkräfte in der Werkstatt sind für Händler der Engpass Nummer eins neben den Maschinenpreisen. Je mehr Elektronik, Software und Autonomie in Traktoren und Mähdreschern steckt, desto wichtiger werden gut ausgebildete Techniker, die man halten kann.",
+     "single": true,
+     "sources": [
+      {"label": "Farm Equipment", "url": "https://www.farm-equipment.com/articles/25966-pay-doesnt-set-dealers-apart-listening-does-new-satisfyd-technician-benchmark-finds"}
+     ]
+    },
+    {
+     "tags": ["Präzisionslandwirtschaft", "KI"],
+     "title": "Digitalisierung von unten: Ein Landwirt, hundert Apps",
+     "text": "Der Landwirt Travis Senter aus Arkansas programmiert sich mit KI-Werkzeugen fast 100 eigene kleine Programme für seinen Betrieb, berichtet der Farm-Journal-Report Driving Technology. In einem Podcast der Digital Iron Group erläutert RCFarmArm-Gründer Vincent Pawluski, wie sich Automatisierung und Robotik auf vorhandenen Maschinen nachrüsten lassen. Und beim Deere-Händler RDO Equipment geht es um die Optionen für 2027: autonome Bodenbearbeitung, gezieltes Spritzen mit See & Spray und Automatik bei der Ernte.",
+     "how": "Sprachmodelle schreiben auf Zuruf Code, etwa für die Auswertung von Ertragskarten, Lagerlisten oder Maschinendaten aus Telematik-Schnittstellen. Nachrüstsätze für Autonomie kombinieren Satellitennavigation mit Zentimeter-Korrektur, Kameras oder Radar zur Hinderniserkennung und einen Steuerrechner, der Lenkung, Gas und Hydraulik über die vorhandenen Bussysteme anspricht.",
+     "why": "Die Beispiele zeigen, dass Digitalisierung nicht nur über neue Maschinen der großen Hersteller kommt. Für Hersteller wie CLAAS wird damit wichtiger, offene Datenschnittstellen anzubieten, damit Kunden eigene Werkzeuge und Nachrüstlösungen anbinden können.",
+     "single": true,
+     "sources": [
+      {"label": "Precision Farming Dealer", "url": "https://www.precisionfarmingdealer.com/articles/7421-precision-farming-dealers-best-of-the-web-december-23-2026"}
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {"label": "CLAAS", "text": "Auf der Presseseite steht eine neue Mitteilung zu einem Drohnensystem für das Stammwerk Harsewinkel; Details waren bei Redaktionsschluss nicht abrufbar.", "sources": [{"label": "CLAAS", "url": "https://www.claas.com/de-de/presse/pressemitteilungen/2026-12-18-drohnensystem"}]},
+     {"label": "John Deere", "text": "Neben dem Reparatur-Vergleich (siehe oben) stellt der Händler RDO Equipment mit einem Deere-Spezialisten die Technikpakete für 2027 vor, darunter autonome Bodenbearbeitung.", "sources": [{"label": "Precision Farming Dealer", "url": "https://www.precisionfarmingdealer.com/articles/7421-precision-farming-dealers-best-of-the-web-december-23-2026"}]},
+     {"label": "CNH · Case IH · New Holland · STEYR", "text": "Keine neue Meldung gefunden.", "quiet": true},
+     {"label": "AGCO · Fendt · Massey Ferguson · Valtra", "text": "Keine neue Meldung gefunden.", "quiet": true},
+     {"label": "Kubota", "text": "Kubota zieht am 28. Dezember 23,02 Millionen eigene Aktien ein, 2,0 Prozent des Grundkapitals, als Teil der Ausschüttungen an die Aktionäre.", "sources": [{"label": "TipRanks", "url": "https://www.tipranks.com/news/company-announcements/kubota-corporation-plans-dec-28-retirement-of-23020000-own-shares"}]},
+     {"label": "Krone", "text": "Keine neue Meldung gefunden.", "quiet": true}
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": ["Wall Street"],
+     "title": "Wall Street: Gewinne im kurzen Heiligabend-Handel",
+     "text": "Bis zum frühen Handelsschluss um 19 Uhr MEZ stieg der Dow Jones um 0,86 Prozent auf 50.539,15 Punkte, der S&P 500 um 0,71 Prozent auf 7.430,93 und die Nasdaq um 0,63 Prozent auf 25.187,15 Punkte. Damit verbuchten Dow und S&P 500 die zweite Gewinnwoche in Folge. Getragen wurde der Markt von der Verlängerung des Handelsfriedens mit China bis zum 10. Juli 2027 und von KI-Optimismus. Generac stiegen um 6,4 Prozent, Dell um 2,5 Prozent. Aktien von Seltene-Erden-Förderern wie MP Materials gaben nach, weil der Handelsfrieden die Sorge vor chinesischen Exportstopps dämpft.",
+     "why": "Die letzten fünf Handelstage des Jahres und die ersten beiden im Januar gelten traditionell als Zeit der „Santa-Claus-Rally“. Am ersten Weihnachtstag bleiben die US-Börsen geschlossen.",
+     "sources": [
+      {"label": "The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"},
+      {"label": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"}
+     ]
+    },
+    {
+     "tags": ["Öl", "Golf"],
+     "title": "Öl: Kaum Bewegung trotz neuer Tankerangriffe",
+     "text": "Der Februar-Kontrakt der Nordseesorte Brent schloss an Heiligabend bei 90,80 Dollar, 15 Cent oder 0,2 Prozent höher. Die US-Sorte WTI gab um 0,4 Prozent auf 80,93 Dollar nach. Am Mittwoch waren beide um mehr als 3 Prozent gefallen, nachdem Trump gesagt hatte, es gebe keine unmittelbaren Pläne für neue Schritte gegen Iran. Neue Angriffe auf Schiffe vor Oman reichten nicht für einen erneuten Anstieg.",
+     "why": "Diesel ist für Landwirtschaft, Logistik und Bau der wichtigste Kostenfaktor nach Löhnen. US-Rohöl liegt trotz des jüngsten Rückgangs im Jahresvergleich noch rund 40 Prozent höher.",
+     "sources": [
+      {"label": "Global Oil Shock", "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"},
+      {"label": "The Company Chronicle", "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"}
+     ]
+    },
+    {
+     "tags": ["Krypto"],
+     "title": "Bitcoin steigt über 49.000 Dollar",
+     "text": "Bitcoin kostete in der Weihnachtsnacht um 1 Uhr MEZ 49.120 Dollar, 4,6 Prozent mehr als einen Tag zuvor. Ether legte um 2,4 Prozent auf 1.561 Dollar zu. Am heutigen Freitag verfallen Bitcoin-Optionen im Wert von rund 10 Milliarden Dollar, was die Kurse bei dünnem Feiertagshandel stärker schwanken lassen kann. Seit Jahresbeginn liegt Bitcoin trotz der Erholung der letzten Tage noch gut 40 Prozent im Minus.",
+     "sources": [
+      {"label": "KuCoin", "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-25-2026"},
+      {"label": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"}
+     ]
+    },
+    {
+     "tags": ["Rechenzentren", "Finanzierung"],
+     "title": "KI-Rechenzentren: Milliardenverträge und ein Absturz",
+     "text": "New Era Energy & Digital hat einen 15-jährigen Mietvertrag für ein KI-Rechenzentrum in Texas unterschrieben, der nach Unternehmensangaben über die Grundlaufzeit rund 5,2 Milliarden Dollar wert ist. Der Betreiber WhiteFiber erhielt einen Kredit über 200 Millionen Dollar für sein Rechenzentrum NC-1, seine Aktie fiel an Heiligabend dennoch um 11,2 Prozent, nach einer Umsatzwarnung und der Ankündigung, sich bis zu 500 Millionen Dollar über neue Wertpapiere beschaffen zu können.",
+     "why": "Der Ausbau von Rechenzentren wird zunehmend über Kredite und langfristige Mietverträge finanziert. Die Reaktion bei WhiteFiber zeigt, wie empfindlich Anleger auf Verwässerung und Verzögerungen reagieren, vor allem bei kleineren Anbietern.",
+     "note": "Unternehmensangaben",
+     "sources": [
+      {"label": "ai.info", "url": "https://ai.info/news/new-era-texas-ai-data-center-lease"},
+      {"label": "The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"}
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": ["Ukraine", "Russland"],
+     "title": "Weihnachtswaffenruhe hält weitgehend",
+     "text": "Seit Mittwochabend 23:01 Uhr Kiewer Zeit gilt die erste von drei vereinbarten 48-stündigen Feuerpausen, vermittelt von den USA. Selenskyj sprach von nachlassenden Kämpfen, Putin von nur geringen Verstößen; beide Seiten werfen sich aber Verletzungen vor, unabhängig überprüft wird nichts. Die Staats- und Regierungschefs von Deutschland, Frankreich, Italien, Polen und Großbritannien sowie die EU fordern eine durchgehende Waffenruhe bis zum 8. Januar, Moskau lehnt das laut Deutschlandfunk ab. Selenskyj kündigte zudem einen neuen Gefangenenaustausch an.",
+     "why": "Die Pause endet nach bisherigem Stand am Freitagabend, weitere sind zum Jahreswechsel und zum orthodoxen Weihnachtsfest Anfang Januar vereinbart. Sie gilt als Test, ob ein längerer Waffenstillstand möglich ist.",
+     "sources": [
+      {"label": "Headtopics / Deutschlandfunk", "url": "https://de.headtopics.com/news/waffenruhe-in-der-ukraine-selenskyj-fordert-zweiteilige-christmas-friedenspause-bis-zum-8-januar-91025324"},
+      {"label": "Euronews", "url": "https://de.euronews.com/2026/12/24/ukraine-verbundete-fordern-verlangerung-weihnachtswaffenruhe-russland"}
+     ]
+    },
+    {
+     "tags": ["Golf", "Iran"],
+     "title": "Golf: Tanker vor Oman getroffen, Kuwait wehrt Drohnen ab",
+     "text": "Ein Geschoss traf laut der britischen Seefahrtsbehörde UKMTO einen vor Anker liegenden Tanker 22 Seemeilen nördlich von Sohar in Oman, es gab mehrere Verletzte. Indiens Schifffahrtsminister meldete zwei vermisste und drei verletzte indische Seeleute auf dem Tanker MT Al Tarf. Ein weiteres Schiff meldete beim Verlassen der Straße von Hormus einen Angriff, die Besatzung blieb unverletzt. Kuwaits Armee setzte die Luftabwehr gegen feindliche Drohnen ein, Irans Revolutionsgarden sprechen von Minentreffern bei drei Tankern.",
+     "why": "Die Lage am Golf bleibt der wichtigste Unsicherheitsfaktor für Energiepreise und Seefracht. Die US-Regierung bezeichnet die iranischen Angaben über Minen als falsch.",
+     "sources": [
+      {"label": "Global Oil Shock", "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"},
+      {"label": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"}
+     ]
+    },
+    {
+     "tags": ["Vatikan"],
+     "title": "Papst ruft zu Frieden auf, heute „Urbi et Orbi“",
+     "text": "In der Christmette im Petersdom, seinem zweiten Weihnachten als Papst, rief Leo XIV. zu Frieden und Menschlichkeit auf: „Möge dieser Friede von Weihnachten wachsen und sich heute in der ganzen Welt ausbreiten.“ Heute um 10 Uhr feiert er eine Messe, um 12 Uhr spendet er von der Mittelloggia des Petersdoms den Segen „Urbi et Orbi“, mit Grüßen in mehreren Sprachen, darunter Deutsch.",
+     "sources": [
+      {"label": "Handelsblatt / dpa", "url": "https://www.handelsblatt.com/politik/international/christmette-im-petersdom-papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten/100280164.html"},
+      {"label": "watson / SDA", "url": "https://www.watson.ch/international/italien/847442817-papst-leo-xiv-spendet-am-freitag-weihnachtssegen-urbi-et-orbi"}
+     ]
+    },
+    {
+     "tags": ["Kurzmeldungen"],
+     "title": "Außerdem",
+     "text": "Weitere Meldungen vom Heiligabend.",
+     "points": [
+      "Peru: Ein Erdrutsch an der Interoceánica-Fernstraße bei San Gabán hat mindestens 56 Menschen getötet, Dutzende werden vermisst.",
+      "Syrien: Bei der Explosion eines Taxis in Damaskus starben drei Menschen, sieben wurden verletzt.",
+      "Paraguay hat nach Überschwemmungen den Klimanotstand ausgerufen; der aktuelle El Niño gilt als einer der stärksten seit Beginn der Messungen.",
+      "Brasilien: Rio de Janeiro hat die höchste Hitzewarnstufe ausgerufen, mehr als 41.000 Haushalte waren ohne Strom."
+     ],
+     "sources": [
+      {"label": "Euronews (Peru)", "url": "https://de.euronews.com/video/2026/12/24/peru-erdrutsch-auf-interoceanic-highway-totet-56-menschen-rettung-lauft"},
+      {"label": "Euronews (Damaskus)", "url": "https://de.euronews.com/2026/12/24/damaskus-taxi-explosion-totet-drei-menschen-verletzte"},
+      {"label": "Euronews (Paraguay)", "url": "https://de.euronews.com/2026/12/24/staerkster-el-nino-paraguay-klimanotstand"},
+      {"label": "Euronews (Rio)", "url": "https://de.euronews.com/2026/12/24/rio-de-janeiro-ruft-hochste-hitzealarmstufe-aus-uber-41000-haushalte-ohne-strom"}
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": ["Bundespräsident"],
+     "title": "Steinmeiers letzte Weihnachtsansprache: Dank statt Dauerempörung",
+     "text": "In seiner letzten Weihnachtsansprache nach zehn Amtsjahren dankte Bundespräsident Frank-Walter Steinmeier allen, die sich ehrenamtlich oder beruflich für das Gemeinwesen einsetzen: „Was Sie tun, war gestern wichtig, und es bleibt morgen wichtig. Ganz gleich, wer regiert.“ Dankbarkeit sei das beste Gegenmittel gegen Hass, Wut und „Dauerempörung“, die das gesellschaftliche Klima vergifteten. Die Demokratie sei stärker, als manche glaubten, „weil so viele sie tragen“. Deutschlands Ansehen in Europa nannte er das Ergebnis eines langen Versöhnungswerks, das man nicht verspielen dürfe.",
+     "sources": [
+      {"label": "Bundespräsident", "url": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Frank-Walter-Steinmeier/Reden/2026/12/261225-Weihnachtsansprache.html"},
+      {"label": "t-online", "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101588888/weihnachtsansprache-steinmeier-warnt-vor-hass-und-dauerempoerung.html"}
+     ]
+    },
+    {
+     "tags": ["Energie", "Verkehr"],
+     "title": "Tankrabatt endet, Spritpreisdeckel kommt",
+     "text": "Mit dem Jahreswechsel läuft der Tankrabatt aus, am 1. Januar soll das Gesetz für einen Spritpreisdeckel in Kraft treten. Die Regierung kann damit per Verordnung Höchstpreise für Benzin und Diesel festsetzen, wenn die Preise drei Wochen lang um mehr als fünf Prozentpunkte stärker steigen als im EU-Schnitt, für höchstens drei Monate und regional unterschiedlich. Die Ökonomin Monika Schnitzer bezweifelt, dass der Deckel die Preise für Verbraucher senkt; der Tankstellenverband bft spricht von einem „Bürokratiemonster“.",
+     "why": "Für Betriebe mit hohem Dieselverbrauch, von der Spedition bis zum Lohnunternehmer, fällt mit dem Tankrabatt eine Entlastung weg, während der Deckel nur in Ausnahmefällen greift.",
+     "sources": [
+      {"label": "auto motor und sport", "url": "https://www.auto-motor-und-sport.de/verkehr/spritpreisdeckel-ab-2027-das-sind-die-ersten-details-sie-sind-ernuechternd/"},
+      {"label": "Deutschland Kompakt", "url": "https://blog.muenzkauf.de/Deutschland-Kompakt-Nachrichten-vom-24-Dezember-2026-24122026"}
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": ["Thermodynamik", "Raumfahrt", "Wärmeübertragung"],
+  "title": "Kühlen ohne Luft: Wie die ISS ihre Wärme loswird",
+  "lede": "Auf der Erde kühlt fast alles mit Luft oder Wasser: Ein Lüfter bläst über den Kühler, und die Wärme ist weg. Im All gibt es weder Luft noch Kühlwasser zum Wegschütten. Warum die Raumstation dafür große Radiatoren und einen Ammoniakkreislauf braucht und warum der Ausfall einer einzigen Pumpe Astronauten an Heiligabend nach draußen schickt, erklärt die Physik der Wärmeübertragung.",
+  "numbers": [
+   {"value": "≈ 290 W/m²", "label": "strahlt eine schwarze Fläche (Emissionsgrad 0,9) bei 2 °C in den kalten Weltraum ab, ohne Sonne und Erdstrahlung"},
+   {"value": "≈ 120 m²", "label": "Radiatorfläche bräuchte man damit, um 35 Kilowatt loszuwerden, ideal gerechnet"},
+   {"value": "−77,7 °C", "label": "Gefrierpunkt von Ammoniak; Wasser würde in den Außenleitungen einfrieren"},
+   {"value": "≈ 0,5 kg/s", "label": "Ammoniak müssen strömen, um 35 kW bei 15 Kelvin Erwärmung zu transportieren"}
+  ],
+  "parts": [
+   {"heading": "Drei Wege der Wärme", "text": "Wärme wandert auf drei Arten: durch Leitung in festen Körpern, durch Konvektion, wenn ein strömendes Gas oder eine Flüssigkeit sie mitnimmt, und durch Strahlung, also elektromagnetische Wellen, meist im Infraroten. Auf der Erde dominiert bei technischen Kühlern die Konvektion: Ein Motorkühler gibt seine Wärme an Luft ab, die der Lüfter durch die Lamellen drückt. Im Vakuum fällt die Konvektion nach außen komplett weg. Was bleibt, ist Leitung innerhalb der Station und Strahlung nach außen. Jede Wärme, die Elektronik, Experimente und Menschen erzeugen, muss am Ende als Infrarotlicht ins All abgegeben werden."},
+   {"heading": "Strahlung wächst mit der vierten Potenz", "text": "Wie viel eine Fläche abstrahlt, beschreibt das Stefan-Boltzmann-Gesetz: Die Leistung steigt mit der vierten Potenz der absoluten Temperatur. Eine Fläche bei 275 Kelvin, also etwa 2 Grad Celsius, mit einem Emissionsgrad von 0,9 gibt rund 290 Watt pro Quadratmeter ab, wenn sie in den kalten Weltraum blickt. Verdoppelt man die absolute Temperatur, wird es sechzehnmal so viel. Weil die ISS-Radiatoren aber nur wenige Grad über null arbeiten, damit sie Wasserkreisläufe im Inneren kühlen können, brauchen sie viel Fläche. Für 35 Kilowatt, die Größenordnung eines der beiden Kreisläufe, wären idealisiert rund 120 Quadratmeter nötig, in der Praxis mehr, weil Sonne und Erde zurückstrahlen."},
+   {"heading": "Weiß gestrichen gegen die Sonne", "text": "In der Sonne nimmt eine Fläche zusätzlich Strahlung auf, rund 1.361 Watt pro Quadratmeter in Erdnähe. Entscheidend ist das Verhältnis von Absorptionsgrad für Sonnenlicht zu Emissionsgrad im Infraroten. Eine schwarze Platte, die beides gut kann, heizt sich in voller Sonne rechnerisch auf weit über 100 Grad auf. Ein weißer Lack nimmt nur etwa 20 Prozent des Sonnenlichts auf, strahlt im Infraroten aber fast wie ein schwarzer Körper ab; die gleiche Platte bliebe dann knapp unter null Grad. Deshalb sind Radiatoren weiß beschichtet und werden so gedreht, dass sie möglichst seitlich zur Sonne stehen."},
+   {"heading": "Warum Ammoniak", "text": "Die Wärme muss erst einmal zu den Radiatoren gelangen. Innen nutzt die ISS Wasser, weil es ungiftig ist. Draußen wäre Wasser zu riskant: Bei Temperaturen bis weit unter null würde es gefrieren und Leitungen sprengen. Ammoniak gefriert erst bei minus 77,7 Grad und hat mit rund 4,7 Kilojoule pro Kilogramm und Kelvin eine ähnlich hohe Wärmekapazität wie Wasser. Es bleibt unter Druck flüssig, obwohl es bei Normaldruck schon bei minus 33 Grad sieden würde. Weil es giftig ist, bleibt es konsequent außerhalb der Wohnmodule; Wärmetauscher übergeben die Wärme durch eine Trennwand vom Wasser ans Ammoniak."},
+   {"heading": "Die Pumpe als Herz", "text": "Wie viel Wärme ein Kreislauf transportiert, hängt von Massenstrom, Wärmekapazität und Temperaturhub ab. Soll das Ammoniak 35 Kilowatt aufnehmen und sich dabei um 15 Kelvin erwärmen, müssen rund ein halbes Kilogramm pro Sekunde zirkulieren. Steht die Pumpe, sammelt sich die Wärme in den inneren Kreisläufen, und Geräte müssen abgeschaltet werden. Genau das ist seit dem 21. Dezember auf der ISS passiert: Kreis A trägt allein die nötigste Last, deshalb sind Teile der Labore stillgelegt. Die Pumpenmodule sind als austauschbare Einheiten gebaut, der Tausch braucht aber wegen der vielen Kupplungen mehrere Außeneinsätze."}
+  ],
+  "formulas": [
+   {"label": "Abgestrahlte Leistung pro Fläche", "expr": "q = ε · σ · (T^{4} − T_{U}^{4})", "legend": "q Wärmestromdichte in W/m², ε Emissionsgrad (0 bis 1), σ = 5,67 · 10^{−8} W/(m² · K^{4}) Stefan-Boltzmann-Konstante, T Oberflächentemperatur und T_{U} Umgebungstemperatur in Kelvin (Weltraum ≈ 3 K, vernachlässigbar)"},
+   {"label": "Strahlungsgleichgewicht in der Sonne", "expr": "T = (α_{S} · S / (ε · σ))^{1/4}", "legend": "α_{S} Absorptionsgrad für Sonnenlicht, S ≈ 1.361 W/m² Solarkonstante; für eine einseitig beschienene, einseitig abstrahlende Platte. Weißer Lack (α_{S} = 0,2, ε = 0,9): T ≈ 270 K"},
+   {"label": "Wärmetransport im Kreislauf", "expr": "Q̇ = ṁ · c_{p} · ΔT", "legend": "Q̇ Wärmestrom in W, ṁ Massenstrom in kg/s, c_{p} spezifische Wärmekapazität (Ammoniak flüssig ≈ 4.700 J/(kg · K)), ΔT Temperaturerhöhung in K"},
+   {"label": "Konvektion zum Vergleich", "expr": "Q̇ = α · A · (T_{W} − T_{L})", "legend": "α Wärmeübergangskoeffizient in W/(m² · K), A Fläche, T_{W} Wandtemperatur, T_{L} Lufttemperatur"}
+  ],
+  "practice": {"heading": "Auf dem Feld: Warum der Mähdrescher einen Lüfter braucht", "text": "Der Vergleich zeigt, wie bequem Kühlen mit Luft ist. Ein Quadratmeter Kühlerfläche bei 90 Grad strahlt bei 30 Grad Außentemperatur nur gut 450 Watt ab. Wird dieselbe glatte Fläche mit einem Wärmeübergangskoeffizienten von 50 W/(m²·K) angeströmt, sind es schon 3 Kilowatt, und die Lamellen eines Kühlpakets vervielfachen die wirksame Fläche noch einmal. Nur so lassen sich die weit über hundert Kilowatt Abwärme eines großen Mähdrescher- oder Häckslermotors samt Ladeluft und Hydrauliköl auf wenigen Quadratmetern Stirnfläche loswerden. Die Kehrseite kennt jeder Fahrer: Spreu und Staub setzen die Lamellen zu, der Wärmeübergang bricht ein, deshalb haben Erntemaschinen rotierende Siebe und Umkehrlüfter. Im All gibt es keinen Staub, aber eben auch keine Luft, und man zahlt mit Fläche."},
+  "takeaway": "Im Vakuum bleibt nur Strahlung, und die ist bei niedrigen Temperaturen schwach. Deshalb brauchen Raumstationen riesige, weiße Radiatoren und einen frostsicheren Ammoniakkreislauf, dessen Pumpe so unverzichtbar ist wie das Herz eines Kühlsystems auf der Erde.",
+  "sources": [
+   {"label": "NASA", "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/"},
+   {"label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"}
+  ]
+ },
+ "agenda": [
+  {"when": "Fr 25.12.", "cat": "welt", "text": "Papst Leo XIV. spendet um 12 Uhr den Segen „Urbi et Orbi“; die erste 48-stündige Waffenruhe in der Ukraine endet am Abend."},
+  {"when": "Sa 26.12.", "cat": "tech", "text": "Geplanter zweiter Außeneinsatz an der ISS zum Pumpentausch; die NASA prüft den Termin nach den Problemen an Heiligabend neu."},
+  {"when": "Mo 28.12.", "cat": "markt", "text": "Xetra öffnet nach den Feiertagen wieder; Kubota zieht 2 Prozent seiner Aktien ein."},
+  {"when": "Do 31.12.", "cat": "agrar", "text": "Antragsfrist im Reparatur-Vergleich mit John Deere; zugleich laufen der Tankrabatt aus und die zweite Feiertagswaffenruhe in der Ukraine an."},
+  {"when": "Fr 1.1.", "cat": "de", "text": "Das Gesetz zum Spritpreisdeckel soll in Kraft treten."},
+  {"when": "Mi 6.1.", "cat": "tech", "text": "Die CES in Las Vegas öffnet bis 9. Januar, Pressetage am 4. und 5. Januar; Samsung will einen Fertigungs-Humanoiden zeigen."},
+  {"when": "Di 19.1.", "cat": "agrar", "text": "Anhörung zur endgültigen Genehmigung des Deere-Vergleichs in Rockford, Illinois; am 20. und 21. Januar folgt die LAMMA in Birmingham."}
+ ],
+ "find": {"title": "Fundstück: 2.500 Gänsekeulen", "text": "Zum 31. Mal hat der Sänger Frank Zander in Berlin Obdachlose zum Weihnachtsessen eingeladen. Was 1995 mit 300 Gästen begann, ist auf rund 2.500 gewachsen; serviert wird die Gänsekeule traditionell auch von Prominenten und Politikern.", "sources": [{"label": "Euronews", "url": "https://de.euronews.com/2026/12/24/gansekeule-warum-ein-berliner-2500-obdachlose-zum-essen-einladt"}]}
+}
