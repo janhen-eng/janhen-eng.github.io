@@ -1,0 +1,710 @@
+{
+ "schema": 2,
+ "date": "2026-12-26",
+ "edition": "Samstagsausgabe · Meldungen seit Freitag",
+ "brief": [
+  {
+   "cat": "tech",
+   "text": "Der zweite Außeneinsatz zum Tausch der defekten ISS-Kühlpumpe ist auf Sonntag, 13:30 Uhr MEZ, verschoben; eine klemmende Klemme an einer Ammoniakleitung muss erst gelöst werden."
+  },
+  {
+   "cat": "tech",
+   "text": "Der Mars-Rover Curiosity ist seit dem 23. Dezember die am längsten betriebene Mission auf der Oberfläche eines anderen Planeten, nach 5.112 Marstagen einen Tag länger als Opportunity."
+  },
+  {
+   "cat": "tech",
+   "text": "Forscher der Fudan-Universität haben in Science eine schluckbare, sich selbst auflösende „Batterie-Nudel“ vorgestellt, die im Tierversuch Implantate im Verdauungstrakt rund 24 Stunden lang mit Strom versorgte."
+  },
+  {
+   "cat": "tech",
+   "text": "Airbus braucht im Dezember einen Rekord von 161 Auslieferungen, um sein Jahresziel von rund 870 Flugzeugen zu erreichen; Boeing liegt mit 569 Jets nach elf Monaten deutlich zurück."
+  },
+  {
+   "cat": "tech",
+   "text": "Chinas Halbleiterverband fordert „energische“ Gegenmaßnahmen gegen das neue US-Exportkontrollpaket, das unter anderem Lithografieanlagen für chinesische Chipfabriken sperren soll."
+  },
+  {
+   "cat": "agrar",
+   "text": "John Deere hat für das Obstbau-KI-Start-up Orchard Robotics 251 Millionen Dollar gezahlt, wie aus dem Jahresbericht hervorgeht."
+  },
+  {
+   "cat": "markt",
+   "text": "Nach der Weihnachtspause stehen an der Wall Street nur noch vier Handelstage an; der S&P 500 liegt 2026 rund 8,6 Prozent im Plus, Brent steuert auf ein Jahresplus von etwa 48 Prozent zu."
+  },
+  {
+   "cat": "welt",
+   "text": "Die erste 48-stündige Weihnachtswaffenruhe in der Ukraine ist am Freitagabend ausgelaufen; beide Seiten werfen sich tausende Verstöße vor, die nächste Feuerpause ist ab 31. Dezember geplant."
+  }
+ ],
+ "markets": {
+  "asOf": "US-Börsen: Schluss Donnerstag, 24.12.2026 (verkürzter Handel), am 25.12. kein Handel; DAX: Schluss Mittwoch, 23.12. (Xetra bis 27.12. geschlossen); Brent: Settlement 24.12.; Bitcoin: Stand 25.12., 1 Uhr MEZ, ein neuerer Kurs war nicht verlässlich auffindbar",
+  "quotes": [
+   {
+    "name": "DAX",
+    "value": "26.305,62",
+    "chg": 1.41,
+    "sub": "Stand 23.12., Xetra öffnet am Montag"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7.430,93",
+    "chg": 0.71,
+    "sub": "2026 bisher +8,6 %"
+   },
+   {
+    "name": "Nasdaq Comp.",
+    "value": "25.187,15",
+    "chg": 0.63,
+    "sub": "rund 8,7 % unter Rekord vom 6.10."
+   },
+   {
+    "name": "Dow Jones",
+    "value": "50.539,15",
+    "chg": 0.86,
+    "sub": "2026 bisher +5,2 %"
+   },
+   {
+    "name": "Brent",
+    "value": "90,80 $",
+    "chg": 0.17,
+    "sub": "Jahr auf Kurs für rund +48 %"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "49.120 $",
+    "chg": null,
+    "sub": "Stand 25.12.; seit Jahresbeginn rund −44 %"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": [
+      "Raumfahrt",
+      "ISS"
+     ],
+     "title": "ISS: Pumpentausch geht am Sonntag weiter",
+     "text": "Die NASA hat den zweiten Außeneinsatz zum Austausch der ausgefallenen Ammoniakpumpe von Samstag auf frühestens Sonntag, 27. Dezember, verschoben. Beginn ist um 7:30 Uhr Ostküstenzeit, also 13:30 Uhr MEZ; die Übertragung startet eine Stunde und eine halbe Stunde früher. Wieder steigen Anil Menon (NASA) und Joshua Kutryk (Kanada) aus. Sie sollen das defekte Modul fertig abbauen, es vorübergehend verstauen, die Ersatzpumpe einsetzen, festschrauben und Leitungen sowie Kabel anschließen. Reicht die Zeit nicht, folgt ein dritter Einsatz, für den es noch keinen Termin gibt.",
+     "how": "An Heiligabend hatten die beiden zwei der vier Schnellkupplungen gelöst, nämlich die zwei benachbarten 1,5-Zoll-Leitungen. Die dünnere Halbzoll-Leitung ließ sich nicht trennen, weil eine Klemme, die die Leitung in Position hält, nicht aufging, weder mit dem Griff noch mit einem großen Steckschlüssel oder einer Art Brecheisen. Erst wenn diese Klemme ab ist, lässt sich die Schnellkupplung öffnen. Die Ingenieure am Boden entwickeln dafür gerade ein Verfahren.",
+     "why": "Solange nur Kühlkreis A läuft, fehlt der Station die Redundanz, die Besatzung ist laut NASA aber sicher. Jeder zusätzliche Außeneinsatz kostet Vorbereitungszeit und bindet die Crew.",
+     "sources": [
+      {
+       "label": "NASA",
+       "url": "https://www.nasa.gov/blogs/general-blog/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+      },
+      {
+       "label": "Tech Times",
+       "url": "https://www.techtimes.com/articles/332997/20261225/nasa-moves-space-station-spacewalk-sunday-stuck-clamp-stalls-coolant-pump-swap.htm"
+      },
+      {
+       "label": "SpacePolicyOnline",
+       "url": "https://spacepolicyonline.com/events/spacewalk-at-iss-dec-26-2026-earth-orbit-time-tba/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Raumfahrt",
+      "Mars"
+     ],
+     "title": "Curiosity bricht den Langlebigkeitsrekord auf dem Mars",
+     "text": "Der NASA-Rover Curiosity ist seit dem 23. Dezember die am längsten betriebene Mission auf der Oberfläche eines anderen Planeten. An diesem Tag erreichte er seinen 5.112. Marstag, einen mehr als der 2018 verstummte Rover Opportunity. In Erdentagen gerechnet ist Curiosity seit August 2012 rund 5.250 Tage im Einsatz. Zuletzt bohrte er im Gebiet „Valle Grande“ eine Gesteinsprobe und fand darin reiskorngroße Kristallplättchen.",
+     "how": "Ein Marstag, Sol genannt, dauert 24 Stunden und knapp 40 Minuten. Anders als Opportunity, der mit Solarzellen fuhr und am Ende von einem Staubsturm lahmgelegt wurde, bezieht Curiosity seinen Strom aus einer Radionuklidbatterie, die Wärme aus dem Zerfall von Plutonium in Elektrizität umwandelt. Damit ist er unabhängig von Staub und Jahreszeit, verliert aber jedes Jahr etwas Leistung.",
+     "why": "Der Rekord zeigt, wie viel Lebensdauer in robust ausgelegter Technik steckt: Geplant war die Hauptmission für knapp zwei Jahre. Für künftige Missionen liefert Curiosity Erfahrungen zu Radverschleiß, Staub und Strahlung, die sich auch auf Mondrover übertragen lassen.",
+     "sources": [
+      {
+       "label": "NASA",
+       "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      },
+      {
+       "label": "Daily Galaxy",
+       "url": "https://dailygalaxy.com/2026/12/5253-days-on-mars-nasas-curiosity-rover/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Batterien",
+      "Medizintechnik"
+     ],
+     "title": "Batterie-Nudeln: Strom zum Schlucken",
+     "text": "Ein Team um Xinheng Yan von der Fudan-Universität in Shanghai hat in der Fachzeitschrift Science eine Batterie vorgestellt, die man schlucken kann und die sich danach auflöst. Die dünne, biegsame „Nudel“ wird per Magnet zu einem Implantat im Verdauungstrakt gelenkt, dockt an, liefert Strom, löst sich wieder und baut sich ab. In Versuchen an Ratten und Schweinen trieb eine einzelne Nudel ein drahtloses Funkmodul rund 24 Stunden lang an, die Trefferquote beim Andocken lag bei bis zu 96 Prozent. In Ratten wurde so ein Herzschrittmacher in der Speiseröhre geladen.",
+     "how": "Die Batterie arbeitet mit Zink und Gold als Elektroden. Als Elektrolyt dienen die Flüssigkeiten, die ohnehin im Magen-Darm-Trakt vorhanden sind. Zink gibt dabei Elektronen ab und löst sich langsam auf, Zink ist zudem ein Spurenelement, das der Körper verträgt. Ein eingebetteter Magnet erlaubt es, die Nudel von außen zum Ziel zu ziehen.",
+     "why": "Implantate im Körper brauchen bisher eingebaute Batterien, die irgendwann operativ getauscht werden müssen, oder sperrige Ladespulen. Eine täglich geschluckte Stromquelle wäre ein ganz neuer Ansatz für Sensoren und Stimulatoren im Verdauungstrakt.",
+     "sources": [
+      {
+       "label": "EurekAlert (AAAS)",
+       "url": "https://www.eurekalert.org/news-releases/1155718"
+      },
+      {
+       "label": "Scimex",
+       "url": "https://www.scimex.org/newsfeed/battery-noodles-could-be-used-to-recharge-medical-implants"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Luftfahrt",
+      "Industrie"
+     ],
+     "title": "Airbus und Boeing im Dezember-Endspurt",
+     "text": "Airbus hat bis Ende November 709 Verkehrsflugzeuge ausgeliefert, 88 davon im November. Um das Jahresziel von rund 870 zu erreichen, wären im Dezember 161 Auslieferungen nötig, mehr als der bisherige Monatsrekord von 138 aus dem Dezember 2019. Boeing kam im November auf 45 Flugzeuge und nach elf Monaten auf 569, darunter 432 Maschinen der 737-Familie. Das intern angepeilte Ziel von 500 Exemplaren der 737 ist damit praktisch nicht mehr erreichbar, beim Langstreckenjet 787 stehen 80 Auslieferungen einem Ziel von 90 bis 100 gegenüber.",
+     "how": "Flugzeughersteller liefern traditionell im Dezember besonders viel aus, weil Kunden zum Jahresende abnehmen und Flugzeuge, die nur noch auf Triebwerke oder Kabinenteile gewartet haben, schnell fertiggestellt werden. Bei Airbus stehen seit Monaten sogenannte Gliders auf dem Hof, fertige Rümpfe ohne Triebwerke, weil die Zulieferer nicht nachkommen. Jede Auslieferung bringt den Großteil des Kaufpreises, daher entscheidet der Dezember über Umsatz und freien Mittelzufluss des Jahres.",
+     "why": "Die Lieferketten bei Triebwerken, Sitzen und Strukturteilen bleiben der Engpass der Luftfahrtindustrie, nicht die Nachfrage. Für europäische Zulieferer, vom Triebwerksbauer bis zum Maschinenbauer für Rumpfmontage, ist das Tempo bei Airbus der wichtigste Taktgeber.",
+     "sources": [
+      {
+       "label": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/airbus-december-deliveries-2026-target"
+      },
+      {
+       "label": "Air Journal",
+       "url": "https://www.air-journal.fr/en/2026-12-09-boeing-stalls-in-november-with-45-aircraft-delivered-a-target-of-500-737s-out-of-reach-with-airbus-far-ahead-5280422.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Chips",
+      "Handel"
+     ],
+     "title": "Chinas Chipbranche fordert Gegenschlag gegen US-Exportpaket",
+     "text": "Der chinesische Halbleiterverband CSIA hat Peking aufgefordert, mit „notwendigen und energischen“ Gegenmaßnahmen auf das neue US-Exportkontrollpaket zu reagieren. Der Verband nennt gezielte Sanktionen gegen ausländische Firmen, die US-Beschränkungen vorantreiben, und eine Überprüfung der Zölle auf Chipimporte aus den USA. Kern seiner Kritik ist der im Paket aufgegangene MATCH Act. Auch in Europa und Japan gibt es Widerstand gegen das Vorhaben, weil es Verbündete zum Mitziehen zwingen würde.",
+     "how": "Der MATCH Act benennt die chinesischen Hersteller SMIC, Huawei, Hua Hong, CXMT und YMTC als gesperrte Fabriken und verbietet die Lieferung von Immersions-Lithografieanlagen mit tief-ultraviolettem Licht an sie. Diese DUV-Belichter, wie sie ASML aus den Niederlanden und Nikon aus Japan bauen, projizieren Schaltkreismuster durch eine Wasserschicht auf den Wafer, was die Auflösung verbessert. Verbündete Firmen dürften auch bereits installierte Maschinen in China nicht mehr warten.",
+     "why": "Ohne Wartung verlieren Lithografieanlagen schnell an Ausbeute, das träfe Chinas Fertigung von Speicher- und Logikchips im Kern. Für ASML und die europäische Zulieferkette geht es um ein großes Service-Geschäft.",
+     "sources": [
+      {
+       "label": "South China Morning Post",
+       "url": "https://scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill"
+      },
+      {
+       "label": "The Next Web (MATCH Act)",
+       "url": "https://thenextweb.com/news/china-match-act-chip-bill-beijing-summit"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Raumfahrt",
+      "Navigation"
+     ],
+     "title": "China baut Zentimeter-Navigation aus dem Orbit aus",
+     "text": "Eine Kuaizhou-1A-Rakete hat am 22. Dezember vom Startzentrum Jiuquan zwei Satelliten der Konstellation CentiSpace in eine niedrige Umlaufbahn gebracht. Sie sollen das chinesische Navigationssystem BeiDou so ergänzen, dass Nutzer am Boden ihre Position dreidimensional auf wenige Zentimeter genau bestimmen können. Es war der 31. Flug der Kuaizhou-1A und die 42. Mission der Raketenfamilie.",
+     "how": "Navigationssatelliten wie BeiDou oder GPS kreisen in rund 20.000 Kilometern Höhe und bewegen sich am Himmel nur langsam. Ein Empfänger braucht deshalb lange, um Störungen herauszurechnen und Zentimetergenauigkeit zu erreichen. Satelliten in niedriger Bahn wandern schnell über den Himmel, ihr Signal ist stärker und die Geometrie ändert sich rasch, was die Lösung beschleunigt.",
+     "why": "Zentimetergenaue Positionsdaten sind die Grundlage für autonome Fahrzeuge, Drohnen und präzise Lenksysteme in der Landwirtschaft. Bisher brauchen Lenksysteme dafür meist Korrektursignale von Bodenstationen oder teure Abodienste.",
+     "single": true,
+     "sources": [
+      {
+       "label": "CGTN",
+       "url": "https://news.cgtn.com/news/2026-12-22/China-s-Kuaizhou-1A-rocket-launches-new-satellites--1T4LsKu6Obu/share_amp.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "IT-Sicherheit",
+      "Digitales"
+     ],
+     "title": "Sicherheit kurz notiert",
+     "text": "Über die Feiertage häuften sich Meldungen zu Angriffen und Datenlecks. Die Angaben stammen aus Medienberichten, die Primärquellen konnten nicht in allen Fällen geprüft werden.",
+     "points": [
+      "Coinbase: Angreifer haben einen Fehler in der Verarbeitung von Einzahlungen ausgenutzt und rund 85 Millionen Dollar abgezogen; die Börse hat die Lücke geschlossen und versucht, das Geld zurückzuholen.",
+      "Iberia: Die spanische Fluggesellschaft bestätigt einen Cyberangriff auf ihr System für verlorenes Gepäck, bei dem Reise- und Kontaktdaten von Passagieren abgeflossen sind.",
+      "Südkorea: Beim Zoll wurde am 22. Dezember ein Angriff auf die Plattform für Zollerklärungen entdeckt, betroffen sind Daten von rund 860.000 Reisenden.",
+      "Yahoo Mail war an Heiligabend rund neun Stunden gestört, nachdem bei einem Rechenzentrumsbetreiber in Dublin der Strom ausgefallen war.",
+      "Apple hat eine AirDrop-Lücke, über die sich Dateien ohne Zutun des Nutzers öffnen ließen, mit iOS 27.3.1 geschlossen; Nutzer sollten das Update installieren.",
+      "Niederlande: Ein Gericht in Amsterdam hat laut Medienberichten den Verkauf der Kamerabrillen von Meta untersagt; geklagt hatten Datenschützer und der Verbraucherbund wegen heimlicher Aufnahmen."
+     ],
+     "note": "Medienberichte",
+     "sources": [
+      {
+       "label": "Security Affairs",
+       "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+      },
+      {
+       "label": "Euro Weekly News",
+       "url": "https://euroweeklynews.com/spain-news/iberia-confirms-cyberattack-exposing-passengers-travel-and-contact-details.html"
+      },
+      {
+       "label": "Olhar Digital",
+       "url": "https://olhardigital.com.br/2026/12/25/seguranca/ataque-cibernetico-expoe-dados-de-860-mil-viajantes-na-coreia-do-sul/"
+      },
+      {
+       "label": "Enter.co (Yahoo)",
+       "url": "https://www.enter.co/chips-bits/caida-de-yahoo-mail-causa-y-que-revisar/"
+      },
+      {
+       "label": "Enter.co (AirDrop)",
+       "url": "https://www.enter.co/empresas/seguridad/falla-de-airdrop-como-proteger-el-iphone/"
+      },
+      {
+       "label": "Dr. Web (Meta)",
+       "url": "https://www.drweb.de/meta-kamerabrille-verkaufsverbot-niederlande/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {
+      "label": "Rechenzentren",
+      "text": "Google hat in Uruguay sein 850 Millionen Dollar teures Rechenzentrum „Los Teros“ eröffnet, das wegen der Dürre von 2023 Luftkühlung mit einem geschlossenen Wasserkreislauf kombiniert statt Wasser zu verdunsten.",
+      "sources": [
+       {
+        "label": "DatacenterDynamics",
+        "url": "https://datacenterdynamics.com/en/news/google-launches-850m-data-center-in-uruguay"
+       }
+      ]
+     },
+     {
+      "label": "KI-Infrastruktur",
+      "text": "Irans Revolutionsgarde hat gedroht, US-Infrastruktur für künstliche Intelligenz in den Golfstaaten und Israel „in Asche“ zu legen, falls die USA erneut angreifen. Betroffen wären Rechenzentrumsprojekte in den Emiraten, Saudi-Arabien, Katar und Bahrain mit Investitionen in dreistelliger Milliardenhöhe.",
+      "sources": [
+       {
+        "label": "Fox News",
+        "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
+       }
+      ]
+     },
+     {
+      "label": "E-Mobilität",
+      "text": "Nachtrag zur Jahresbilanz: Im November wurden in Deutschland 99.389 reine Elektroautos neu zugelassen, 78 Prozent mehr als vor einem Jahr und ein Anteil von 38 Prozent; mit Plug-in-Hybriden lag der Steckeranteil erstmals über der Hälfte.",
+      "sources": [
+       {
+        "label": "electrive",
+        "url": "https://www.electrive.net/2026/12/07/fast-100-000-neue-elektroautos-in-deutschland-im-november/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": [
+      "John Deere",
+      "KI"
+     ],
+     "title": "Deere zahlte 251 Millionen Dollar für Obstbau-KI",
+     "text": "John Deere hat für das Start-up Orchard Robotics, das unter dem Namen Orchard AI auftritt, 251 Millionen Dollar abzüglich übernommener Barmittel bezahlt. Das geht aus dem Jahresbericht hervor, den Deere am 17. Dezember bei der US-Börsenaufsicht einreichte; bei der Ankündigung hatten beide Seiten keinen Preis genannt. Die Übernahme wurde am 19. November abgeschlossen. Das 2022 von Charlie Wu gegründete Unternehmen aus San Francisco hatte zuvor gut 25 Millionen Dollar Risikokapital eingesammelt.",
+     "how": "Orchard AI montiert Kamerasysteme an Fahrzeuge, die ohnehin durch Obstplantagen und Weinberge fahren, etwa Sprühgeräte oder Mulcher. Eine Bilderkennung erfasst jeden einzelnen Baum oder Rebstock und zählt Früchte, schätzt ihre Größe und Farbe. Daraus entstehen Ertragsprognosen und Karten, mit denen sich Ausdünnen, Düngen oder die Erntelogistik pro Baum planen lassen.",
+     "why": "Der Preis liegt beim Zehnfachen des eingesammelten Kapitals und zeigt, wie viel Deere für Bilderkennung im Sonderkulturbereich zu zahlen bereit ist. Er reiht sich ein in frühere Zukäufe wie Blue River (2017, 305 Millionen Dollar), Bear Flag Robotics und GUSS.",
+     "sources": [
+      {
+       "label": "FreshPlaza",
+       "url": "https://www.freshplaza.com/asia/article/9904457/deere-acquires-u-s-orchard-ai-startup-for-us-251-million/"
+      }
+     ],
+     "single": true,
+     "note": "Angabe aus dem Jahresbericht"
+    },
+    {
+     "tags": [
+      "Unkrautbekämpfung",
+      "Innovation"
+     ],
+     "title": "Dampf statt Herbizid: Unkrautsamen im Boden abtöten",
+     "text": "Farm Progress berichtet an Heiligabend über eine Dampfbehandlung, die Unkrautsamen bis in 14 Zoll, also rund 35 Zentimeter, Tiefe abtöten soll; den Artikel selbst konnten wir nicht vollständig einsehen. Das Verfahren wird seit einigen Jahren von der University of Arizona und der University of California in Gemüsekulturen wie Spinat und Salat erprobt. Frühere Studien zeigten: Wird der Boden in fünf Zentimetern Tiefe gut 20 Minuten auf rund 60 Grad erhitzt, sterben etwa 89 Prozent der Unkrautsamen, der Aufwand für Handhacke sank in Versuchen um mehr als 80 Prozent.",
+     "how": "Ein Gerät mit propanbefeuertem Dampferzeuger spritzt überhitzten, sogenannten trockenen Dampf in schmale Bänder entlang der späteren Saatreihe. Trockener Dampf verteilt sich besser im Porenraum als nasser. Der Boden kühlt in weniger als einem Tag ab, dann wird in das behandelte Band gesät. Unkraut zwischen den Reihen erledigt die normale Hacke.",
+     "why": "Im Gemüsebau fehlen zunehmend Herbizide und Arbeitskräfte für die Handhacke. Thermische Verfahren sind energieintensiv, wirken aber auch gegen bodenbürtige Krankheitserreger und lassen sich gut mit Kamerahacke und Robotik kombinieren.",
+     "sources": [
+      {
+       "label": "Farm Progress (24.12.)",
+       "url": "https://www.farmprogress.com/technology/steam-treatment-kills-weed-seeds-up-to-14-inches"
+      },
+      {
+       "label": "Farm Progress (Hintergrund)",
+       "url": "https://farmprogress.com/soil-health/steam-shows-promise-for-weed-control-soil-health"
+      },
+      {
+       "label": "University of Arizona",
+       "url": "https://acis.cals.arizona.edu/agricultural-ipm/vegetables/vipm-archive/vipm-mechanization-view/band-steam-applicator-field-demo-and-trial-results-2023-southwest-ag-summit"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Markt",
+      "Kanada"
+     ],
+     "title": "Kanada: Landtechnikmarkt bleibt 2027 am Boden",
+     "text": "Die staatliche Agrarbank Farm Credit Canada erwartet für 2027 kaum Bewegung bei den Landtechnikverkäufen. Die meisten Maschinengruppen sollen sich um weniger als zwei Prozent verändern, Allradschlepper mit Knicklenkung aber noch einmal um 8,3 Prozent schrumpfen. Neumaschinenverkäufe bleiben 10 bis 30 Prozent unter dem Fünfjahresschnitt. Die kanadischen Gerätehersteller sollen 4,1 Prozent weniger umsetzen, rund 5,4 Milliarden kanadische Dollar.",
+     "how": "Die Prognose leitet den Bedarf aus Farmeinkommen und dem Alter der Flotte ab. 2026 waren laut FCC 14,5 Prozent der verkauften Gebrauchtschlepper über 100 PS, 17,3 Prozent der großen Allradschlepper und 12,5 Prozent der Mähdrescher nur noch ein bis drei Jahre von ihrer optimalen Nutzungsdauer entfernt. Dieser aufgestaute Ersatzbedarf ist das Polster für eine spätere Erholung. Als Auslöser nennt Chefökonom Craig Johnston die Rentabilität der Betriebe, eine neue steuerliche Sonderabschreibung und Handelsabkommen.",
+     "why": "Kanada ist ein wichtiger Markt für Großmaschinen, auch für CLAAS mit Lexion und Xerion. Die Zahlen decken sich mit den Aussagen von Deere und CNH, die die Talsohle 2026 sehen und erst ab 2027 eine vorsichtige Erholung erwarten.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Farm Credit Canada via Cantech Letter",
+       "url": "https://www.cantechletter.com/newswires/farm-equipment-sales-decline-expected-to-slow-in-2027-fcc-reports/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Agrarpolitik",
+      "Deutschland"
+     ],
+     "title": "Was sich 2027 für Höfe ändert",
+     "text": "Die Bundesregierung hat ihre Übersicht der Neuregelungen zum Jahreswechsel veröffentlicht. Für die Landwirtschaft am wichtigsten: Ab 1. Januar gilt die EU-Entwaldungsverordnung, kleine und Kleinstunternehmen haben bis 30. Juni 2027 Zeit. In größeren Schlachthöfen wird Videoüberwachung Pflicht, mit einem Jahr Übergangsfrist. Dazu kommen Maßnahmen zum Bürokratieabbau und Erleichterungen der EU-Ökoverordnung für Biobetriebe.",
+     "how": "Die Entwaldungsverordnung verlangt für Rinder, Soja, Palmöl, Kakao, Kaffee, Kautschuk und Holz einen Nachweis, dass sie nicht von Flächen stammen, die nach 2020 gerodet wurden. Dafür müssen Unternehmen Sorgfaltserklärungen mit Geodaten der Erzeugungsflächen abgeben. Deutsche Rinderhalter und Futtermittelhändler sind vor allem über Sojaschrot und den Rinderhandel betroffen, für Herkünfte aus Ländern mit geringem Risiko gelten vereinfachte Pflichten.",
+     "why": "Nach zwei Verschiebungen wird die Verordnung jetzt ernst, die Dokumentationspflichten treffen Futtermittelkette und Viehhandel zuerst. Auch für Landtechnik ist sie relevant, denn Farmmanagement-Software mit sauberen Flächendaten wird zum Nachweisinstrument.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Bundesregierung",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rückblick",
+      "Neuheiten"
+     ],
+     "title": "Das Landtechnikjahr 2026 in Neuheiten",
+     "text": "Die britische Farmers Weekly hat die wichtigsten Maschinenvorstellungen des Jahres zusammengestellt. CLAAS ist mit zwei Traktorbaureihen vertreten: der überarbeiteten Axion 800 mit 264 bis 313 PS im Juli und der neuen Arion 4 mit 120 bis 160 PS, Cummins-Motor mit 4,5 Litern und Cmatic-Getriebe im November. John Deere brachte im Februar den 8R 540 mit bis zu 634 PS mit Boost und im Juni die überarbeitete 6R-Reihe. Fendt rüstete den Raupenschlepper 1100 MT auf, beim 1167 MT mit 680 PS. Weitere Neuheiten: Massey Fergusons 7S Mark 2, Valtras neue T-Serie, Deutz-Fahrs 6K mit eigenem 5,8-Liter-Motor und Krones Schwadmäher Swativo T 1040 Pro mit 10,4 Metern Arbeitsbreite.",
+     "how": "Auffällig ist die Leistungsklasse um 120 bis 250 PS, in der fast alle Hersteller ihre Mittelklasse erneuert haben, oft mit stufenlosen Getrieben als Standard. CLAAS hat die Arion 5 im August auf reine Cmatic-Versionen umgestellt. Bei AGCO teilen sich Massey Ferguson 7S und Valtra T den neuen Core75-Motor. Viele der Maschinen haben ihren ersten großen Auftritt in Großbritannien auf der LAMMA am 20. und 21. Januar.",
+     "why": "In einem schwachen Markt setzen die Hersteller auf Modellpflege im Volumensegment statt auf teure Neuentwicklungen. Für CLAAS ist die Erneuerung der Mittelklasse wichtig, weil hier die Konkurrenz von Deere 6R, Fendt und den AGCO-Schwestermarken am dichtesten ist.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Farmers Weekly",
+       "url": "https://www.fwi.co.uk/machinery/the-biggest-farm-machinery-launches-of-2026"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {
+      "label": "CLAAS",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "John Deere",
+      "text": "Kaufpreis für Orchard AI offengelegt (siehe oben); die Antragsfrist im Reparatur-Vergleich über 99 Millionen Dollar endet am 31. Dezember.",
+      "sources": [
+       {
+        "label": "FreshPlaza",
+        "url": "https://www.freshplaza.com/asia/article/9904457/deere-acquires-u-s-orchard-ai-startup-for-us-251-million/"
+       }
+      ]
+     },
+     {
+      "label": "CNH · Case IH · New Holland · STEYR",
+      "text": "Case-IH-Manager Kurt Coffey zieht Bilanz: Die KI-Erntesteuerung Harvest Command ist jetzt in allen Mähdreschern serienmäßig, laut CNH-Umfrage wollen 54 Prozent der Landwirte in zwei Jahren mehr in Präzisionstechnik investieren. Coffey wird 2027 Vorsitzender des US-Herstellerverbands AEM.",
+      "sources": [
+       {
+        "label": "AgNavigator",
+        "url": "https://www.agnavigator.com/Article/2026/12/08/cnhs-ag-innovation-strategy-an-interview-with-kurt-coffey/"
+       }
+      ]
+     },
+     {
+      "label": "AGCO · Fendt · Massey Ferguson · Valtra",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Kubota",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Krone",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     }
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": [
+      "Börse",
+      "USA"
+     ],
+     "title": "Wall Street: Vier Handelstage bis zum Jahresende",
+     "text": "Nach dem Weihnachtsfeiertag öffnen die US-Börsen am Montag wieder, bis Silvester bleiben vier Sitzungen; am 1. Januar ist geschlossen. Der S&P 500 ging am Heiligabend bei 7.430,93 Punkten aus dem Handel und liegt 2026 rund 8,6 Prozent im Plus, aber noch etwa 5 Prozent unter seinem Rekord vom 6. Oktober. Der Dow kommt auf gut 5 Prozent Jahresplus, der Nasdaq Composite liegt knapp 9 Prozent unter seinem Hoch. Die Rendite zehnjähriger US-Staatsanleihen lag zuletzt bei etwa 5,03 Prozent, der Volatilitätsindex VIX bei 14,83.",
+     "how": "Als „Santa-Claus-Rally“ bezeichnen Händler die statistisch häufig positiven letzten fünf Handelstage des Jahres und ersten zwei des neuen; das Fenster läuft diesmal bis 5. Januar. Bei dünnem Feiertagshandel können schon kleinere Orders die Kurse stärker bewegen. Wichtigster Termin ist das Protokoll der letzten Fed-Sitzung am Mittwoch um 20 Uhr MEZ.",
+     "why": "Eine Zehnjahresrendite um 5 Prozent bremst Bewertungen von Technologiewerten und verteuert Investitionen der Industrie. Wie die Notenbank die Zinsrisiken einschätzt, prägt den Start ins Jahr 2027.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Kalkine",
+       "url": "https://kalkine.com/news/general-news/what-will-the-last-four-trading-days-of-2026-look-like-for-wall-street"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "DAX",
+      "Europa"
+     ],
+     "title": "DAX: Xetra öffnet am Montag wieder",
+     "text": "Der deutsche Handel ruht seit Heiligabend, der DAX steht noch auf dem Schlussstand vom 23. Dezember bei 26.305,62 Punkten nach fünf Gewinntagen in Folge. Seit dem 16. Dezember hatte der Index damit gut 6 Prozent zugelegt. Am Montag nimmt Xetra den Handel wieder auf und muss die leichten Gewinne der Wall Street vom Heiligabend nachholen.",
+     "sources": [
+      {
+       "label": "Börse Frankfurt",
+       "url": "https://www.boerse-frankfurt.de/"
+      },
+      {
+       "label": "Admiral Markets (Handelszeiten)",
+       "url": "https://admiralmarkets.com/analytics/traders-blog/stock-market-holiday-hours-christmas-new-year-2026"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Öl",
+      "Rohstoffe"
+     ],
+     "title": "Öl: Brent vor dem größten Jahresplus seit Langem",
+     "text": "Brent schloss am Heiligabend 15 Cent höher bei 90,80 Dollar je Barrel, WTI gab um 0,44 Prozent auf 80,93 Dollar nach. Auf Wochensicht stand bei Brent ein Plus von 0,9 Prozent. Für das Gesamtjahr steuert die Nordseesorte auf ein Plus von rund 48 Prozent zu, WTI auf etwa 40 Prozent. US-Präsident Trump sagte, es gebe keine unmittelbaren Pläne für weitere Militärschläge gegen Iran, drohte zugleich aber erneut.",
+     "how": "Der Ölpreis enthält derzeit eine hohe Risikoprämie wegen des Kriegs am Golf, der seit Februar andauert. Fast täglich werden in der Straße von Hormus und vor Oman Schiffe getroffen, was Frachtraten und Versicherungsprämien hochtreibt. Jede Andeutung einer Eskalation oder Entspannung bewegt den Preis deshalb stärker als die eigentliche Förderung.",
+     "why": "Ein um fast die Hälfte teureres Öl wirkt über Diesel, Dünger und Transport direkt auf die Kosten der Landwirtschaft. Für 2027 ist entscheidend, ob die Risikoprämie bleibt oder bei einer Waffenruhe schnell abschmilzt.",
+     "sources": [
+      {
+       "label": "The Nation",
+       "url": "https://www.nationthailand.com/news/world/40075037"
+      },
+      {
+       "label": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Krypto",
+      "Finanzen"
+     ],
+     "title": "Bitcoin: Schwacher Dezember, schwaches Jahr",
+     "text": "Bitcoin hat im Dezember zeitweise mehr als 20 Prozent verloren und wird zum Jahresende bei knapp der Hälfte seines Vorjahreskurses gehandelt. Am 16. Dezember schloss die Digitalwährung bei rund 43.950 Dollar, am ersten Weihnachtstag lag sie nach einer Erholung bei etwa 49.100 Dollar; Ende 2025 waren es noch rund 87.500 Dollar. Zusätzlich belastet ein Diebstahl bei der Kryptobörse Coinbase, bei dem Angreifer über eine Lücke rund 85 Millionen Dollar erbeutet haben.",
+     "how": "Anders als Aktien wird Bitcoin auch an Feiertagen rund um die Uhr gehandelt, bei geringem Volumen sind Ausschläge von mehreren Prozent an einem Tag üblich. Der Kurs hängt stark an den Zuflüssen in börsengehandelte Fonds und an der Zinserwartung.",
+     "why": "Der Rückgang zeigt, wie stark Kryptowährungen bei hohen Anleiherenditen unter Druck geraten. Sicherheitsvorfälle bei großen Börsen schwächen zudem das Vertrauen von institutionellen Anlegern.",
+     "sources": [
+      {
+       "label": "PrimeXBT",
+       "url": "https://primexbt.com/news/bitcoin-falls-over-20-in-december-and-loses-about-half-its-value-in-2026/"
+      },
+      {
+       "label": "Security Affairs",
+       "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": [
+      "Ukraine",
+      "Russland"
+     ],
+     "title": "Erste Weihnachtswaffenruhe ausgelaufen",
+     "text": "Die von den USA vermittelte 48-stündige Feuerpause ist am Freitag um 22:01 Uhr MEZ abgelaufen. Große Luftangriffe mit Raketen und Drohnen blieben laut beiden Seiten und dem US-Europakommando aus. Russland zählte nach eigenen Angaben 3.556 ukrainische Verstöße, die Ukraine meldete mehr als 100 russische. Laut ukrainischer Polizei töteten russische Angriffe in der Region Donezk an Heiligabend zwei Menschen. Zwei weitere Feuerpausen sind vereinbart: vom 31. Dezember bis 2. Januar und zum orthodoxen Weihnachtsfest vom 6. bis 8. Januar.",
+     "why": "Präsident Selenskyj hatte eine durchgehende Waffenruhe über die gesamten Feiertage vorgeschlagen, Kremlsprecher Peskow sagte, Moskau liege dazu kein konkreter Vorschlag vor. Ob die kurzen Feuerpausen in Verhandlungen münden, ist offen.",
+     "sources": [
+      {
+       "label": "ABC News",
+       "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
+      },
+      {
+       "label": "Anadolu via A News",
+       "url": "https://www.anews.com.tr/world/2026/12/26/russia-ukraine-christmas-ceasefire-expires"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Iran",
+      "Golf"
+     ],
+     "title": "Golf: Trump droht Iran, Revolutionsgarde droht zurück",
+     "text": "Präsident Trump sagte in einer Weihnachtsschaltung mit Soldaten, Iran werde „nicht mehr lange da sein“, wenn es sich nicht benehme; die USA kontrollierten das iranische Öl und die Straße von Hormus. Unmittelbare Pläne für neue Angriffe gebe es aber nicht. Irans Revolutionsgarde drohte im Gegenzug mit Angriffen auf US-Infrastruktur am Golf. Vor Oman wurde der Tanker AL TARF getroffen, zwei indische Seeleute werden vermisst. Im Irak traf ein Luftangriff Fahrzeuge der Miliz Kataib Hisbollah, die ihrerseits einen Angriff auf einen US-Stützpunkt in Kuwait für sich reklamierte.",
+     "why": "Der Krieg zwischen den USA und Israel auf der einen und Iran auf der anderen Seite dauert seit Ende Februar an und gilt als festgefahren. Die Diplomatie liegt seit dem Scheitern der Islamabad-Vereinbarung im Juli weitgehend brach.",
+     "sources": [
+      {
+       "label": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
+      },
+      {
+       "label": "Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog-december-25-2026/"
+      },
+      {
+       "label": "CTV News",
+       "url": "https://www.ctvnews.ca/world/article/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": [
+      "Gesetze",
+      "Verbraucher"
+     ],
+     "title": "Neu ab Januar: Mindestlohn, Stromsteuer, Spritpreisdeckel",
+     "text": "Laut Übersicht der Bundesregierung steigt der Mindestlohn zum 1. Januar von 13,90 auf 14,60 Euro, die Minijob-Grenze auf 633 Euro im Monat. Die Stromsteuer sinkt für alle Verbraucher, was rund 5 Milliarden Euro Entlastung bringen soll, der Bundeszuschuss zu den Netzentgelten läuft mit gut 5,5 Milliarden Euro weiter. Der CO₂-Preis für Benzin, Diesel, Heizöl und Gas bleibt 2027 auf dem bisherigen Niveau. Der Spritpreisdeckel gilt laut Regierung ab 6. Januar, die 12-Uhr-Regel an Tankstellen fällt weg.",
+     "how": "Bei den Renten steigt die Regelaltersgrenze weiter: Wer 1962 geboren ist, geht mit 66 Jahren und acht Monaten in Rente, ab Jahrgang 1964 mit 67. Die Beitragsbemessungsgrenze der Krankenversicherung steigt auf 6.375 Euro im Monat. Die Riester-Rente wird durch neue private Vorsorgeprodukte abgelöst, darunter ein Altersvorsorgedepot ohne Garantie.",
+     "why": "Für Betriebe mit vielen Saisonkräften steigen die Lohnkosten spürbar, die niedrigere Stromsteuer entlastet dagegen Industrie und Haushalte. Der Spritpreisdeckel startet einige Tage später als zunächst berichtet.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Bundesregierung",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Volkswagen",
+      "Tarif"
+     ],
+     "title": "VW: Warnstreiks ab Januar angekündigt",
+     "text": "Bei Volkswagen endet zum Jahresende die Friedenspflicht, die Tarifkommission der IG Metall hat einstimmig Warnstreiks ab Anfang Januar freigegeben. Termine und Umfang will die Gewerkschaft zu Jahresbeginn bekanntgeben, die nächste Verhandlungsrunde ist am 7. Januar. Die IG Metall fordert 5 Prozent mehr Geld und Perspektiven für die von Schließung bedrohten Werke Hannover, Emden und Zwickau. VW will flexiblere Arbeitszeiten, Nullrunden für 2027 und 2028 und den Wegfall von Zulagen und bezahlten Pausen für Schichtarbeiter und hat zehn Tarifverträge gekündigt.",
+     "why": "Betriebsratschefin Daniela Cavallo kündigte an, wenn das Management einen harten Kurs wolle, bekomme es ihn ab Januar. Bei früheren Warnstreiks 2024 beteiligten sich nach Gewerkschaftsangaben jeweils rund 100.000 Beschäftigte.",
+     "sources": [
+      {
+       "label": "Börsen-Zeitung",
+       "url": "https://www.boersen-zeitung.de/unternehmen-branchen/volkswagen-stehen-warnstreiks-von-januar-an-bevor"
+      },
+      {
+       "label": "DGB",
+       "url": "https://www.dgb.de/service/weiterer-service/tarifmeldungen/tarifmeldung/tarifkommission-macht-weg-fuer-warnstreiks-bei-volkswagen-frei/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": [
+   "Strömungslehre",
+   "Luftfahrt",
+   "Hydraulik"
+  ],
+  "title": "Die Reynolds-Zahl: Warum Fliegen auf dem Mars so schwer ist",
+  "lede": "Ein Rotorblatt, das auf der Erde problemlos trägt, verhält sich auf dem Mars wie ein Löffel in Honig. Der Grund ist eine einzige Kennzahl, die angibt, ob in einer Strömung die Trägheit oder die Zähigkeit das Sagen hat. Die Reynolds-Zahl erklärt den Marshubschrauber Ingenuity ebenso wie die zähe Hydraulik eines Traktors an einem kalten Wintermorgen.",
+  "numbers": [
+   {
+    "value": "≈ 18.000",
+    "label": "Reynolds-Zahl am Rotorblatt des Marshubschraubers Ingenuity bei 2.537 U/min (Blattsehne 8 cm, 75 % des Radius)"
+   },
+   {
+    "value": "≈ 650.000",
+    "label": "hätte dasselbe Blatt bei gleicher Geschwindigkeit in Meereshöhe auf der Erde"
+   },
+   {
+    "value": "≈ 33 Mio.",
+    "label": "Reynolds-Zahl am Flügel eines Verkehrsflugzeugs im Reiseflug (5 m Profiltiefe, 250 m/s, 11 km Höhe)"
+   },
+   {
+    "value": "2.300",
+    "label": "kritische Reynolds-Zahl in einem Rohr: darunter strömt es laminar, darüber wird es turbulent"
+   }
+  ],
+  "parts": [
+   {
+    "heading": "Trägheit gegen Zähigkeit",
+    "text": "Jede strömende Flüssigkeit und jedes Gas steht unter zwei konkurrierenden Einflüssen. Die Trägheit will, dass ein Fluidteilchen einfach weiterfliegt, wenn es einmal in Bewegung ist. Die Zähigkeit, physikalisch Viskosität, bremst jede Relativbewegung zwischen benachbarten Schichten, so wie Honig einen Löffel festhält. Der britische Ingenieur Osborne Reynolds zeigte 1883 mit gefärbtem Wasser in Glasrohren, dass das Verhältnis dieser beiden Einflüsse bestimmt, wie eine Strömung aussieht. Ist die Trägheit klein gegenüber der Zähigkeit, gleiten die Schichten geordnet aneinander vorbei, die Strömung ist laminar. Überwiegt die Trägheit deutlich, zerfällt die Strömung in Wirbel, sie wird turbulent."
+   },
+   {
+    "heading": "Eine Zahl ohne Einheit",
+    "text": "Die Reynolds-Zahl fasst dieses Verhältnis in einem Bruch zusammen: Dichte mal Geschwindigkeit mal eine typische Länge, geteilt durch die dynamische Viskosität. Alle Einheiten kürzen sich heraus, übrig bleibt eine reine Zahl. Genau das macht sie so mächtig: Zwei Strömungen mit gleicher Geometrie und gleicher Reynolds-Zahl verhalten sich gleich, egal ob es um ein kleines Modell im Wasserkanal oder ein großes Flugzeug in der Luft geht. Windkanäle arbeiten deshalb oft mit Überdruck oder tiefgekühltem Stickstoff, um bei kleinen Modellen die Reynolds-Zahl des Originals zu erreichen. Welche Länge man einsetzt, hängt vom Problem ab: beim Rohr der Durchmesser, beim Flügel die Profiltiefe."
+   },
+   {
+    "heading": "Was am Flügel passiert",
+    "text": "An jeder umströmten Fläche bildet sich eine dünne Grenzschicht, in der die Geschwindigkeit von null an der Wand auf den vollen Wert ansteigt. Bei hohen Reynolds-Zahlen ist diese Schicht sehr dünn und wird schnell turbulent. Das klingt nachteilig, ist aber oft ein Vorteil: Eine turbulente Grenzschicht mischt energiereiche Luft von außen an die Wand und kann so einem Druckanstieg auf der Flügeloberseite länger standhalten, ohne abzureißen. Bei niedrigen Reynolds-Zahlen bleibt die Grenzschicht laminar und vergleichsweise dick. Sie löst leicht ab, bildet Ablöseblasen, und der Auftrieb bricht früher zusammen, während der Reibungswiderstand relativ zur Auftriebskraft stark zunimmt."
+   },
+   {
+    "heading": "Der Mars als Extremfall",
+    "text": "Die Marsatmosphäre hat am Boden nur etwa ein Hundertstel der Dichte der Erdluft, rund 0,02 Kilogramm pro Kubikmeter. Die Viskosität des kalten Kohlendioxids ist dagegen sogar etwas geringer als die von Luft. Damit fällt die Reynolds-Zahl bei gleicher Geschwindigkeit und Größe um das Dreißig- bis Vierzigfache. Ingenuity, der 1,8 Kilogramm schwere Hubschrauber, der Curiositys Nachfolger Perseverance begleitete, hatte deshalb zwei gegenläufige Rotoren mit 1,21 Metern Durchmesser, die mit rund 2.500 Umdrehungen pro Minute drehten. Seine Blätter arbeiteten bei Reynolds-Zahlen um 10.000 bis 20.000, ein Bereich, in dem sonst Insekten und kleine Vögel fliegen. Die Ingenieure wählten dünne, scharfkantige Profile mit wenig Wölbung, weil klassische dicke Flugzeugprofile dort schlecht funktionieren."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Reynolds-Zahl",
+    "expr": "Re = ρ · v · L / η = v · L / ν",
+    "legend": "ρ Dichte in kg/m³, v Strömungsgeschwindigkeit in m/s, L charakteristische Länge in m (Rohrdurchmesser, Profiltiefe), η dynamische Viskosität in Pa·s, ν = η/ρ kinematische Viskosität in m²/s"
+   },
+   {
+    "label": "Druckverlust im laminaren Rohr (Hagen-Poiseuille)",
+    "expr": "Δp = 32 · η · l · v / d^{2}",
+    "legend": "l Rohrlänge, d Innendurchmesser, v mittlere Geschwindigkeit; gilt für Re < 2.300. Der Druckverlust wächst linear mit der Viskosität"
+   }
+  ],
+  "practice": {
+   "heading": "Auf dem Feld: Die Hydraulik am Wintermorgen",
+   "text": "Die Reynolds-Zahl erklärt, warum ein Traktor bei Frost träge hebt. Ein typisches Hydrauliköl der Klasse ISO VG 46 hat bei 40 Grad eine kinematische Viskosität von 46 Quadratmillimetern pro Sekunde, bei 0 Grad sind es rund 500. Fließen 40 Liter pro Minute durch eine Leitung mit 12 Millimetern Innendurchmesser, beträgt die Geschwindigkeit knapp 5,9 Meter pro Sekunde und die Reynolds-Zahl im warmen Öl etwa 1.500, die Strömung ist laminar. Nach Hagen-Poiseuille gehen dabei pro Meter Leitung gut 0,5 bar verloren. Im kalten Öl sinkt die Reynolds-Zahl auf rund 140, und der Druckverlust steigt mit der Viskosität auf etwa 5,7 bar pro Meter, also mehr als das Zehnfache. Ein paar Meter Schlauch bis zum Anbaugerät fressen dann einen großen Teil des Pumpendrucks. Deshalb empfehlen Hersteller, die Hydraulik nach dem Kaltstart einige Minuten ohne Last warmlaufen zu lassen, und deshalb sind Leitungen großzügig dimensioniert: Bei doppeltem Durchmesser sinkt der laminare Druckverlust bei gleichem Volumenstrom auf ein Sechzehntel."
+  },
+  "takeaway": "Die Reynolds-Zahl sagt, ob in einer Strömung Trägheit oder Zähigkeit dominiert. Sie erklärt, warum Rotorblätter auf dem Mars wie Insektenflügel arbeiten müssen und warum kaltes Hydrauliköl Druck frisst. Wer sie kennt, kann vom Modell aufs Original schließen und versteht, wann eine Strömung geordnet bleibt und wann sie in Wirbel zerfällt.",
+  "sources": [
+   {
+    "label": "NASA (Curiosity)",
+    "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+   },
+   {
+    "label": "Wikipedia: Reynolds-Zahl",
+    "url": "https://de.wikipedia.org/wiki/Reynolds-Zahl"
+   },
+   {
+    "label": "Wikipedia: Ingenuity",
+    "url": "https://de.wikipedia.org/wiki/Ingenuity_(Hubschrauber)"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "when": "So 27.12.",
+   "cat": "tech",
+   "text": "Zweiter Außeneinsatz an der ISS zum Pumpentausch, Beginn 13:30 Uhr MEZ, Übertragung ab 12 Uhr."
+  },
+  {
+   "when": "Mo 28.12.",
+   "cat": "markt",
+   "text": "Xetra und die US-Börsen handeln wieder; Kubota zieht 2 Prozent seiner Aktien ein."
+  },
+  {
+   "when": "Mi 30.12.",
+   "cat": "markt",
+   "text": "Protokoll der letzten Fed-Sitzung um 20 Uhr MEZ; letzter Xetra-Handelstag des Jahres; geplanter Falcon-9-Start mit Starlink-Satelliten aus Kalifornien."
+  },
+  {
+   "when": "Do 31.12.",
+   "cat": "agrar",
+   "text": "Antragsfrist im Reparatur-Vergleich mit John Deere; in der Ukraine beginnt die zweite Feiertagswaffenruhe bis 2. Januar; bei VW endet die Friedenspflicht."
+  },
+  {
+   "when": "Fr 1.1.",
+   "cat": "de",
+   "text": "Mindestlohn steigt auf 14,60 Euro, die EU-Entwaldungsverordnung gilt, die Stromsteuer sinkt."
+  },
+  {
+   "when": "Mi 6.1.",
+   "cat": "tech",
+   "text": "Die CES in Las Vegas öffnet bis 9. Januar; in Deutschland soll der Spritpreisdeckel greifen; orthodoxe Weihnachtswaffenruhe in der Ukraine bis 8. Januar."
+  },
+  {
+   "when": "Do 7.1.",
+   "cat": "de",
+   "text": "Nächste Tarifrunde bei Volkswagen, die IG Metall hat Warnstreiks angekündigt."
+  }
+ ]
+}
