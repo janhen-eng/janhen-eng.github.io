@@ -193,23 +193,6 @@
     },
     {
      "tags": [
-      "Chips",
-      "Rechenzentren"
-     ],
-     "title": "Analoge KI-Chips sollen 2027 Strom sparen",
-     "text": "Der Chiphersteller Mythic AI will 2027 einen Beschleuniger namens Vanguard für die Rechenlast großer Sprachmodelle auf den Markt bringen, berichtet IEEE Spectrum. Anders als die meisten KI-Chips rechnet er analog. Konkrete Leistungsdaten nennt der Bericht in der verfügbaren Fassung nicht.",
-     "how": "In herkömmlichen Chips wandern die Gewichte eines neuronalen Netzes ständig zwischen Speicher und Recheneinheit hin und her, und gerade dieser Datentransport frisst einen Großteil der Energie. Beim analogen Rechnen im Speicher sind die Gewichte als Leitfähigkeiten in den Speicherzellen abgelegt. Legt man Spannungen an, addieren sich die Ströme nach dem Ohmschen und dem Kirchhoffschen Gesetz direkt zu dem Ergebnis einer Matrixmultiplikation, ohne dass Daten bewegt werden. Der Preis dafür ist eine begrenzte Genauigkeit, weil Rauschen und Temperatur die analogen Werte verfälschen.",
-     "why": "Wenn der Stromanschluss zum Engpass für KI wird, zählt nicht mehr nur die Rechenleistung, sondern die Leistung pro Watt. Analoge Chips galten lange als Nischentechnik, ein Einsatz für große Sprachmodelle wäre ein echter Test.",
-     "single": true,
-     "sources": [
-      {
-       "label": "IEEE Spectrum",
-       "url": "https://spectrum.ieee.org/analog-ai-chips"
-      }
-     ]
-    },
-    {
-     "tags": [
       "Luftfahrt",
       "Flughäfen"
      ],
@@ -218,8 +201,7 @@
      "points": [
       "Libyen hat am 24. Dezember den Flughafen Tripolis International wiedereröffnet, der seit den Kämpfen 2014 geschlossen war; das neue Terminal ist für 6 Millionen Passagiere im Jahr ausgelegt.",
       "Im Norden des Libanon hat der René-Mouawad-Flughafen nach rund 36 Jahren den Linienbetrieb wieder aufgenommen, der Erstflug ging nach Kairo.",
-      "Vietnams neuer Großflughafen Long Thanh für 16 Milliarden Dollar sollte eigentlich am 24. Dezember öffnen; der Betreiber schlägt nun Oktober 2027 vor.",
-      "Air India will die internationalen Verbindungen ab Mumbai bis April 2027 von 21 auf 43 verdoppeln, auch um die Umwege durch die Sperrung des pakistanischen Luftraums auszugleichen."
+      "Vietnams neuer Großflughafen Long Thanh für 16 Milliarden Dollar sollte eigentlich am 24. Dezember öffnen; der Betreiber schlägt nun Oktober 2027 vor."
      ],
      "note": "Sammelbericht",
      "sources": [
@@ -243,15 +225,13 @@
       "Regulierung"
      ],
      "title": "KI kurz notiert",
-     "text": "Zum Jahresende arbeiten mehrere Staaten an eigenen KI-Gesetzen, dazu kamen Sicherheitswarnungen.",
+     "text": "Zum Jahresende arbeiten mehrere Staaten an eigenen Regeln für künstliche Intelligenz.",
      "points": [
       "China: Der Ständige Ausschuss des Volkskongresses berät vom 28. bis 31. Dezember erstmals über einen Entwurf für ein eigenes KI-Gesetz; Inhalte wurden noch nicht veröffentlicht.",
       "Indien hat eine öffentliche Konsultation gestartet, ob es ein KI-Gesetz braucht, etwa zur Haftung, wenn KI-Agenten Zahlungen auslösen oder ihre Befugnisse überschreiten.",
-      "Die Ukraine plant einen Pilotversuch, bei dem KI Urteile in Routine-Verkehrssachen vorformuliert; Richter müssen jeden Entwurf unterschreiben, ändern oder verwerfen.",
-      "Der Druckverwaltungsanbieter PaperCut warnt vor Angriffen auf aus dem Internet erreichbare Server und kündigt Sicherheitsupdates für den 29. Dezember an.",
-      "Sicherheitsforscher von Google haben laut Medienberichten eine Hintertür in Anacron-Paketen von Debian gefunden, die auch Ubuntu 26.10 und Kali betrifft; Linux-Nutzer sollten Updates einspielen."
+      "Die Ukraine plant einen Pilotversuch, bei dem KI Urteile in Routine-Verkehrssachen vorformuliert; Richter müssen jeden Entwurf unterschreiben, ändern oder verwerfen."
      ],
-     "note": "Teils Medienberichte",
+     "note": "Medienberichte",
      "sources": [
       {
        "label": "CGTN",
@@ -260,14 +240,6 @@
       {
        "label": "ai.info (Indien)",
        "url": "https://ai.info/news/india-ai-law-consultation-agent-liability"
-      },
-      {
-       "label": "ai.info (PaperCut)",
-       "url": "https://ai.info/news/papercut-ai-generated-attacks-security-update"
-      },
-      {
-       "label": "BleepingComputer",
-       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
       }
      ]
     }
@@ -302,16 +274,6 @@
        {
         "label": "AIAA",
         "url": "https://aiaa.org/2026/12/16/nasa-boeing-prepare-for-starliners-uncrewed-return-to-flight/"
-       }
-      ]
-     },
-     {
-      "label": "Robotik & Industrie",
-      "text": "Trumpf hat am High Tech Campus Eindhoven einen festen Standort eröffnet, direkt neben dem Partner ASML; rund 2.500 Trumpf-Beschäftigte arbeiten weltweit an Halbleitertechnik.",
-      "sources": [
-       {
-        "label": "Trumpf",
-        "url": "https://www.trumpf.com/en_US/newsroom/global-press-releases/press-release-detail-page/release/trumpf-strengthens-position-in-semiconductor-industry-with-new-location-at-high-tech-campus-eindhoven-10551/"
        }
       ]
      }
@@ -596,8 +558,7 @@
      "text": "Weitere Meldungen vom Wochenende, nach Agenturberichten.",
      "points": [
       "Tschad: Bei einem Angriff von Boko Haram auf eine Militärpatrouille in der Region des Tschadsees wurden 56 Soldaten getötet, die Armee spricht von mehr als 200 getöteten Angreifern.",
-      "Sudan wirft Äthiopien vor, Angriffe der RSF-Miliz über die Grenze zu unterstützen, und spricht von einer Kriegserklärung; Addis Abeba weist das zurück.",
-      "Papst Leo XIV. rief in seiner Weihnachtsbotschaft zu Frieden in der Ukraine, in Gaza und im Sudan auf."
+      "Sudan wirft Äthiopien vor, Angriffe der RSF-Miliz über die Grenze zu unterstützen, und spricht von einer Kriegserklärung; Addis Abeba weist das zurück."
      ],
      "note": "Agenturberichte",
      "sources": [
@@ -786,15 +747,5 @@
    "cat": "agrar",
    "text": "Landtechnikmesse Lamma in Birmingham bis 21. Januar, unter anderem mit neuen Traktoren von New Holland, Massey Ferguson und Valtra."
   }
- ],
- "find": {
-  "title": "Fundstück: 41,2 Grad",
-  "text": "Österreichs neuer Hitzerekord wurde nicht in einer Großstadt gemessen, sondern im kleinen Bad Deutsch-Altenburg an der Donau, nahe der slowakischen Grenze. Gemessen wurde der Wert am 5. August, mitten in einem Sommer mit 47 Hitzetagen im Flachland.",
-  "sources": [
-   {
-    "label": "proplanta",
-    "url": "https://proplanta.de/agrar-nachrichten/umwelt/oesterreich-wetterrueckblick-2026-rekordsommer-mit-staerkster-duerre-seit-1843_article1798256558.html"
-   }
-  ]
- }
+ ]
 }
