@@ -1,0 +1,800 @@
+{
+ "schema": 2,
+ "date": "2026-12-27",
+ "edition": "Sonntagsausgabe · Meldungen seit Freitag",
+ "brief": [
+  {
+   "cat": "tech",
+   "text": "Heute um 13:30 Uhr MEZ steigen Anil Menon und Joshua Kutryk zum zweiten Außeneinsatz aus, um an der ISS endlich die ausgefallene Ammoniakpumpe gegen das Ersatzmodul zu tauschen."
+  },
+  {
+   "cat": "tech",
+   "text": "Lufthansa plant das ganze Jahr 2027 ohne die Boeing 777-9 und lässt deshalb ältere Airbus A340-300 länger fliegen; eine Auslieferung gilt nun erst 2028 als wahrscheinlich."
+  },
+  {
+   "cat": "tech",
+   "text": "New York verschärft per Gesetz die Regeln für große Rechenzentren: ab 20 Megawatt fallen Steuervorteile weg, bis 2040 müssen 70 Prozent des Stroms erneuerbar sein."
+  },
+  {
+   "cat": "tech",
+   "text": "OpenAI lässt zahlende ChatGPT-Nutzer jetzt Geräusche, Atmosphären, Instrumentalmusik und Sprache erzeugen, jede Datei trägt ein unhörbares Wasserzeichen."
+  },
+  {
+   "cat": "tech",
+   "text": "Die NASA bereitet die Artemis-III-Rakete auf den Transport zur Startrampe vor, an der Orion-Kapsel ist das Fallschirmsystem mit elf Schirmen fertig."
+  },
+  {
+   "cat": "agrar",
+   "text": "Südkorea will bis 2031 rund 6.000 KI-gestützte Landmaschinen auf die Höfe bringen und übernimmt dafür 70 Prozent des Kaufpreises."
+  },
+  {
+   "cat": "markt",
+   "text": "Nach der Weihnachtspause öffnen Xetra und Wall Street am Montag wieder; der DAX nimmt die Marke von 27.000 Punkten ins Visier, Bitcoin hält sich knapp unter 50.000 Dollar."
+  },
+  {
+   "cat": "welt",
+   "text": "Kaum war die Weihnachtswaffenruhe vorbei, griff Russland Kiew mit Raketen an: ein Toter, 13 Verletzte, Teile der Stadt ohne Wasser."
+  }
+ ],
+ "markets": {
+  "asOf": "US-Börsen: Schluss Donnerstag, 24.12.2026 (verkürzter Handel), danach Feiertage und Wochenende; DAX: Schluss Mittwoch, 23.12. (Xetra öffnet am 28.12.); Brent: Settlement 24.12.; Bitcoin: Stand Samstagabend, 26.12.",
+  "quotes": [
+   {
+    "name": "DAX",
+    "value": "26.305,62",
+    "chg": 1.41,
+    "sub": "Stand 23.12., Rekord knapp über 27.000"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7.430,93",
+    "chg": 0.71,
+    "sub": "Woche +1,8 %, 2026 bisher +8,6 %"
+   },
+   {
+    "name": "Nasdaq Comp.",
+    "value": "25.187,15",
+    "chg": 0.63,
+    "sub": "2026 bisher +8,4 %"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "50.539,15",
+    "chg": 0.86,
+    "sub": "2026 bisher +5,2 %"
+   },
+   {
+    "name": "Brent",
+    "value": "90,80 $",
+    "chg": 0.17,
+    "sub": "Stand 24.12., kein neuerer Kurs"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "49.362 $",
+    "chg": -0.99,
+    "sub": "Dezember rund −17 %"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": [
+      "Raumfahrt",
+      "ISS"
+     ],
+     "title": "ISS: Heute zweiter Anlauf zum Pumpentausch",
+     "text": "Der zweite Außeneinsatz zum Austausch der ausgefallenen Kühlpumpe ist für heute, Sonntag, 27. Dezember, um 7:30 Uhr Ostküstenzeit angesetzt, das ist 13:30 Uhr MEZ; die NASA überträgt ab 12 Uhr MEZ. Anil Menon (NASA) und Joshua Kutryk (Kanada) sollen bei „US-Spacewalk 103“ zuerst die restlichen Ammoniakleitungen vom defekten Modul lösen, es dann vorübergehend verstauen und schließlich die Ersatzpumpe einbauen, festschrauben sowie Flüssigkeitsleitungen und Stromkabel anschließen. An Heiligabend hatten sie in 6 Stunden 20 Minuten zwei der vier Leitungen getrennt, eine klemmende Halterung an einer weiteren Leitung stoppte die Arbeit. Reicht die Zeit heute nicht, plant die NASA einen dritten Ausstieg.",
+     "how": "Die Station führt die Abwärme ihrer Geräte über zwei getrennte Ammoniakkreisläufe nach außen zu großen Radiatoren, die sie ins All abstrahlen. Jede Schleife hat ein eigenes Pumpenmodul, das das Ammoniak umwälzt. Fällt eine Pumpe aus, steht die Hälfte der Kühlleistung nicht mehr zur Verfügung, und Geräte müssen abgeschaltet oder umverteilt werden. Die Schnellkupplungen sind so gebaut, dass sie im Raumanzug mit dicken Handschuhen bedient werden können, eine verklemmte Halterung lässt sich aber nicht einfach mit mehr Kraft lösen.",
+     "why": "Solange nur ein Kühlkreis läuft, fehlt der Station die Reserve. Die sieben Besatzungsmitglieder sind laut NASA sicher, doch jeder weitere Einsatz bindet Crew und Planung. Ähnliche Pumpenwechsel waren schon 2010 und 2013 nötig.",
+     "sources": [
+      {
+       "label": "Daily Galaxy",
+       "url": "https://dailygalaxy.com/2026/12/astronauts-to-conduct-second-spacewalk/"
+      },
+      {
+       "label": "AFP via Daily Dispatch",
+       "url": "https://dailydispatch.co.za/news/world-news/2026-12-26-astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump/"
+      },
+      {
+       "label": "NASA",
+       "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Luftfahrt",
+      "Triebwerke"
+     ],
+     "title": "Lufthansa plant 2027 ganz ohne die 777-9",
+     "text": "Lufthansa hat bestätigt, dass ihr Flugplan für das gesamte Jahr 2027 ohne die Boeing 777-9 auskommen muss, nicht nur für den Sommer. Ältere Airbus A340-300 bleiben deshalb länger im Dienst. Ein neues Lieferdatum nennt die Airline nicht, laut FAZ gilt eine Übergabe erst 2028 als wahrscheinlich. Geprüft wird außerdem, für 2028 vorübergehend Boeing 787, die eigentlich für Austrian Airlines bestimmt sind, in Frankfurt einzusetzen.",
+     "how": "Auslöser ist die Mitteldichtung im Hochdruckbereich des GE9X-Triebwerks: GE Aerospace hatte Mitte Dezember mitgeteilt, dass auch der überarbeitete Entwurf die Haltbarkeitsanforderungen nicht erfüllt. Solche Dichtungen trennen Zonen unterschiedlichen Drucks in der Turbine; lassen sie zu viel Luft durch, sinken Wirkungsgrad und Lebensdauer der Bauteile. Ohne zertifiziertes Triebwerk kann das Flugzeug nicht zugelassen und ausgeliefert werden.",
+     "why": "Die A340 mit vier Triebwerken verbraucht deutlich mehr Treibstoff als ein moderner Zweistrahler, jedes zusätzliche Betriebsjahr kostet also Geld und CO₂. Das Beispiel zeigt, wie ein einzelnes Bauteil eine ganze Flottenplanung verschieben kann.",
+     "note": "Medienbericht",
+     "single": true,
+     "sources": [
+      {
+       "label": "Börse Express",
+       "url": "https://www.boerse-express.com/news/articles/lufthansa-aktie-aeltere-a340-fliegen-laenger-973727"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rechenzentren",
+      "Energie"
+     ],
+     "title": "New York zieht Rechenzentren an die Leine",
+     "text": "Gouverneurin Kathy Hochul hat an Heiligabend das Gesetz für eine „verantwortungsvolle Entwicklung von Rechenzentren“ unterzeichnet. Anlagen ab 20 Megawatt verlieren die Befreiung von der Umsatzsteuer des Bundesstaats und den Zugang zu vergünstigtem Wasserkraftstrom, bis 2040 müssen sie mindestens 70 Prozent ihrer Energie aus erneuerbaren Quellen beziehen. Ab 36 Megawatt sind zwei öffentliche Anhörungen und ein verbindlicher Vertrag mit der Gemeinde Pflicht, große Hyperscaler zahlen mindestens eine Million Dollar je Megawatt in einen Gemeindefonds. Das bestehende Moratorium für Hyperscale-Anlagen wird um sechs Monate verlängert.",
+     "how": "Ein Rechenzentrum mit 36 Megawatt Anschlussleistung braucht im Dauerbetrieb so viel Strom wie eine Kleinstadt, über das Jahr rund 315 Gigawattstunden. Die Energieagentur NYSERDA soll zusätzlich Effizienzstandards für Bau und Betrieb festlegen, etwa für Kühlung und Abwärme.",
+     "why": "In den USA wird der Netzanschluss zum Engpass für KI-Rechenzentren. New York gehört zu den ersten Bundesstaaten, die den Ausbau nicht nur fördern, sondern an klare Bedingungen knüpfen, was andere Staaten aufmerksam verfolgen dürften.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ai.info",
+       "url": "https://ai.info/news/new-york-data-center-rules-moratorium-community-funds"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI",
+      "Audio"
+     ],
+     "title": "ChatGPT erzeugt jetzt Geräusche und Musik",
+     "text": "OpenAI hat in ChatGPT und im Programmierwerkzeug Codex eine Tonerzeugung freigeschaltet. Zahlende Nutzer, ab dem günstigsten Tarif Go, können Stereo-Geräuscheffekte, Hintergrundatmosphären, Instrumentalmusik und gesprochene Sprache erzeugen und übereinanderlegen. Stimmen klonen, Songs mit Gesang oder Musik im Stil bestimmter Künstler sind ausgeschlossen, Audio als Eingabe wird nicht verarbeitet. Über die Programmierschnittstelle ist die Funktion noch nicht verfügbar.",
+     "how": "Das System arbeitet rein von Text zu Ton. Zwei Klassifikatoren prüfen zuerst die Anfrage und danach das fertige Ergebnis. Jeder Clip erhält das unhörbare SynthID-Wasserzeichen von Google DeepMind, das sich mit einem öffentlichen Werkzeug nachweisen lässt; bei sehr kurzen oder mit anderen Geräuschen gemischten Clips ist der Nachweis schwieriger.",
+     "why": "Damit wird Ton neben Text, Bild und Video zum Standardformat großer KI-Assistenten. Erste Nutzer berichten allerdings, dass Codex seither auch harmlose Kompositionsaufgaben per MIDI ablehnt.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ai.info",
+       "url": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Raumfahrt",
+      "Mond"
+     ],
+     "title": "Artemis III: Rakete bald auf dem Weg zur Rampe",
+     "text": "Im Kennedy Space Center bereitet die NASA die Zentralstufe und die beiden Feststoffbooster der SLS-Rakete für Artemis III auf den rund 6,4 Kilometer langen Transport zur Startrampe 39B vor. Dort soll ein Betankungstest neue Schnellkupplungen für flüssigen Wasserstoff und Sauerstoff prüfen und den Countdown bis 30 Sekunden vor dem Start durchspielen. An der Orion-Kapsel sind die Hitzeschutzkacheln des hinteren Mantels montiert, das Fallschirmsystem mit elf Schirmen ist komplett, zwei Laserterminals von SpaceX wurden eingebaut und getestet. Vakuum- und Akustiktests folgen Anfang 2027.",
+     "how": "Artemis III wird nach dem neuen Plan eine Demonstrationsmission im niedrigen Erdorbit, bei der Orion an Landefähren andocken soll. Statt der bisherigen Oberstufe fliegt ein Distanzstück mit. Für das Andocken an Starship wurde im November bereits die passive Kopplungseinheit geliefert und mechanisch geprüft. Die Laserterminals sollen Daten optisch statt per Funk übertragen, was höhere Datenraten erlaubt.",
+     "why": "Der Fortschritt zeigt, dass der neu geordnete Artemis-Fahrplan Gestalt annimmt. Zur Crew gehört mit Luca Parmitano auch ein ESA-Astronaut, Europa liefert zudem das Servicemodul der Orion.",
+     "single": true,
+     "sources": [
+      {
+       "label": "NASA",
+       "url": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Robotik",
+      "Humanoide"
+     ],
+     "title": "Prothesentechnik für Roboterhände",
+     "text": "Der japanische Konzern GMO Internet hat über seine Tochter GMO AI&Robotics den Exklusivvertrieb der Ability Hand des US-Herstellers PSYONIC für humanoide Roboter in Japan übernommen; seit dem 25. Dezember werden Bestellungen angenommen, ausgeliefert wird ab Januar 2027. Die fünffingrige Hand stammt aus der Prothetik und hat 30 Tastsensoren, sechs pro Finger. Laut Datenblatt greift sie mit bis zu 78 Newton, wiegt 440 bis 470 Gramm und ist nach IP64 gegen Staub und Spritzwasser geschützt.",
+     "how": "Die Sensoren an den Fingerkuppen messen den Kontaktdruck, sodass die Steuerung die Griffkraft an weiche oder zerbrechliche Gegenstände anpassen kann. Der Daumen lässt sich beugen, strecken und drehen, die übrigen Finger sind einzeln austauschbar. Programmiert wird über Python, C++ und das Roboter-Framework ROS 2, Bewegungen lassen sich vorab in Nvidias Simulationsumgebung Isaac testen.",
+     "why": "Die Hand ist bei Humanoiden oft das schwächste Glied: Sie muss feinfühlig, robust und reparierbar sein. Austauschbare Finger und Prothesen-Erfahrung sind ein Ansatz, der auch für Greifer in Industrie und Landwirtschaft interessant ist.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ai.info",
+       "url": "https://ai.info/news/gmo-psyonic-ability-hand-japan-distribution"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Chips",
+      "Rechenzentren"
+     ],
+     "title": "Analoge KI-Chips sollen 2027 Strom sparen",
+     "text": "Der Chiphersteller Mythic AI will 2027 einen Beschleuniger namens Vanguard für die Rechenlast großer Sprachmodelle auf den Markt bringen, berichtet IEEE Spectrum. Anders als die meisten KI-Chips rechnet er analog. Konkrete Leistungsdaten nennt der Bericht in der verfügbaren Fassung nicht.",
+     "how": "In herkömmlichen Chips wandern die Gewichte eines neuronalen Netzes ständig zwischen Speicher und Recheneinheit hin und her, und gerade dieser Datentransport frisst einen Großteil der Energie. Beim analogen Rechnen im Speicher sind die Gewichte als Leitfähigkeiten in den Speicherzellen abgelegt. Legt man Spannungen an, addieren sich die Ströme nach dem Ohmschen und dem Kirchhoffschen Gesetz direkt zu dem Ergebnis einer Matrixmultiplikation, ohne dass Daten bewegt werden. Der Preis dafür ist eine begrenzte Genauigkeit, weil Rauschen und Temperatur die analogen Werte verfälschen.",
+     "why": "Wenn der Stromanschluss zum Engpass für KI wird, zählt nicht mehr nur die Rechenleistung, sondern die Leistung pro Watt. Analoge Chips galten lange als Nischentechnik, ein Einsatz für große Sprachmodelle wäre ein echter Test.",
+     "single": true,
+     "sources": [
+      {
+       "label": "IEEE Spectrum",
+       "url": "https://spectrum.ieee.org/analog-ai-chips"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Luftfahrt",
+      "Flughäfen"
+     ],
+     "title": "Luftfahrt kurz notiert",
+     "text": "Über die Feiertage gab es mehrere Meldungen zu Flughäfen und Airlines, vor allem außerhalb Europas.",
+     "points": [
+      "Libyen hat am 24. Dezember den Flughafen Tripolis International wiedereröffnet, der seit den Kämpfen 2014 geschlossen war; das neue Terminal ist für 6 Millionen Passagiere im Jahr ausgelegt.",
+      "Im Norden des Libanon hat der René-Mouawad-Flughafen nach rund 36 Jahren den Linienbetrieb wieder aufgenommen, der Erstflug ging nach Kairo.",
+      "Vietnams neuer Großflughafen Long Thanh für 16 Milliarden Dollar sollte eigentlich am 24. Dezember öffnen; der Betreiber schlägt nun Oktober 2027 vor.",
+      "Air India will die internationalen Verbindungen ab Mumbai bis April 2027 von 21 auf 43 verdoppeln, auch um die Umwege durch die Sperrung des pakistanischen Luftraums auszugleichen."
+     ],
+     "note": "Sammelbericht",
+     "sources": [
+      {
+       "label": "eTurboNews",
+       "url": "https://eturbonews.com/global-aviation-news-december-20-26-2026/"
+      },
+      {
+       "label": "Reuters (Tripolis)",
+       "url": "https://www.reuters.com/world/africa/libyan-authorities-reopen-tripoli-international-airport-after-12-years-closure-2026-12-24/"
+      },
+      {
+       "label": "ch-aviation (Long Thanh)",
+       "url": "https://www.ch-aviation.com/news/175297-viet-nam-proposes-delaying-long-thanh-opening-to-4q27"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI",
+      "Regulierung"
+     ],
+     "title": "KI kurz notiert",
+     "text": "Zum Jahresende arbeiten mehrere Staaten an eigenen KI-Gesetzen, dazu kamen Sicherheitswarnungen.",
+     "points": [
+      "China: Der Ständige Ausschuss des Volkskongresses berät vom 28. bis 31. Dezember erstmals über einen Entwurf für ein eigenes KI-Gesetz; Inhalte wurden noch nicht veröffentlicht.",
+      "Indien hat eine öffentliche Konsultation gestartet, ob es ein KI-Gesetz braucht, etwa zur Haftung, wenn KI-Agenten Zahlungen auslösen oder ihre Befugnisse überschreiten.",
+      "Die Ukraine plant einen Pilotversuch, bei dem KI Urteile in Routine-Verkehrssachen vorformuliert; Richter müssen jeden Entwurf unterschreiben, ändern oder verwerfen.",
+      "Der Druckverwaltungsanbieter PaperCut warnt vor Angriffen auf aus dem Internet erreichbare Server und kündigt Sicherheitsupdates für den 29. Dezember an.",
+      "Sicherheitsforscher von Google haben laut Medienberichten eine Hintertür in Anacron-Paketen von Debian gefunden, die auch Ubuntu 26.10 und Kali betrifft; Linux-Nutzer sollten Updates einspielen."
+     ],
+     "note": "Teils Medienberichte",
+     "sources": [
+      {
+       "label": "CGTN",
+       "url": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html"
+      },
+      {
+       "label": "ai.info (Indien)",
+       "url": "https://ai.info/news/india-ai-law-consultation-agent-liability"
+      },
+      {
+       "label": "ai.info (PaperCut)",
+       "url": "https://ai.info/news/papercut-ai-generated-attacks-security-update"
+      },
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {
+      "label": "Rechenzentren",
+      "text": "In Alabama, Georgia, Ohio und Texas peitschen abgewählte Amtsträger noch schnell Genehmigungen und Steuernachlässe für Rechenzentren durch, darunter eine 1.500-Megawatt-Anlage in Alabama mit 2,7 Milliarden Dollar Steuervorteil.",
+      "sources": [
+       {
+        "label": "The Intercept",
+        "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks"
+       }
+      ]
+     },
+     {
+      "label": "Wasserstoff & Energie",
+      "text": "Plug Power liefert 15 Megawatt PEM-Elektrolyseure für die erste Stufe des Wasserstoffprojekts Trafford bei Manchester, das auf 200 Megawatt wachsen soll; erster Abnehmer ist ein Ziegelwerk mit wasserstoffbefeuertem Brennofen.",
+      "sources": [
+       {
+        "label": "Plug Power",
+        "url": "https://www.globenewswire.com/news-release/2026/12/22/3425840/9619/en/plug-power-secures-15-mw-electrolyzer-agreement-for-first-phase-of-carlton-power-s-200-mw-trafford-green-hydrogen-project.html"
+       }
+      ]
+     },
+     {
+      "label": "Luft- & Raumfahrt",
+      "text": "Für den unbemannten Starliner-1-Flug zur ISS stapelt ULA in Cape Canaveral bereits die Atlas-V-Rakete; der Start ist frühestens für Januar 2027 geplant, es wäre der erste Starliner-Flug seit dem Pannenflug 2024.",
+      "sources": [
+       {
+        "label": "AIAA",
+        "url": "https://aiaa.org/2026/12/16/nasa-boeing-prepare-for-starliners-uncrewed-return-to-flight/"
+       }
+      ]
+     },
+     {
+      "label": "Robotik & Industrie",
+      "text": "Trumpf hat am High Tech Campus Eindhoven einen festen Standort eröffnet, direkt neben dem Partner ASML; rund 2.500 Trumpf-Beschäftigte arbeiten weltweit an Halbleitertechnik.",
+      "sources": [
+       {
+        "label": "Trumpf",
+        "url": "https://www.trumpf.com/en_US/newsroom/global-press-releases/press-release-detail-page/release/trumpf-strengthens-position-in-semiconductor-industry-with-new-location-at-high-tech-campus-eindhoven-10551/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": [
+      "Autonomie",
+      "Asien"
+     ],
+     "title": "Südkorea will 6.000 KI-Landmaschinen bis 2031",
+     "text": "Das südkoreanische Agrarministerium hat am 23. Dezember seinen zehnten Mechanisierungsplan für 2027 bis 2031 vorgestellt. Bis 2031 sollen 6.000 KI-gestützte Landmaschinen im Einsatz sein, der Staat zahlt 70 Prozent des Kaufpreises; los geht es 2027 mit 120 Maschinen. Gemeinschaftliche Maschinenzentren sollen von 10 auf 100 Standorte wachsen. Der Anteil mechanisierter Pflanzung im Ackerbau soll von 24 auf 35 Prozent, bei der Ernte von 47 auf 62 Prozent steigen, die Exporte von Landtechnik von 1,37 auf 1,83 Milliarden Dollar.",
+     "how": "Unter KI-Landmaschinen versteht der Plan Traktoren, Pflanz- und Erntemaschinen, die mit Kameras und Satellitennavigation teilautonom oder autonom fahren und etwa Reihen, Hindernisse oder den Reifegrad erkennen. Gemeinschaftszentren verleihen die teure Technik an kleine Betriebe, für die sich eine eigene Maschine nicht rechnet.",
+     "why": "Südkorea kämpft mit einer stark alternden Landbevölkerung, Autonomie soll fehlende Arbeitskräfte ersetzen. Das Programm schafft einen staatlich geförderten Markt, auf dem heimische Hersteller wie Daedong, LS oder TYM gegen Kubota, Deere und Co. antreten. Auch die Zahl tödlicher Unfälle mit Landmaschinen soll von 171 auf 120 sinken.",
+     "note": "Bericht nach koreanischen Medien",
+     "single": true,
+     "sources": [
+      {
+       "label": "WINS Solutions",
+       "url": "https://winssolutions.org/south-korea-ai-farm-machinery-2031-plan"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Markt",
+      "Gebrauchtmaschinen"
+     ],
+     "title": "USA: Neumaschinen schwach, Gebrauchte auf Rekordpreis",
+     "text": "Kurz vor Weihnachten haben in den USA gebrauchte John-Deere-Traktoren Rekordpreise erzielt: Ein 8430 von 2008 mit 4.352 Stunden ging in Iowa für 207.000 Dollar weg, so viel wie noch nie für diesen Typ mit mehr als 2.000 Stunden; ein 9330 von 2010 mit 1.023 Stunden brachte in Ohio 205.000 Dollar. Gleichzeitig bleibt das Neugeschäft schwach: Laut Herstellerverband AEM lag der US-Traktorabsatz im November auf Vorjahresniveau, bei Allradtraktoren minus 17 Prozent, und in elf Monaten wurden weniger als 3.000 Mähdrescher verkauft, 9 Prozent weniger. In Kanada brach der Absatz großer Allradtraktoren um mehr als 60 Prozent ein.",
+     "why": "Die hohen Gebrauchtpreise erklärt die Auktionskolumne von AgWeb mit den stark gestiegenen Neupreisen: Wer nicht neu kaufen will oder kann, bietet für gut erhaltene ältere Maschinen. Für Hersteller ist das zweischneidig, denn es stützt Restwerte und Inzahlungnahmen, bremst aber den Neuabsatz.",
+     "sources": [
+      {
+       "label": "AgWeb",
+       "url": "https://www.agweb.com/news/machinery/petes-pick-week/petes-pick-week-duo-record-breaking-tractor-sales-just-christmas"
+      },
+      {
+       "label": "RFD-TV",
+       "url": "https://www.rfdtv.com/u-s-and-canadian-farm-equipment-sales-remain-under-pressure"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Agrarpolitik",
+      "USA"
+     ],
+     "title": "US-Agrarministerin zieht Bilanz und nennt Ziele für 2027",
+     "text": "US-Agrarministerin Brooke Rollins hat in einer Jahresbilanz vier Schwerpunkte für 2027 genannt: niedrigere Betriebsmittelkosten, weitere Handelsabkommen, größere Inlandsmärkte einschließlich ganzjährig erlaubtem E15-Kraftstoff sowie die Gesundheitsinitiative MAHA. Das Defizit im Agrarhandel sei von 50 auf rund 24 Milliarden Dollar gesunken, unter anderem dank eines Ethanol-Abkommens mit Mexiko über 1,5 Milliarden Dollar. Beim Neuwelt-Schraubenwurm gebe es landesweit gut 200 aktive Fälle. Die Ausgleichszahlungen der Programme ARC und PLC erreichten im Oktober fast 13 Milliarden Dollar.",
+     "why": "Höhere staatliche Zahlungen und der neue Farm Bill stützen die Liquidität der US-Betriebe, was mittelfristig auch die Investitionen in Landtechnik wieder anschieben kann. Ein Diesel-Hilfsprogramm federt zudem die hohen Kraftstoffpreise bei der Feldarbeit ab.",
+     "note": "Zusammenfassung einer Sendung",
+     "single": true,
+     "sources": [
+      {
+       "label": "Farm Progress",
+       "url": "https://www.farmprogress.com/week-agribusiness/this-week-in-agribusiness-december-26-2026"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Klima",
+      "Österreich"
+     ],
+     "title": "Österreich: Hitzerekord und Dürre prägen das Agrarjahr",
+     "text": "Der Wetterdienst GeoSphere Austria bilanziert 2026 als zweitwärmstes Jahr seit Beginn der 260-jährigen Messreihe. Am 5. August wurden in Bad Deutsch-Altenburg 41,2 Grad gemessen, so viel wie nie zuvor in Österreich. Unterhalb von 500 Metern zählte man 47 Hitzetage, ebenfalls ein Rekord. Laut der Auswertung fiel rund ein Viertel weniger Niederschlag als im Mittel, im April sogar gut zwei Drittel weniger, und Flüsse erreichten zeitweise historische Tiefstände.",
+     "why": "Trockene Frühjahre treffen vor allem Getreide und Grünland in der Phase des stärksten Wachstums. Für die Landtechnik bedeutet das mehr Nachfrage nach wassersparender Bodenbearbeitung, Direktsaat und Bewässerungstechnik, aber auch schwankende Ernten und damit schwankende Investitionsbudgets.",
+     "single": true,
+     "sources": [
+      {
+       "label": "proplanta",
+       "url": "https://proplanta.de/agrar-nachrichten/umwelt/oesterreich-wetterrueckblick-2026-rekordsommer-mit-staerkster-duerre-seit-1843_article1798256558.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Tierhaltung",
+      "Preise"
+     ],
+     "title": "Schlachtrinder: Preise bis Januar eingefroren",
+     "text": "Die Vereinigung der Erzeugergemeinschaften für Vieh und Fleisch (VEZG) hat ihre Preisempfehlungen über den Jahreswechsel bis zum 3. Januar 2027 unverändert gelassen. Jungbullen der Klasse R3 bleiben bei 6,35 Euro je Kilogramm Schlachtgewicht, in Haltungsform 3 bei 6,75 Euro. In Bayern lagen R3-Jungbullen in der Woche bis 20. Dezember bei 6,68 Euro, Kühe bei 4,80 Euro. Ab 1. Januar wird zudem die Videoüberwachung in Schlachthöfen Pflicht, mit einem Jahr Übergangsfrist.",
+     "why": "Stabile, historisch hohe Rinderpreise verbessern die Lage der Mastbetriebe und Futterbaubetriebe, die zu den wichtigsten Kunden für Mähwerke, Pressen, Ladewagen und Feldhäcksler gehören.",
+     "sources": [
+      {
+       "label": "agrarwelt",
+       "url": "https://www.agrarwelt.com/aktuelle-rinderpreise-schlachtpreise-bleiben-bis-januar-stabil/"
+      },
+      {
+       "label": "Bundesregierung",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {
+      "label": "CLAAS",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "John Deere",
+      "text": "Gebrauchte Großtraktoren 8430 und 9330 erzielen in den USA Rekordpreise (siehe oben); in einer Sammlerauktion in Illinois brachte ein 6030 von 1973 57.000 Dollar.",
+      "sources": [
+       {
+        "label": "AgWeb",
+        "url": "https://www.agweb.com/news/machinery/petes-pick-week/petes-pick-week-duo-record-breaking-tractor-sales-just-christmas"
+       }
+      ]
+     },
+     {
+      "label": "CNH · Case IH · New Holland · STEYR",
+      "text": "Ein Case-Kompaktlader TV450B in Sonderlackierung, das erste von 25 limitierten Exemplaren mit 14 Betriebsstunden, wurde für 118.800 Dollar zugunsten einer Stiftung versteigert.",
+      "sources": [
+       {
+        "label": "AgWeb",
+        "url": "https://www.agweb.com/news/machinery/petes-pick-week/petes-pick-week-duo-record-breaking-tractor-sales-just-christmas"
+       }
+      ]
+     },
+     {
+      "label": "AGCO · Fendt · Massey Ferguson · Valtra",
+      "text": "Ein Landwirt in Illinois berichtet über die Nachrüst-Autonomie OutRun von PTx Trimble: Zwei NAV-900-Empfänger lenken den vorhandenen Traktor, seit Dezember ist auch Bodenbearbeitung bei Nacht möglich. AGCO will bis 2030 Autonomie über den gesamten Anbauzyklus anbieten.",
+      "sources": [
+       {
+        "label": "KFVS12",
+        "url": "https://kfvs12.com/2026/12/24/ai-technology-is-reshaping-farming-addresses-labor-shortage"
+       }
+      ]
+     },
+     {
+      "label": "Kubota",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Krone",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     }
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": [
+      "Börse",
+      "USA"
+     ],
+     "title": "Wall Street: Drei volle Tage und Silvester",
+     "text": "Nach Weihnachten und Wochenende öffnen die US-Börsen am Montag, 28. Dezember, wieder zum regulären Handel; anders als die Anleihemärkte handeln die Aktienbörsen auch an Silvester den ganzen Tag. Zuletzt hatte der S&P 500 am verkürzten Heiligabend-Handel 0,7 Prozent auf 7.430,93 Punkte zugelegt, in der kurzen Woche 1,8 Prozent. Der Dow Jones schloss bei 50.539,15 Punkten, der Nasdaq Composite bei 25.187,15. Am Mittwoch um 20 Uhr MEZ erscheint das Protokoll der Fed-Sitzung, bei der der Leitzins auf 4 bis 4,25 Prozent angehoben wurde.",
+     "why": "In der dünn gehandelten Woche zwischen den Jahren können schon kleine Aufträge die Kurse stark bewegen. Das Fed-Protokoll dürfte zeigen, wie viele weitere Zinserhöhungen die Notenbanker 2027 für nötig halten.",
+     "sources": [
+      {
+       "label": "MarketReview",
+       "url": "https://www.marketreview.com/news/us-markets-christmas-2026/"
+      },
+      {
+       "label": "Nacionale",
+       "url": "https://www.nacionale.com/en/articles/is-stock-market-open-today-saturday-december-26-2026-new-years-eve-hours"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "DAX",
+      "Börse"
+     ],
+     "title": "DAX: Zweieinhalb Tage für den Jahresendspurt",
+     "text": "Xetra öffnet am Montag wieder, die letzte Handelswoche des Jahres dauert aber nur zweieinhalb Tage: Am Mittwoch, 30. Dezember, endet der Handel bereits um 14 Uhr. Laut dpa-AFX nimmt der DAX die Marke von 27.000 Punkten ins Visier; das Rekordhoch von Mitte November liegt knapp darüber. Nach einem Rückschlag Anfang Dezember hatte der Index binnen weniger Sitzungen rund 1.500 Punkte aufgeholt und zuletzt bei 26.305,62 Punkten geschlossen. Für 2027 nennen Analysten Inflation und Zinsen, den Ertrag der KI-Investitionen sowie die Wahlen in Frankreich und Italien als zentrale Themen.",
+     "why": "Viele große Investoren haben ihre Bücher bereits geschlossen, deshalb sind Ausschläge in beide Richtungen möglich. Ein Jahresschluss nahe dem Rekord würde ein starkes Börsenjahr abrunden.",
+     "single": true,
+     "sources": [
+      {
+       "label": "dpa-AFX via finanznachrichten.de",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70459833-wochenausblick-dax-koennte-im-ruhigen-handel-richtung-rekordhoch-laufen-016.htm"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Krypto",
+      "Bitcoin"
+     ],
+     "title": "Bitcoin: Erholung verpufft, Dezember tief im Minus",
+     "text": "Bitcoin ist am Samstag um knapp 1 Prozent auf rund 49.360 Dollar gefallen, nachdem er über die Feiertage kurzzeitig über 50.000 Dollar gestiegen war. Im Dezember steht damit ein Minus von rund 17 Prozent. An Heiligabend flossen den US-Spot-ETFs zwar rund 282 Millionen Dollar netto zu, aufs Jahr gesehen verzeichnen sie aber erstmals Abflüsse. Ether notierte bei rund 1.576 Dollar.",
+     "why": "Steigende Leitzinsen und Sorgen über künftige Quantencomputer, die heutige Signaturverfahren brechen könnten, belasten die Kryptowährung. Seit dem Rekordhoch vom Oktober 2025 hat Bitcoin mehr als 60 Prozent verloren.",
+     "sources": [
+      {
+       "label": "The Motley Fool",
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/"
+      },
+      {
+       "label": "The Company Chronicle",
+       "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-26-2026"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Maschinenbau",
+      "Halbleiter"
+     ],
+     "title": "Trumpf rückt näher an ASML",
+     "text": "Der Ditzinger Maschinenbauer Trumpf hat am High Tech Campus Eindhoven einen festen Standort eröffnet und ist damit dauerhaft in der Brainport-Region vertreten, dem Halbleiterzentrum der Niederlande. Trumpf ist seit 2005 Technologiepartner von ASML bei der EUV-Lithografie. Nach eigenen Angaben arbeiten weltweit mehr als 2.500 Beschäftigte an Halbleiterlösungen, und Trumpf-Technik steckt in rund 80 Prozent der wichtigsten Fertigungsschritte von Mikrochips.",
+     "how": "Für die EUV-Lithografie liefert Trumpf leistungsstarke CO₂-Laser, die winzige Zinntröpfchen beschießen und so ein Plasma erzeugen, das Licht mit 13,5 Nanometer Wellenlänge abstrahlt. Daneben baut das Unternehmen Hochfrequenzgeneratoren für das Plasmaätzen und Ultrakurzpulslaser, die feinste Kühlstrukturen für KI-Chips und Durchkontaktierungen in Glas erzeugen.",
+     "why": "Während das klassische Blechbearbeitungsgeschäft unter der schwachen Industriekonjunktur leidet, wächst die Halbleitersparte mit dem KI-Boom. Die Nähe zum wichtigsten Kunden ist für Trumpf strategisch.",
+     "note": "Unternehmensangabe",
+     "single": true,
+     "sources": [
+      {
+       "label": "Trumpf",
+       "url": "https://www.trumpf.com/en_US/newsroom/global-press-releases/press-release-detail-page/release/trumpf-strengthens-position-in-semiconductor-industry-with-new-location-at-high-tech-campus-eindhoven-10551/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": [
+      "Ukraine",
+      "Russland"
+     ],
+     "title": "Raketen auf Kiew kurz nach Ende der Waffenruhe",
+     "text": "Rund eine Stunde nach dem Ende der 48-stündigen Weihnachtswaffenruhe am Freitagabend hat Russland Kiew mit ballistischen Raketen und Drohnen angegriffen. Ein Mensch kam ums Leben, 13 wurden ins Krankenhaus gebracht; ein fünfstöckiges Wohnhaus wurde beschädigt. Bürgermeister Vitali Klitschko zufolge fiel auf dem linken Dnipro-Ufer und in Teilen des rechten die Wasserversorgung aus, Russland erklärte, ein Heizkraftwerk getroffen zu haben. Auch in Saporischschja und Slowjansk gab es Tote.",
+     "why": "Russland lehnte eine Verlängerung der Feuerpause ab, beide Seiten werfen sich tausende Verstöße vor. Die nächsten Feiertagspausen sind vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar geplant, Gespräche zu dritt mit den USA soll es erst nach Neujahr wieder geben.",
+     "sources": [
+      {
+       "label": "AP via PBS",
+       "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1"
+      },
+      {
+       "label": "Kyiv Independent",
+       "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+      },
+      {
+       "label": "CBS News",
+       "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Finnland",
+      "Sicherheit"
+     ],
+     "title": "Finnland schießt erstmals seit 1944 ein Flugobjekt ab",
+     "text": "Finnische Kampfjets haben am 23. Dezember über Zentralfinnland, rund 20 Kilometer nordöstlich von Pihtipudas, ein Flugobjekt abgeschossen, das um 11:18 Uhr aus Russland eingeflogen war. Es ist der erste scharfe Abschuss im finnischen Luftraum seit dem Lapplandkrieg 1944. Zunächst war unklar, ob es sich um eine Drohne oder einen Marschflugkörper handelte; inzwischen gehen die Behörden laut Al Jazeera davon aus, dass es höchstwahrscheinlich ein bewaffneter russischer Marschflugkörper war. Helsinki bestellte den russischen Botschafter ein.",
+     "why": "Finnland teilt mit Russland eine 1.340 Kilometer lange Grenze und ist seit 2023 NATO-Mitglied. Der Vorfall dürfte die Debatte in der Allianz verstärken, wie entschlossen Mitgliedstaaten eindringende Flugkörper abwehren sollen.",
+     "sources": [
+      {
+       "label": "Euromaidan Press",
+       "url": "https://euromaidanpress.com/2026/12/23/finlands-air-force-just-shot-down-an-intruder-over-its-own-soil-for-the-first-time-since-1944-a-likely-drone-or-missile-this-time/"
+      },
+      {
+       "label": "EU Perspectives",
+       "url": "https://euperspectives.eu/2026/12/finland-air-force-halts-first-russian-air-attacks-in-82-years/"
+      },
+      {
+       "label": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Außerdem"
+     ],
+     "title": "Außerdem",
+     "text": "Weitere Meldungen vom Wochenende, nach Agenturberichten.",
+     "points": [
+      "Tschad: Bei einem Angriff von Boko Haram auf eine Militärpatrouille in der Region des Tschadsees wurden 56 Soldaten getötet, die Armee spricht von mehr als 200 getöteten Angreifern.",
+      "Sudan wirft Äthiopien vor, Angriffe der RSF-Miliz über die Grenze zu unterstützen, und spricht von einer Kriegserklärung; Addis Abeba weist das zurück.",
+      "Papst Leo XIV. rief in seiner Weihnachtsbotschaft zu Frieden in der Ukraine, in Gaza und im Sudan auf."
+     ],
+     "note": "Agenturberichte",
+     "sources": [
+      {
+       "label": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+      },
+      {
+       "label": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": [
+      "Bahn",
+      "Infrastruktur"
+     ],
+     "title": "Bahn: Neuer Fünfjahresvertrag gilt ab Januar",
+     "text": "Ab 1. Januar gilt die neue Leistungsvereinbarung zwischen Bund und der Bahn-Infrastrukturtochter InfraGO. Bis 2031 sollen rund 83 Milliarden Euro vom Bund und mindestens 15 Milliarden Euro von der Deutschen Bahn in Sanierung und Modernisierung des Netzes fließen. Geplant sind 13 weitere Generalsanierungen von Korridoren, die Modernisierung von 500 Bahnhöfen und rund 10 Milliarden Euro für die Digitalisierung, darunter mindestens 1.000 Kilometer mit dem Zugsicherungssystem ETCS. Verkehrsminister Steffen Bilger spricht von einem „Epochenwechsel“.",
+     "how": "Neu ist die Steuerung über Kennzahlen: Rund 40 Leistungs-, 20 Berichts- und 11 Finanzkennzahlen sollen messen, ob das Geld wirkt, etwa an der Zahl der Langsamfahrstellen oder Störungen. Bis 2031 sollen mehr als 7.200 Weichen, etwa 7.500 Kilometer Gleis und 2.000 Kilometer Oberleitung erneuert werden. Verfehlt die InfraGO die Ziele, können laut dpa auch Managementboni gekürzt werden.",
+     "why": "Bis Oktober war nur gut jeder zweite Fernzug pünktlich, bis 2029 sollen es 70 Prozent sein. Für Industrie und Logistik ist ein verlässliches Schienennetz eine Standortfrage.",
+     "sources": [
+      {
+       "label": "dts via finanznachrichten.de",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70422715-bund-und-bahn-unterzeichnen-investitionspaket-003.htm"
+      },
+      {
+       "label": "news.de (dpa)",
+       "url": "https://www.news.de/wirtschaft/860197759/fuer-trendwende-wie-der-bund-die-bahn-staerker-steuern-will-bahn-news-der-dpa-aktuell-zu-verkehr-und-bundesregierung/1/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rente",
+      "Gesetze"
+     ],
+     "title": "Neu ab Januar: Rente, Betriebsrente, Netzentgelte",
+     "text": "Neben Mindestlohn und Stromsteuer ändert sich zum Jahreswechsel einiges bei der Altersvorsorge. Für den Jahrgang 1962 liegt die Regelaltersgrenze bei 66 Jahren und 8 Monaten, die abschlagsfreie Rente für besonders langjährig Versicherte gibt es ab 65 statt 63. Die Beitragsbemessungsgrenze der Krankenversicherung steigt von 5.812,50 auf 6.375 Euro im Monat. Der steuerfreie Arbeitgeberzuschuss zur Betriebsrente steigt von 288 auf 360 Euro im Jahr, die neue Frühstartrente zahlt für die Jahrgänge 2020 und 2021 monatlich 10 Euro. Der Bund bezuschusst die Stromnetzentgelte 2027 mit gut 5,5 Milliarden Euro.",
+     "why": "Höhere Beitragsbemessungsgrenzen bedeuten für Gutverdiener höhere Sozialabgaben. Der Netzentgeltzuschuss dämpft dagegen die Stromkosten, auch für Betriebe mit hohem Verbrauch.",
+     "note": "teils vorbehaltlich Verkündung im Bundesgesetzblatt",
+     "single": true,
+     "sources": [
+      {
+       "label": "Bundesregierung",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": [
+   "Strömungslehre",
+   "Hydraulik",
+   "Raumfahrt"
+  ],
+  "title": "Der Druckverlust: Wogegen jede Pumpe ankämpft",
+  "lede": "Ob Ammoniak im Kühlkreis der ISS, Öl in der Hydraulik eines Traktors oder Wasser in der Heizung: Eine Flüssigkeit fließt nur, wenn eine Pumpe ständig Druck nachliefert. Denn auf dem Weg durch Rohre, Schläuche, Bögen und Ventile verliert sie Energie an die Reibung. Wie groß dieser Druckverlust ist, hängt erstaunlich stark vom Durchmesser ab, und an einem kalten Morgen auch von der Temperatur.",
+  "numbers": [
+   {
+    "value": "≈ 6,3 bar",
+    "label": "Druckverlust in 10 m Hydraulikschlauch mit 12,7 mm Innendurchmesser bei 60 l/min und warmem Öl (ISO VG 46, 40 °C)"
+   },
+   {
+    "value": "≈ 63 bar",
+    "label": "dasselbe mit zehnmal zäherem, kaltem Öl, das sind rund 6,3 kW verheizte Leistung"
+   },
+   {
+    "value": "16-fach",
+    "label": "höherer Druckverlust bei laminarer Strömung, wenn man den Leitungsdurchmesser halbiert"
+   },
+   {
+    "value": "≈ 2,5 bar",
+    "label": "bleiben bei warmem Öl übrig, wenn man den Schlauch nur von 12,7 auf 15,9 mm vergrößert"
+   }
+  ],
+  "parts": [
+   {
+    "heading": "Reibung kostet Druck",
+    "text": "Wenn eine Flüssigkeit durch ein Rohr strömt, haftet sie an der Wand fest, die Geschwindigkeit ist dort null. Zur Rohrmitte hin wird sie schneller. Zwischen den unterschiedlich schnellen Schichten wirkt die innere Reibung der Flüssigkeit, die Viskosität. Diese Reibung bremst die Strömung ständig ab und verwandelt Bewegungsenergie in Wärme. Damit die Flüssigkeit trotzdem mit gleicher Geschwindigkeit weiterfließt, muss der Druck am Anfang der Leitung höher sein als am Ende. Die Differenz nennt man Druckverlust. Es ist die Energie, mit der die Pumpe die Reibung bezahlt."
+   },
+   {
+    "heading": "Die Formel von Darcy und Weisbach",
+    "text": "Schon im 19. Jahrhundert fanden der Franzose Henry Darcy und der Sachse Julius Weisbach eine Beziehung, die bis heute jedes Ingenieurbüro nutzt. Der Druckverlust wächst proportional mit der Leitungslänge, umgekehrt proportional mit dem Durchmesser und mit dem sogenannten Staudruck, also der halben Dichte mal Geschwindigkeit zum Quadrat. Dazu kommt ein Faktor, die Rohrreibungszahl Lambda. Sie fasst zusammen, wie zäh die Flüssigkeit ist, wie schnell sie fließt und wie rau die Wand ist. Für Bögen, T-Stücke, Kupplungen und Ventile rechnet man mit eigenen Verlustbeiwerten, die zum geraden Rohr hinzukommen."
+   },
+   {
+    "heading": "Laminar oder turbulent",
+    "text": "Wie groß Lambda ist, hängt davon ab, ob die Strömung geordnet in Schichten gleitet oder in Wirbel zerfällt. Bei geordneter, laminarer Strömung lässt sich alles exakt ausrechnen: Lambda ist dann einfach 64 geteilt durch die Reynolds-Zahl. Setzt man das ein, ergibt sich das Gesetz von Hagen und Poiseuille. Der Druckverlust wächst dann linear mit Zähigkeit, Volumenstrom und Länge, aber mit der vierten Potenz des Durchmessers im Nenner. Halbiert man den Durchmesser, steigt der Verlust bei gleicher Fördermenge auf das Sechzehnfache. Bei turbulenter Strömung wächst der Verlust etwa mit der 1,75-ten Potenz der Geschwindigkeit, und die Wandrauigkeit spielt eine Rolle."
+   },
+   {
+    "heading": "Ein Rechenbeispiel aus der Hydraulik",
+    "text": "Ein Traktor schickt 60 Liter Öl pro Minute durch einen 10 Meter langen Schlauch mit 12,7 Millimeter Innendurchmesser, also einem halben Zoll. Das Öl strömt dabei mit knapp 8 Metern pro Sekunde. Warmes Hydrauliköl der Klasse ISO VG 46 hat bei 40 Grad eine kinematische Viskosität von 46 Quadratmillimetern pro Sekunde; die Reynolds-Zahl liegt dann bei etwa 2.200, die Strömung ist gerade noch laminar. Der Druckverlust beträgt rund 6,3 bar, die Pumpe muss dafür etwa 630 Watt aufbringen, die als Wärme im Öl landen. Ist das Öl an einem Frostmorgen zehnmal so zäh, steigt der Verlust auf rund 63 bar und die verheizte Leistung auf über 6 Kilowatt. Nimmt man stattdessen einen Schlauch mit 15,9 Millimetern, sinkt der Verlust bei warmem Öl auf etwa 2,5 bar."
+   },
+   {
+    "heading": "Kühlkreise im All",
+    "text": "Auf der ISS gilt dieselbe Physik, nur mit Ammoniak statt Öl. Die Pumpenmodule der beiden externen Kühlkreise wälzen das Kältemittel durch Wärmetauscher und lange Leitungen bis zu den großen Radiatoren. Jeder Meter, jeder Bogen und jede Schnellkupplung kostet Druck, den die Pumpe ausgleichen muss. Ammoniak hat eine sehr niedrige Viskosität und eine hohe Wärmekapazität, transportiert also viel Wärme bei geringem Reibungsverlust. Fällt eine Pumpe aus, steht die Strömung in diesem Kreis still, und mit ihr der Wärmetransport. Genau das ist am Montag vor knapp einer Woche passiert, weshalb die Astronauten heute das Modul tauschen."
+   },
+   {
+    "heading": "Warum man nicht beliebig dicke Leitungen nimmt",
+    "text": "Wenn größere Durchmesser so viel Druck sparen, warum baut man nicht einfach dicke Rohre ein? Weil sie mehr Gewicht, mehr Platz, mehr Material und mehr Füllmenge bedeuten. Ingenieure suchen deshalb einen Kompromiss. Als Faustregel gelten in Hydrauliksystemen Strömungsgeschwindigkeiten von etwa 0,5 bis 1,5 Meter pro Sekunde in Saugleitungen, 2 bis 4 in Rücklaufleitungen und 3 bis 6 Meter pro Sekunde in Druckleitungen. Wer darüber liegt, bezahlt mit Wärme und Kraftstoff."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Darcy-Weisbach",
+    "expr": "Δp = λ · (L / d) · ρ · v^{2} / 2",
+    "legend": "Δp Druckverlust, λ Rohrreibungszahl, L Länge, d Innendurchmesser, ρ Dichte, v mittlere Geschwindigkeit"
+   },
+   {
+    "label": "Laminare Strömung",
+    "expr": "λ = 64 / Re, Re = v · d / ν",
+    "legend": "Re Reynolds-Zahl, ν kinematische Viskosität; gilt etwa bis Re ≈ 2.300"
+   },
+   {
+    "label": "Hagen-Poiseuille",
+    "expr": "Δp = 128 · η · L · Q / (π · d^{4})",
+    "legend": "η dynamische Viskosität (η = ρ · ν), Q Volumenstrom"
+   },
+   {
+    "label": "Verlustleistung",
+    "expr": "P_{V} = Δp · Q",
+    "legend": "hydraulische Leistung, die in der Leitung in Wärme umgewandelt wird"
+   }
+  ],
+  "practice": {
+   "heading": "Auf dem Feld und in der Werkstatt",
+   "text": "Bei Traktoren und Mähdreschern wandert die Hydraulik über lange Schläuche zu Fronthubwerk, Schneidwerk oder Anbaugerät. Jede zusätzliche Kupplung und jeder enge Schlauch erhöht den Gegendruck. Das merkt man an steigender Öltemperatur, langsamen Zylindern und höherem Verbrauch. Load-Sensing-Systeme regeln die Pumpe zwar auf den tatsächlichen Bedarf, die Verluste in der Leitung können sie aber nicht wegzaubern. Deshalb empfehlen Hersteller, im Winter die Hydraulik vor schwerer Arbeit warmlaufen zu lassen, Schläuche nicht zu knicken und bei Nachrüstungen den empfohlenen Querschnitt einzuhalten. Ein etwas dickerer Schlauch kann mehr bringen als ein paar PS mehr Motor."
+  },
+  "takeaway": "Druckverlust ist Reibung, die die Pumpe bezahlt. Er wächst mit Länge, Geschwindigkeit und Zähigkeit, sinkt aber dramatisch mit dem Durchmesser: Bei laminarer Strömung bringt ein doppelt so dicker Schlauch einen sechzehnmal kleineren Verlust.",
+  "sources": [
+   {
+    "label": "Wikipedia: Darcy-Weisbach-Gleichung",
+    "url": "https://de.wikipedia.org/wiki/Darcy-Weisbach-Gleichung"
+   },
+   {
+    "label": "Wikipedia: Gesetz von Hagen-Poiseuille",
+    "url": "https://de.wikipedia.org/wiki/Gesetz_von_Hagen-Poiseuille"
+   },
+   {
+    "label": "NASA: Pumpenausfall an der ISS",
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "when": "So 27.12.",
+   "cat": "tech",
+   "text": "Zweiter Außeneinsatz an der ISS zum Pumpentausch, Beginn 13:30 Uhr MEZ, Übertragung ab 12 Uhr."
+  },
+  {
+   "when": "Mo 28.12.",
+   "cat": "markt",
+   "text": "Xetra und US-Börsen handeln wieder; in Peking beginnt die Sitzung des Volkskongress-Ausschusses mit dem KI-Gesetzentwurf (bis 31.12.)."
+  },
+  {
+   "when": "Mi 30.12.",
+   "cat": "markt",
+   "text": "Letzter Xetra-Handelstag, Handel nur bis 14 Uhr; um 20 Uhr MEZ erscheint das Protokoll der Fed-Sitzung."
+  },
+  {
+   "when": "Do 31.12.",
+   "cat": "agrar",
+   "text": "Antragsfrist im Reparatur-Vergleich mit John Deere; in der Ukraine beginnt die Neujahrswaffenruhe bis 2. Januar; Wall Street handelt den ganzen Tag."
+  },
+  {
+   "when": "Fr 1.1.",
+   "cat": "de",
+   "text": "Neue Bahn-Leistungsvereinbarung, höherer Mindestlohn, neue Rentengrenzen und Frühstartrente treten in Kraft."
+  },
+  {
+   "when": "Mi 6.1.",
+   "cat": "tech",
+   "text": "Die CES in Las Vegas öffnet bis 9. Januar; orthodoxe Weihnachtswaffenruhe in der Ukraine bis 8. Januar."
+  },
+  {
+   "when": "Mi 20.1.",
+   "cat": "agrar",
+   "text": "Landtechnikmesse Lamma in Birmingham bis 21. Januar, unter anderem mit neuen Traktoren von New Holland, Massey Ferguson und Valtra."
+  }
+ ],
+ "find": {
+  "title": "Fundstück: 41,2 Grad",
+  "text": "Österreichs neuer Hitzerekord wurde nicht in einer Großstadt gemessen, sondern im kleinen Bad Deutsch-Altenburg an der Donau, nahe der slowakischen Grenze. Gemessen wurde der Wert am 5. August, mitten in einem Sommer mit 47 Hitzetagen im Flachland.",
+  "sources": [
+   {
+    "label": "proplanta",
+    "url": "https://proplanta.de/agrar-nachrichten/umwelt/oesterreich-wetterrueckblick-2026-rekordsommer-mit-staerkster-duerre-seit-1843_article1798256558.html"
+   }
+  ]
+ }
+}
