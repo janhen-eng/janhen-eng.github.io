@@ -1,0 +1,792 @@
+{
+ "schema": 2,
+ "date": "2026-12-30",
+ "edition": "Mittwochsausgabe · Meldungen der letzten 24 Stunden",
+ "brief": [
+  {
+   "cat": "tech",
+   "text": "Die ISS kühlt wieder normal: Anil Menon und Joshua Kutryk haben bei ihrem dritten Außeneinsatz alle vier Ammoniakleitungen an die neue Pumpe angeschlossen, Kühlkreis B läuft wieder."
+  },
+  {
+   "cat": "tech",
+   "text": "Eine Vega-C hat von Kourou aus sechs italienische Radarsatelliten des IRIDE-Programms ins All gebracht, der letzte Start des Jahres vom europäischen Weltraumbahnhof."
+  },
+  {
+   "cat": "tech",
+   "text": "China ist 2026 laut Zählung eines Trackers 99-mal ins All gestartet, so oft wie nie zuvor, und verlangt seit gestern Exportlizenzen für Laufroboter samt Software."
+  },
+  {
+   "cat": "tech",
+   "text": "Forscher der Universität Tokio stellen 48 Speicherchips hochkant nebeneinander, damit Arbeitsspeicher eines Tages direkt auf dem Grafikprozessor sitzen kann."
+  },
+  {
+   "cat": "tech",
+   "text": "Die Hersteller kleiner modularer Reaktoren machen ihre Module immer größer, NuScale etwa kommt inzwischen auf 77 Megawatt pro Modul."
+  },
+  {
+   "cat": "agrar",
+   "text": "Chinas Staatskäufer haben trotz des Streits ums US-Chipgesetz über Nacht mehr als 700.000 Tonnen US-Sojabohnen gekauft."
+  },
+  {
+   "cat": "agrar",
+   "text": "In Deutschland stehen nur noch 20,4 Millionen Schweine in den Ställen, 5,1 Prozent weniger als vor einem Jahr; der Bauernverband sieht auch 2027 keine Entspannung."
+  },
+  {
+   "cat": "welt",
+   "text": "Der UN-Sicherheitsrat ist beim US-Angriff auf Kuba ohne Beschluss geblieben, Generalsekretär Guterres nannte die Angriffe einen Bruch des Völkerrechts."
+  }
+ ],
+ "markets": {
+  "asOf": "Aktien: Schluss Dienstag, 29.12.2026. Brent: Settlement 29.12. Bitcoin: Stand Mittwoch, 30.12., früher Morgen (Live-Kurs, nicht auf den Dollar genau).",
+  "quotes": [
+   {
+    "name": "DAX",
+    "value": "26.493,64",
+    "chg": 0.15,
+    "sub": "7. Gewinntag in Folge"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7.393,40",
+    "chg": -0.34,
+    "sub": "Big Tech gibt nach"
+   },
+   {
+    "name": "Nasdaq Comp.",
+    "value": "24.936,33",
+    "chg": -0.61,
+    "sub": "Chipwerte schwach"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "50.455,94",
+    "chg": -0.05,
+    "sub": "kaum verändert"
+   },
+   {
+    "name": "Brent",
+    "value": "89,37 $",
+    "chg": -0.87,
+    "sub": "unter 90 $"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "rund 47.800 $",
+    "chg": -2.5,
+    "sub": "24 Std., ungefähr"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": [
+      "Raumfahrt",
+      "ISS"
+     ],
+     "title": "ISS: Neue Kühlpumpe läuft, Kreis B ist zurück",
+     "text": "Im dritten Außeneinsatz binnen sechs Tagen haben NASA-Astronaut Anil Menon und der Kanadier Joshua Kutryk die Reparatur des ausgefallenen Kühlkreises abgeschlossen. In gut sechseinhalb Stunden schlossen sie die vier Ammoniakleitungen an das neue Pumpenmodul an, drei mit 1,5 Zoll und eine mit einem halben Zoll Durchmesser. Die Schnellkupplung M4, die schon beim ersten Ausstieg geklemmt hatte, bewegten sie nach dem Abnehmen des Griffs mit einem Inbusschlüssel, eine weitere Kupplung musste neu gesetzt werden. Gegen 18:30 Uhr MEZ lief die rund 350 Kilogramm schwere Ersatzpumpe an, die ersten Prüfungen verliefen gut; die alte Pumpe, die rund 20 Jahre gearbeitet hatte, wurde mit dem Roboterarm auf eine Ersatzteilplattform gebracht.",
+     "how": "Die ISS gibt ihre Abwärme über zwei getrennte äußere Ammoniakkreise ab. Eine Pumpe treibt flüssiges Ammoniak durch Wärmetauscher, in denen es die Wärme des inneren Wasserkreises aufnimmt, und weiter zu großen Radiatoren, die sie ins All abstrahlen. Fällt ein Kreis aus, müssen Geräte abgeschaltet werden, und es gibt keine Reserve mehr.",
+     "why": "Mit beiden Kreisen hat die Station wieder ihre Redundanz. In den nächsten Tagen werden die vor acht Tagen abgeschalteten Systeme wieder hochgefahren; es war bereits der dritte Ausfall einer Hauptpumpe in der Geschichte der Station.",
+     "sources": [
+      {
+       "label": "Spaceflight Now",
+       "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/"
+      },
+      {
+       "label": "CBS News",
+       "url": "https://www.cbsnews.com/news/spacewalkers-restore-normal-cooling-space-station-pump-replacement/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Raumfahrt",
+      "Erdbeobachtung"
+     ],
+     "title": "Vega-C bringt sechs Radarsatelliten für Italien ins All",
+     "text": "Eine Vega-C des Betreibers Avio ist am 28. Dezember um 10:44 Uhr MEZ in Kourou gestartet, es war ihr dritter und letzter Flug des Jahres und der letzte Start 2026 vom europäischen Weltraumbahnhof. An Bord waren sechs Radarsatelliten vom Typ Nimbus, gebaut von Thales Alenia Space für das italienische Erdbeobachtungsprogramm IRIDE, das die ESA im Auftrag der italienischen Raumfahrtagentur ASI betreut. Alle sechs wurden in rund 550 Kilometern Höhe bei 49 Grad Bahnneigung abgesetzt, 107 Minuten nach dem Abheben war der letzte Satellit frei. Die Nimbus-Radarflotte soll auf zwölf Satelliten wachsen.",
+     "how": "Ein Radar mit synthetischer Apertur schickt Mikrowellenpulse schräg zur Erde und zeichnet die Echos entlang der Flugbahn auf. Weil der Satellit sich bewegt, lassen sich viele Echos rechnerisch zu einer sehr langen virtuellen Antenne zusammenfügen, das ergibt scharfe Bilder. Mikrowellen durchdringen Wolken und brauchen kein Sonnenlicht.",
+     "why": "Radarsatelliten sehen Tag und Nacht und bei jedem Wetter. Wiederholte Überflüge zeigen Bodensenkungen, Hangrutschungen und Überschwemmungen im Zentimeterbereich, auch für die Landwirtschaft sind solche Daten etwa zur Bodenfeuchte interessant.",
+     "sources": [
+      {
+       "label": "CNES",
+       "url": "https://cnes.fr/en/node/3008"
+      },
+      {
+       "label": "New Space Economy",
+       "url": "https://newspaceeconomy.ca/2026/12/29/space-company-news-2026-12-29/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Raumfahrt",
+      "China"
+     ],
+     "title": "China startet so oft wie nie",
+     "text": "Chinesische Raketen sind 2026 bis zum 27. Dezember 99-mal gestartet, zählt der Tracker Flight Atlas; der bisherige Rekord lag bei 92 Starts im Jahr 2025, 2024 waren es 68. Zuletzt brachte am 27. Dezember eine Smart-Dragon-3 von einer Plattform vor Haiyang in der Provinz Shandong zwölf Satelliten für das Geely-Netz in 600 Kilometer Höhe, am Tag davor startete eine Langer Marsch 4B mit sechs Yaogan-Satelliten. Vom Meer aus ist China in Haiyang inzwischen 31-mal gestartet, alle Starts gelangen. Offizielle Jahreszahlen stehen noch aus, ob der 100. Start schon geflogen ist, war nicht zu bestätigen.",
+     "how": "Bei Seestarts steht die Rakete auf einer umgebauten Schiffsplattform. So lässt sich der Startort nahe am Äquator oder fernab bewohnter Gebiete wählen, abgeworfene Stufen fallen ins Meer statt auf Dörfer, und die Bahnneigung lässt sich flexibel ansteuern.",
+     "why": "Die hohe Startrate treibt den Aufbau chinesischer Megakonstellationen für Internet und Erdbeobachtung voran. Für Europa, das 2026 nur eine Handvoll Starts schaffte, wächst der Abstand.",
+     "sources": [
+      {
+       "label": "Global Times",
+       "url": "https://www.globaltimes.cn/page/202612/1376969.shtml"
+      },
+      {
+       "label": "APP",
+       "url": "https://www.app.com.pk/foreign-correspondent/china-approaches-100-orbital-launches-in-2026-setting-new-annual-record-tracking-data/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Halbleiter",
+      "Forschung"
+     ],
+     "title": "Speicherchips hochkant: Arbeitsspeicher direkt auf der GPU",
+     "text": "Ein Team um Atsutake Kosuge von der Universität Tokio hat auf der Fachkonferenz IEDM eine Stapeltechnik namens IntMOSAIC vorgestellt. 48 Chips stehen dabei aufrecht nebeneinander wie Bücher im Regal und sind über einen organischen Zwischenträger statt über Bohrungen durch das Silizium verbunden; gemessen wurden bis zu 6,4 Gigabit pro Sekunde je Verbindung. Mit echten Speicherchips rechnet das Team mit 84 Gigabyte und 3,1 Terabyte pro Sekunde je Stapel bei 1,1 Pikojoule pro Bit, weniger als halb so viel Energie wie vergleichbare Lösungen. Der Prototyp nutzte allerdings Attrappen aus Silizium, Kapazität und Bandbreite sind Hochrechnungen.",
+     "how": "Heutiger KI-Speicher (HBM) stapelt die Chips flach übereinander und verbindet sie mit senkrechten Kupferkanälen durch das Silizium. Je höher der Turm, desto schlechter kommt die Wärme aus der Mitte heraus. Stehen die Chips hochkant, hat jeder seinen eigenen kurzen Wärmepfad nach oben und eine eigene, kurze Leitung zum Prozessor darunter.",
+     "why": "Bei KI-Rechnern ist oft nicht die Rechenleistung der Engpass, sondern wie schnell Daten aus dem Speicher kommen. Speicher direkt auf dem Grafikprozessor würde Wege und Energie pro Bit drastisch verkürzen.",
+     "sources": [
+      {
+       "label": "Universität Tokio",
+       "url": "https://www.u-tokyo.ac.jp/focus/en/press/z0508_00483.html"
+      },
+      {
+       "label": "IEEE Spectrum (Hintergrund)",
+       "url": "https://spectrum.ieee.org/stacking-chips-sideways"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Robotik",
+      "Exportkontrolle"
+     ],
+     "title": "China verlangt Exportlizenzen für Laufroboter",
+     "text": "Seit dem 29. Dezember brauchen bestimmte Laufroboter aus China eine Ausfuhrgenehmigung, so sieht es eine Bekanntmachung von Handelsministerium und Zoll vor. Erfasst sind Maschinen ab 80 Kilogramm mit Akku, solche, die bei 55 Grad oder minus 30 Grad stabil arbeiten, Funk- oder Satellitenverbindungen haben oder 20 km/h, 15 Kilometer Reichweite, 60 Zentimeter Sprunghöhe oder 30 Zentimeter Stufenhöhe schaffen. Hinzu kommen Gelenke mit mehr als 200 Newtonmetern oder 100 Newtonmetern pro Kilogramm sowie Software wie Roboter-Betriebssysteme, Simulation und KI-Trainingsdaten. Ein- und zweibeinige Roboter sind bei der Hardware weitgehend ausgenommen; Anträge werden einzeln geprüft, ein generelles Verbot ist es nicht.",
+     "how": "Die Leistungsfähigkeit eines Laufroboters steckt vor allem in seinen Gelenkantrieben: kompakte Elektromotoren mit Getrieben, die auf kleinem Raum hohe Drehmomente liefern. Die Grenze von 100 Newtonmetern pro Kilogramm zielt genau auf diese Drehmomentdichte.",
+     "why": "China baut die meisten vierbeinigen Roboter der Welt. Peking begründet die Kontrolle mit möglichem militärischem Einsatz zur Aufklärung oder Kampfmittelräumung, sie ist aber auch eine Antwort auf die US-Chipkontrollen.",
+     "sources": [
+      {
+       "label": "The Next Web",
+       "url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software"
+      },
+      {
+       "label": "Business Today",
+       "url": "https://www.businesstoday.com.my/2026/11/30/china-to-impose-export-ban-on-certain-legged-robot-technology-from-dec-29/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Kernenergie",
+      "Energie"
+     ],
+     "title": "Kleine Reaktoren werden immer größer",
+     "text": "Die Start-ups für kleine modulare Reaktoren schrauben die Leistung ihrer Anlagen kräftig nach oben, berichtet TechCrunch. Oklos Aurora wuchs von 1,5 Megawatt im Jahr 2019 auf 75 Megawatt im Antrag bei der US-Atomaufsicht, Holtec machte aus dem SMR-160 den SMR-300 mit 320 Megawatt. NuScale liefert inzwischen 77 Megawatt pro Modul, ein Zwölferblock kommt auf 924 Megawatt und damit in die Nähe eines großen AP1000-Reaktors mit rund 1.150 Megawatt. X-energy steigerte seinen Xe-100 von 50 auf 80 Megawatt.",
+     "how": "Viele Kosten eines Kraftwerks hängen kaum von der Leistung ab: Genehmigung, Sicherheitspersonal, Gelände, Netzanschluss. Liefert ein Modul mehr Strom, verteilen sich diese Fixkosten auf mehr Kilowattstunden, und größere Turbinen arbeiten effizienter.",
+     "why": "Treiber ist der Strombedarf der Rechenzentren, die große Mengen Grundlast wollen. Der Preis: Der ursprüngliche Vorteil kleiner, fabrikgefertigter Einheiten schrumpft.",
+     "single": true,
+     "sources": [
+      {
+       "label": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Luftfahrt",
+      "Airbus"
+     ],
+     "title": "Airbus im Jahresendspurt",
+     "text": "Airbus muss in den letzten Tagen des Jahres noch einmal kräftig liefern, um sein Ziel von rund 870 Verkehrsflugzeugen zu erreichen. Nach einer unabhängigen Zählung kamen bis zum 25. Dezember 88 Auslieferungen im Dezember hinzu, damit stand Airbus bei etwa 797 Maschinen; fehlen also gut 70. Für das Ziel wären im Dezember rund 161 Auslieferungen nötig, der bisherige Monatsrekord liegt bei 138 aus dem Dezember 2019. Die Zahlen sind inoffiziell, Airbus veröffentlicht seine Bilanz im Januar.",
+     "how": "Am Jahresende stauen sich traditionell fast fertige Flugzeuge, die auf Triebwerke oder Kabinenteile warten. Kommen die Teile an, lassen sich diese Maschinen in wenigen Tagen fertigstellen, abnehmen und übergeben, daher die typische Dezember-Spitze.",
+     "why": "Die Auslieferungen bestimmen Umsatz und Barmittel des Konzerns. Ob Airbus das Ziel erreicht, zeigt, wie weit die Lieferketten bei Triebwerken inzwischen wieder funktionieren.",
+     "sources": [
+      {
+       "label": "Air Data News",
+       "url": "https://www.airdatanews.com/airbus-nears-year-end-with-more-than-70-aircraft-deliveries-still-needed-to-hit-2026-target"
+      },
+      {
+       "label": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/airbus-december-deliveries-2026-target"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Displays",
+      "CES"
+     ],
+     "title": "Samsung zeigt OLED-Monitor mit 1.100 Hertz",
+     "text": "Samsung Display will auf der CES Anfang Januar ein 27-Zoll-QD-OLED-Panel zeigen, das zwischen 600 Hertz bei hoher Auflösung und 1.100 Hertz in einem schnelleren Modus umschaltet; bisher lag das Maximum bei OLED-Monitoren bei 720 Hertz. Dazu kommen unter anderem ein 31,5-Zoll-Panel mit 5K-Auflösung, das ab der zweiten Jahreshälfte 2027 in Serie gehen soll, und ein 49-Zoll-Breitbildpanel.",
+     "how": "QD-OLED nutzt blau leuchtende organische Leuchtdioden; darüber wandeln Quantenpunkte einen Teil des blauen Lichts in Rot und Grün um. Für die höchste Bildrate werden mehrere Pixel gemeinsam angesteuert, das senkt die Auflösung, verkürzt aber die Zeit pro Bild auf unter eine Millisekunde.",
+     "why": "Für Spieler zählt jede Millisekunde, für die Branche zeigt das, wie schnell OLED inzwischen schaltet. Nebenbei treibt die Technik auch Anwendungen in Simulatoren und Messtechnik.",
+     "single": true,
+     "sources": [
+      {
+       "label": "TechPowerUp",
+       "url": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI",
+      "Chips"
+     ],
+     "title": "KI kurz notiert",
+     "text": "Rund um KI und Chips gab es weitere Meldungen.",
+     "points": [
+      "Chinas Volkskongress berät bis Donnerstag in erster Lesung einen KI-Gesetzentwurf mit 81 Artikeln in sechs Kapiteln, mit abgestufter Aufsicht und Sonderregeln für „Schlüssel-KI“; der volle Text ist nicht veröffentlicht.",
+      "Laut New York Times gewährte Nvidia SpaceX zeitweise höhere Rabatte als allen anderen Kunden zusammen; Elon Musk bestreitet Sonderpreise.",
+      "Server für KI-Rechenzentren sind laut BBVA Research zu Mexikos wichtigstem Exportgut aufgestiegen, noch vor Autos; der mexikanische Wertanteil liegt aber nur bei 3 bis 7 Prozent.",
+      "KI-Firmen wie Anthropic und OpenAI suchen gut bezahlte Manager für die Kontaktpflege mit Gemeinden, in denen neue Rechenzentren auf Widerstand stoßen."
+     ],
+     "sources": [
+      {
+       "label": "nglobenews",
+       "url": "https://nglobenews.com/en/article/china-draft-ai-law-first-reading-npc-81-articles-2026-12-28"
+      },
+      {
+       "label": "The Next Web",
+       "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+      },
+      {
+       "label": "Dealroom",
+       "url": "https://dealroom.co/news/185000-ai-boom-lifts-mexico-server-exports-past-cars-in-blow-to-trump-trade-goa/"
+      },
+      {
+       "label": "IBTimes",
+       "url": "https://www.ibtimes.com/anthropic-openai-data-center-community-engagement-jobs-3811311"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {
+      "label": "Luft- & Raumfahrt",
+      "text": "Hanwha Aerospace und das Start-up Perigee wollen gemeinsam ein Methan-Oberstufentriebwerk entwickeln; Perigees Blue 1S soll in Hanwhas geplanter Trägerrakete fliegen, Entwicklung bis 2028, kommerzieller Betrieb ab 2029.",
+      "sources": [
+       {
+        "label": "New Space Economy",
+        "url": "https://newspaceeconomy.ca/2026/12/29/space-company-news-2026-12-29/"
+       }
+      ]
+     },
+     {
+      "label": "KI & Chips",
+      "text": "Nvidia verliert laut Bloomberg Boden an AMD und Googles TPU-Chips, während die Affäre um Konzernchef Jensen Huang Untersuchungen in Washington, Kalifornien und New York nach sich zieht; der Konzern erwartet dennoch rund 75 Prozent mehr Umsatz im nächsten Geschäftsjahr.",
+      "sources": [
+       {
+        "label": "BNN Bloomberg",
+        "url": "https://bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist"
+       }
+      ]
+     },
+     {
+      "label": "E-Mobilität",
+      "text": "Tesla hat in Austin den ersten Cybercab an einen externen Kunden übergeben, genannt wird ein Preis von 29.990 Dollar.",
+      "sources": [
+       {
+        "label": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": [
+      "Handel",
+      "Soja"
+     ],
+     "title": "China kauft US-Soja trotz Chipstreit",
+     "text": "Chinesische Staatskäufer haben laut Reuters über Nacht bis zu elf Schiffsladungen US-Sojabohnen geordert, zusammen mehr als 700.000 Tonnen zur Verschiffung zwischen Januar und April. Sie nutzten dafür einen Preisrückgang: Am Montag waren die Sojakurse in Chicago um 1,8 Prozent gefallen, weil Händler fürchteten, Peking könnte auf das neue US-Chipgesetz mit Kaufstopps reagieren. Vor diesen Abschlüssen fehlten China nach Händlerschätzungen noch 2,5 bis 3 Millionen Tonnen zu seiner Zusage von 25 Millionen Tonnen für das Wirtschaftsjahr 2026/27. Am Dienstag schloss der März-Kontrakt bei 12,595 Dollar je Bushel.",
+     "how": "Eine Ladung entspricht meist einem Panamax-Frachter mit rund 65.000 Tonnen. Staatliche Händler wie Sinograin oder COFCO kaufen gezielt, wenn die Terminkurse in Chicago fallen, und sichern sich so günstige Preise für die Monate, bevor die brasilianische Ernte den Markt dominiert.",
+     "why": "Die Käufe zeigen, dass Peking den Agrarhandel vorerst vom Technologiestreit trennt. Für US-Farmer und damit für die Nachfrage nach großen Maschinen bleibt China der entscheidende Abnehmer.",
+     "sources": [
+      {
+       "label": "Reuters via KFGO",
+       "url": "https://kfgo.com/2026/12/29/exclusive-chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill/"
+      },
+      {
+       "label": "Farm Progress",
+       "url": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Märkte",
+      "Getreide"
+     ],
+     "title": "Getreide: Kuba-Schock verpufft, Brasilien liefert Rekord",
+     "text": "Nach dem US-Angriff auf Kuba gaben die Weizenkurse in Chicago am Montag nach, Analyst Mike Castle von StoneX warnte vor Störungen im Exportgeschäft. Am Dienstag erholte sich der März-Weizen um gut 8 Cent auf 5,4675 Dollar je Bushel, März-Mais schloss bei 4,45 Dollar. Analysten sehen das größere Risiko nicht bei Kuba selbst, das nur wenig kauft, sondern bei möglichen Umwegen für Schiffe im Golf von Mexiko und bei der Beziehung zu Mexiko, einem der wichtigsten Agrarkunden der USA. Brasilien wird 2026 nach Schätzung des Exportverbands Anec mit 113,9 Millionen Tonnen so viel Soja ausführen wie nie, 4,8 Prozent mehr als im Vorjahr.",
+     "how": "Agrarpreise werden an Terminbörsen wie der CBOT in Chicago gebildet. In der dünnen Handelszeit zwischen den Jahren reichen schon wenige Aufträge für deutliche Ausschläge, die sich schnell wieder umkehren können.",
+     "why": "Niedrige Erzeugerpreise drücken die Investitionsbereitschaft der Betriebe. Die Rekordernte in Brasilien hält den Druck auf Soja und Mais hoch, auch für europäische Ackerbauern.",
+     "sources": [
+      {
+       "label": "Brownfield",
+       "url": "https://brownfieldagnews.com/news/analyst-weighs-potential-ag-trade-impacts-of-u-s-strike-on-cuba/"
+      },
+      {
+       "label": "Farm Progress",
+       "url": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap"
+      },
+      {
+       "label": "MarketScreener (Reuters)",
+       "url": "https://www.marketscreener.com/news/brazil-soy-exports-seen-reaching-record-in-2026-anec-says-ce7959d8dd8cf02d"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Deutschland",
+      "Tierhaltung"
+     ],
+     "title": "Schweinebestand fällt auf 20,4 Millionen",
+     "text": "Der Deutsche Bauernverband zeichnet in seinem Marktbericht zum Jahresende ein düsteres Bild. Nach der vorläufigen Novemberzählung stehen 20,4 Millionen Schweine in deutschen Ställen, 5,1 Prozent weniger als vor einem Jahr, die Zahl der Betriebe sank um 7,4 Prozent; Mast und Ferkelerzeugung schreiben seit Monaten Verluste. Milch produzieren noch 45.700 Betriebe mit 3,5 Millionen Kühen, binnen zehn Jahren 34 Prozent weniger Betriebe und 16 Prozent weniger Kühe. Die Kartoffelernte lag 2026 bei 10,4 Millionen Tonnen nach 13,9 Millionen im Vorjahr.",
+     "why": "Weniger Tiere und Betriebe heißen weniger Bedarf an Futterernte- und Grünlandtechnik, gleichzeitig werden die verbleibenden Betriebe größer. Bauernpräsident Rukwied fordert niedrigere Energie- und Dieselsteuern; von bis zu 180 Millionen Euro EU-Düngerhilfe sollen nur 60 Millionen weitergegeben werden.",
+     "sources": [
+      {
+       "label": "ad-hoc-news",
+       "url": "https://www.ad-hoc-news.de/wirtschaft/schweinebestand-sinkt-um-5-1-prozent-auf-20-4-millionen-tiere/70710418"
+      },
+      {
+       "label": "top agrar",
+       "url": "https://www.topagrar.com/management-und-politik/news/wegen-desastroser-lage-rukwied-verlangt-neue-allianz-fur-die-landwirtschaft-20032089.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "CLAAS",
+      "Standort"
+     ],
+     "title": "CLAAS investiert über 20 Millionen Euro in Harsewinkel",
+     "text": "CLAAS baut am Stammsitz in Harsewinkel den sogenannten Europaplatz mit einem neuen CLAAS Forum, berichtet die Zeitung Die Glocke. Mehr als 20 Millionen Euro fließen in ein Betriebsrestaurant, Veranstaltungsflächen und eine neue Werkseinfahrt. Weitere Details wie ein Fertigstellungstermin stehen hinter der Bezahlschranke und waren nicht zu prüfen. Schon Mitte Dezember hatte CLAAS für das Werk ein Drohnensystem mit fester Andockstation vorgestellt, das Werkschutz, Feuerwehr und Dachinspektionen unterstützt.",
+     "why": "In einem schwachen Landtechnikmarkt setzt CLAAS damit ein Zeichen für den Stammsitz; Investitionen in Arbeitsumfeld und Kundenbereiche gelten auch als Mittel, Fachkräfte zu halten und zu gewinnen.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Die Glocke",
+       "url": "https://www.die-glocke.de/kreis-guetersloh/harsewinkel/artikel/claas-investiert-mehr-als-20-millionen-ins-harsewinkeler-stammwerk-1797938110"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "John Deere",
+      "Reparatur"
+     ],
+     "title": "Deere-Vergleich: Morgen endet die Antragsfrist",
+     "text": "Am 31. Dezember läuft die Frist ab, in der US-Kunden Ansprüche aus dem 99-Millionen-Dollar-Kartellvergleich mit John Deere zum Reparaturrecht anmelden können. Berechtigt ist, wer zwischen Januar 2018 und Mai 2026 bei Deere oder einem Händler für Reparaturen an großen Landmaschinen bezahlt hat, Garantiearbeiten ausgenommen. Bis zum 17. Dezember waren 23.935 Anträge eingegangen, bei rund 270.000 erfassten Kunden. Über die Zustimmung zum Vergleich entscheidet ein Gericht in Rockford, Illinois, am 19. Januar.",
+     "how": "Jeder Antragsteller erhält einen Anteil proportional zu seinen abgerechneten Reparaturstunden im Verhältnis zu allen gültig angemeldeten Stunden. Von der Summe gehen beantragte 37 Millionen Dollar Anwaltshonorar und Kosten ab.",
+     "why": "Der Fall ist ein Präzedenzfall für den Zugang zu Diagnosesoftware und Ersatzteilen, ein Thema, das auch in Europa alle Hersteller betrifft.",
+     "sources": [
+      {
+       "label": "Settlement Insight",
+       "url": "https://settlementinsight.com/news/john-deere-antitrust-settlement-23935-claims-filed-claim-deadline-december-31"
+      },
+      {
+       "label": "ClaimDepot",
+       "url": "https://www.claimdepot.com/settlements/deere-repair-settlement"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {
+      "label": "John Deere",
+      "text": "Antragsfrist im Reparatur-Vergleich endet am 31. Dezember (siehe oben); sonst keine neue Meldung.",
+      "sources": [
+       {
+        "label": "Settlement Insight",
+        "url": "https://settlementinsight.com/news/john-deere-antitrust-settlement-23935-claims-filed-claim-deadline-december-31"
+       }
+      ]
+     },
+     {
+      "label": "CNH · Case IH · New Holland · STEYR",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "AGCO · Fendt · Massey Ferguson · Valtra",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Kubota",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Krone",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Lemken",
+      "text": "Die im Sommer angekündigte Kurzarbeit am Standort Alpen mit rund 1.200 Beschäftigten ist bis 31. Dezember befristet; eine Meldung zur Verlängerung fand sich nicht.",
+      "sources": [
+       {
+        "label": "Irish Farmers Journal",
+        "url": "https://www.farmersjournal.ie/amp/machinery/news/lemken-reacts-to-tense-market-situation-920358"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": [
+      "Börse",
+      "DAX"
+     ],
+     "title": "DAX: Jahresendrally auf Sparflamme",
+     "text": "Der DAX hat am Dienstag um 0,15 Prozent auf 26.493,64 Punkte zugelegt, der siebte Gewinntag in Folge und der höchste Stand seit Mitte November. Gefragt waren erneut Rüstungswerte: Rheinmetall gewann 1,3 Prozent, Hensoldt und TKMS rund 1 Prozent. Secunet sprang nach den jüngsten Cyberangriffen um 6,8 Prozent auf den höchsten Stand seit über vier Jahren, Nordex legte nach zwei Aufträgen aus Spanien 1,6 Prozent zu. Heute ist der letzte Xetra-Handelstag des Jahres, gehandelt wird bis 14 Uhr; seit Jahresbeginn liegt der DAX gut 8 Prozent im Plus.",
+     "sources": [
+      {
+       "label": "finanzen.net (dpa-AFX)",
+       "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-auf-sparflamme-16136961"
+      }
+     ],
+     "single": true
+    },
+    {
+     "tags": [
+      "Wall Street",
+      "Chips"
+     ],
+     "title": "Wall Street: Chipwerte vor dem Exportgesetz unter Druck",
+     "text": "An der Wall Street gaben die großen Technologiewerte erneut nach, der Nasdaq Composite verlor 0,61 Prozent. Vor dem Inkrafttreten des US-Gesetzes, das Chipverkäufe nach China weiter einschränkt, fielen Micron um 4,5 Prozent, Astera Labs um 5,3 Prozent und Nvidia um 1,2 Prozent; Alphabet büßte 1,6 Prozent ein. Reisewerte litten unter den Angriffen auf Kuba. Die Rendite zehnjähriger US-Anleihen lag bei rund 5,06 Prozent.",
+     "why": "Die Chipbranche verliert mit China einen großen Markt. Laut Reuters erwägt Peking als Antwort neue Ausfuhrbeschränkungen für Seltene Erden, die für Elektromotoren und Industrie wichtig sind.",
+     "sources": [
+      {
+       "label": "AP via WPTF",
+       "url": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+      },
+      {
+       "label": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Zinsen",
+      "Fed"
+     ],
+     "title": "Heute Abend: Protokoll der Fed",
+     "text": "Um 20 Uhr MEZ veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung. Anleger erhoffen sich Hinweise auf den Kurs für 2027: Die Fed hat die Zinsen 2026 um insgesamt 0,5 Prozentpunkte angehoben, am Markt wird mit einem weiteren Schritt um 0,25 Punkte im Januar gerechnet. Die US-Terminkontrakte lagen in der Nacht leicht im Plus.",
+     "why": "Steigende Zinsen verteuern Finanzierungen, auch für Maschinenkäufe und Leasing in Landwirtschaft und Industrie.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Yahoo Finance (Benzinga)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-034723195.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rohstoffe",
+      "Öl"
+     ],
+     "title": "Ölpreis fällt trotz Minen in der Straße von Hormus",
+     "text": "Brent verbilligte sich um 0,87 Prozent auf 89,37 Dollar je Barrel. Iranische Staatsmedien meldeten unter Berufung auf die Marine der Revolutionsgarden, drei Öltanker seien in oder nahe der Straße von Hormus auf Seeminen gelaufen, es habe Explosionen und Brände gegeben. Öl fließt weiter unter US-Geleitschutz und über Umgehungspipelines, der Markt reagierte gelassen.",
+     "note": "Angaben iranischer Staatsmedien",
+     "sources": [
+      {
+       "label": "News4JAX (AP)",
+       "url": "https://www.news4jax.com/news/world/2026/12/29/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/"
+      },
+      {
+       "label": "AP via WPTF",
+       "url": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": [
+      "Kuba",
+      "UN"
+     ],
+     "title": "Sicherheitsrat bleibt bei Kuba ohne Beschluss",
+     "text": "Die Dringlichkeitssitzung des UN-Sicherheitsrats zu den US-Angriffen auf Kuba endete ohne Resolution oder Abstimmung, die USA haben ein Vetorecht. Generalsekretär António Guterres nannte die Angriffe einen Verstoß gegen das Völkerrecht, alle Beteiligten müssten einen Schritt zurücktreten; auch Menschenrechtskommissar Volker Türk sprach von einem Völkerrechtsbruch. Russland, China, Frankreich, Iran und Brasilien verurteilten die Angriffe, Großbritannien unterstützte sie nicht, verzichtete aber auf eine Verurteilung. US-Botschafter Mike Waltz sagte, Trump habe seine Pflicht zum Schutz des Landes getan.",
+     "sources": [
+      {
+       "label": "UN News",
+       "url": "https://news.un.org/en/story/2026/12/1169085"
+      },
+      {
+       "label": "PBS",
+       "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Kuba",
+      "USA"
+     ],
+     "title": "Kongress fordert Antworten zu den Angriffen",
+     "text": "Trump begründet die Angriffe auf eine Marinewerft und Militäranlagen in Havanna mit einem Raketen- und Drohnenprogramm, das eine direkte Bedrohung darstelle, legte aber keine Belege vor und schloss weitere Angriffe nicht aus; Fachleute bezweifeln, dass es ein solches Programm gibt. Kuba bestreitet, solche Waffen zu haben. Demokraten im Kongress halten die Angriffe für illegal und planen eine Resolution nach dem Kriegsvollmachtengesetz, Senatoren verlangen bis 4. Januar schriftliche Antworten.",
+     "sources": [
+      {
+       "label": "CBS News",
+       "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+      },
+      {
+       "label": "PBS",
+       "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Ukraine",
+      "Waffenruhe"
+     ],
+     "title": "Ukraine: Raketen auf Kiew vor der Neujahrs-Feuerpause",
+     "text": "Heute um 22:01 Uhr MEZ beginnt eine 48-stündige Feuerpause zum Jahreswechsel, die zweite von drei US-vermittelten Feiertagspausen; die nächste ist für den 5. bis 7. Januar geplant. Kurz nach Mitternacht griff Russland Kiew mit ballistischen Raketen an, getroffen wurde ein Gebäude der Sozialbehörden am Ostufer, über Opfer wurde zunächst nichts bekannt. Während der Weihnachtspause zählte die Ukraine 7.383 russische Verstöße, Präsident Selenskyj warnt vor einem größeren Angriff auf Energie- und Wasserversorgung.",
+     "sources": [
+      {
+       "label": "Kyiv Post",
+       "url": "https://www.kyivpost.com/post/94109"
+      },
+      {
+       "label": "Newswav",
+       "url": "https://newswav.com/article/ukraine-russia-war-latest-putin-s-forces-launch-airstrikes-on-kyiv-ahead-of-A2612_ZISI16"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Taiwan",
+      "China"
+     ],
+     "title": "Trumps Taiwan-Satz sorgt für Wirbel",
+     "text": "In seinem Beitrag zum Chipgesetz schrieb Trump, fast alle Chips würden „in China (Taiwan!)“ hergestellt. Taiwans Außenministerium wies die „falschen Äußerungen“ zurück, die oppositionelle KMT verlangt von Präsident Lai eine Erklärung. Peking bekräftigte, Taiwan sei Teil Chinas, und drohte wegen des Chipgesetzes mit Gegenmaßnahmen.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": [
+      "Wetter",
+      "Silvester"
+     ],
+     "title": "Kaltfront bringt Sturm und Schnee zu Silvester",
+     "text": "Heute ist es mit 8 bis 13 Grad noch mild, an der Nordsee und in den Bergen weht ein kräftiger Südwestwind. Am Abend zieht eine Kaltfront mit Polarluft durch. An Silvester werden nur noch 3 bis 8 Grad erwartet, dazu Schauer, Sturmböen an der Küste und auf den Bergen und oberhalb von etwa 400 Metern Schnee; an Neujahr 1 bis 7 Grad.",
+     "note": "Prognose vom 26.12., aktuelle DWD-Warnungen beachten",
+     "single": true,
+     "sources": [
+      {
+       "label": "Berliner Zeitung",
+       "url": "https://www.berliner-zeitung.de/article/13-grad-am-mittwoch-schnee-an-silvester-eine-nacht-dreht-das-wetter-10736109"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Politik",
+      "Bundesregierung"
+     ],
+     "title": "Merz geht mit Reformstau ins neue Jahr",
+     "text": "Laut einer YouGov-Umfrage erwartet fast die Hälfte der Befragten, dass Friedrich Merz Ende 2027 nicht mehr Kanzler ist. Die Reformen bei Rente, Einkommensteuer und Arbeitsmarkt hat die Koalition Mitte Dezember ins neue Jahr verschoben. Seit dem 8. Dezember regiert in Sachsen-Anhalt mit Ulrich Siegmund erstmals ein AfD-Ministerpräsident, SPD-Chef Lars Klingbeil hat seinen Rückzug vom Parteivorsitz angekündigt.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Berliner Zeitung",
+       "url": "https://www.berliner-zeitung.de/article/2026-endet-und-merz-ist-noch-kanzler-10726926"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Bahn",
+      "Verkehr"
+     ],
+     "title": "Bahn: Mehr Fahrgäste, 79 Prozent pünktlich",
+     "text": "Über die Weihnachtstage waren mehr als 5 Millionen Menschen in ICE und IC unterwegs, rund 5 Prozent mehr als im Vorjahr. Vom 24. bis 26. Dezember erreichte der Fernverkehr eine Pünktlichkeit von etwa 79 Prozent, Baustellen waren auf ein Minimum reduziert. Nach dem Unfall an einem Bahnübergang bei Werder halten ICE-Züge vorerst nicht in Potsdam Hauptbahnhof, Berlin-Wannsee und Zoo.",
+     "single": true,
+     "note": "Unternehmensangabe",
+     "sources": [
+      {
+       "label": "Deutsche Bahn",
+       "url": "https://www.deutschebahn.com/de/presse/newsblog-12829716"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": [
+   "Luftfahrt",
+   "Strömungslehre",
+   "Antriebe"
+  ],
+  "title": "Der Open Rotor: Warum Triebwerke ihre Hülle ablegen",
+  "lede": "Boeing ringt mit dem Triebwerk der 777-9, Airbus mit Lieferengpässen bei Triebwerken, und doch arbeiten die Hersteller längst an der nächsten Generation: einem Triebwerk ohne Gehäuse um den Fan. Dahinter steckt ein einfaches physikalisches Prinzip, das jeder Antrieb befolgt, vom Düsenjet bis zum Traktorreifen: Es ist effizienter, viel Masse wenig zu beschleunigen als wenig Masse stark.",
+  "numbers": [
+   {
+    "value": "≈ 59 %",
+    "label": "Vortriebswirkungsgrad eines reinen Strahltriebwerks (Strahl 600 m/s, Flug 250 m/s)"
+   },
+   {
+    "value": "≈ 83 %",
+    "label": "beim modernen Mantelstromtriebwerk (Strahl 350 m/s)"
+   },
+   {
+    "value": "≈ 91 %",
+    "label": "beim Open Rotor (Strahl 300 m/s)"
+   },
+   {
+    "value": "20 %",
+    "label": "weniger Treibstoff als heutige Triebwerke, Ziel von CFM für das Open-Fan-Programm RISE"
+   }
+  ],
+  "parts": [
+   {
+    "heading": "Schub ist Impuls pro Sekunde",
+    "text": "Jedes Triebwerk erzeugt Schub nach dem dritten Newtonschen Gesetz: Es saugt Luft an, beschleunigt sie nach hinten und erfährt dafür eine Kraft nach vorn. Die Größe dieser Kraft hängt von zwei Dingen ab, vom Luftdurchsatz und davon, wie viel schneller die Luft das Triebwerk verlässt, als sie hineinkommt. Ein Flugzeug in Reiseflughöhe fliegt etwa mit 250 Metern pro Sekunde, das ist rund Mach 0,85. Will es 50 Kilonewton Schub erzeugen, kann es entweder 143 Kilogramm Luft pro Sekunde auf 600 Meter pro Sekunde beschleunigen oder 1.000 Kilogramm auf nur 300 Meter pro Sekunde. Der Schub ist in beiden Fällen gleich, der Energieaufwand aber nicht."
+   },
+   {
+    "heading": "Wo die Energie verloren geht",
+    "text": "Die Luft, die hinten aus dem Triebwerk schießt, hat gegenüber der ruhenden Umgebung Bewegungsenergie, und diese Energie ist für den Vortrieb verloren. Sie steckt in den Wirbeln des Abgasstrahls und wird am Ende zu Wärme. Weil die Bewegungsenergie mit dem Quadrat der Geschwindigkeit wächst, ist ein schneller, dünner Strahl teuer. Im Beispiel liefert das Triebwerk in allen Fällen 12,5 Megawatt nutzbare Vortriebsleistung, also Schub mal Fluggeschwindigkeit. Der schnelle Strahl verschwendet dabei 8,75 Megawatt, der Mantelstrom 2,5 Megawatt und der Open Rotor nur 1,25 Megawatt. Daraus folgt der Vortriebswirkungsgrad: 59, 83 und 91 Prozent."
+   },
+   {
+    "heading": "Vom Strahltriebwerk zum Mantelstrom",
+    "text": "Die ersten Düsenjets waren reine Strahltriebwerke: laut, durstig, mit sehr heißem, schnellem Abgas. Der Mantelstrom brachte den Durchbruch. Ein großer Fan vorn schiebt den Großteil der Luft am Kerntriebwerk vorbei, nur ein kleiner Teil wird verdichtet und verbrannt. Das Verhältnis von außen vorbeiströmender zu innen verbrannter Luft heißt Nebenstromverhältnis. Bei der GE9X der Boeing 777-9 liegt es bei etwa 10 zu 1, ihr Fan misst rund 3,4 Meter. Noch größer geht kaum: Das Gehäuse um den Fan wird schwer, sein Luftwiderstand wächst, und irgendwann passt das Triebwerk nicht mehr unter den Flügel."
+   },
+   {
+    "heading": "Die Idee des Open Rotor",
+    "text": "Der Open Rotor, bei CFM Open Fan genannt, verzichtet deshalb auf das Gehäuse. Ein Gasturbinenkern treibt einen sehr großen, offenen Rotor mit gepfeilten, säbelförmigen Blättern an, ähnlich einem Propeller, aber für hohe Geschwindigkeiten optimiert. Dahinter sitzt beim RISE-Konzept ein Kranz feststehender Leitschaufeln, der den Drall aus der Strömung nimmt und in zusätzlichen Schub umsetzt. So lässt sich ein Vielfaches an Luft bewegen, das Nebenstromverhältnis steigt weit über das heutiger Triebwerke. CFM, ein Gemeinschaftsunternehmen von GE Aerospace und Safran, nennt als Ziel 20 Prozent weniger Treibstoffverbrauch als bei heutigen Triebwerken; mit Airbus ist noch in diesem Jahrzehnt ein Flugtest geplant."
+   },
+   {
+    "heading": "Die Grenze: Schall an den Blattspitzen",
+    "text": "Ohne Gehäuse gibt es aber ein Problem. Die Blattspitzen bewegen sich gleichzeitig mit dem Flugzeug nach vorn und auf ihrer Kreisbahn zur Seite. Ihre tatsächliche Geschwindigkeit gegenüber der Luft ist die Kombination beider. Fliegt das Flugzeug mit Mach 0,8 und laufen die Spitzen auf ihrer Kreisbahn mit Mach 0,7, erreicht die Spitze gut Mach 1,06, also Überschall. Dann bilden sich Verdichtungsstöße, Wirkungsgrad und Lärm verschlechtern sich drastisch. Ein Rotor mit 4 Metern Durchmesser darf deshalb nur etwa 900 Umdrehungen pro Minute machen, um bei rund Mach 0,65 auf der Kreisbahn zu bleiben. Deshalb sind Open-Rotor-Flugzeuge etwas langsamer ausgelegt, eher Mach 0,75 bis 0,8, und die Blätter werden stark gepfeilt, damit die Strömung quer zur Kante unterhalb der Schallgeschwindigkeit bleibt."
+   },
+   {
+    "heading": "Lärm, Sicherheit und Einbau",
+    "text": "Lange war der Lärm das K.-o.-Kriterium. Schon in den 1980er-Jahren flogen Versuchsträger mit gegenläufigen offenen Rotoren, die Einsparung war beeindruckend, aber das Brummen auch. Moderne Blattformen, am Computer und im Windkanal optimiert, sollen das Problem lösen; GE meldet allein über 300 Stunden Blatttests im Windkanal der französischen Forschungseinrichtung ONERA. Dazu kommen Fragen der Sicherheit, denn ohne Gehäuse gibt es keinen Schutz bei einem Blattbruch, und des Einbaus: Ein Rotor von etwa vier Metern Durchmesser passt kaum unter einen Flügel, er könnte am Heck oder hoch am Flügel montiert werden."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Schub (vereinfacht, ohne Brennstoffmasse)",
+    "expr": "F = ṁ · (v_{j} − v_{0})",
+    "legend": "ṁ Luftmassenstrom in kg/s, v_{j} Strahlgeschwindigkeit, v_{0} Fluggeschwindigkeit in m/s"
+   },
+   {
+    "label": "Vortriebswirkungsgrad (Froude)",
+    "expr": "η_{p} = 2 / (1 + v_{j} / v_{0})",
+    "legend": "nähert sich 1, wenn v_{j} nur wenig größer ist als v_{0}; Beispiel v_{j} = 350 m/s, v_{0} = 250 m/s ergibt 0,83"
+   },
+   {
+    "label": "Verlorene Strahlleistung",
+    "expr": "P_{V} = ½ · ṁ · (v_{j} − v_{0})^{2}",
+    "legend": "Bewegungsenergie pro Sekunde, die im Abgasstrahl zurückbleibt"
+   },
+   {
+    "label": "Machzahl an der Blattspitze",
+    "expr": "M_{S} = √(M_{0}^{2} + (ω · r / a)^{2})",
+    "legend": "M_{0} Flugmachzahl, ω Winkelgeschwindigkeit, r Blattradius, a Schallgeschwindigkeit (≈ 295 m/s in 11 km Höhe)"
+   }
+  ],
+  "practice": {
+   "heading": "Dasselbe Prinzip am Traktorreifen",
+   "text": "Auch ein Traktor bewegt sich vorwärts, indem er etwas nach hinten drückt: den Boden. Und auch hier geht Energie verloren, wenn das Antriebsmedium zu stark beschleunigt wird. Beim Rad heißt dieser Verlust Schlupf: Das Rad dreht sich schneller, als der Traktor fährt, und schiebt Erde nach hinten. Bei 10 Prozent Schlupf gehen 10 Prozent der Raddrehzahl als Bewegung verloren, der Fahrwirkungsgrad aus diesem Anteil liegt bei 90 Prozent, bei 30 Prozent Schlupf nur noch bei 70 Prozent. Die Lösung entspricht der des Mantelstroms: mehr Boden weniger stark scheren. Breite Reifen mit niedrigem Luftdruck oder Raupenlaufwerke verteilen die Zugkraft auf eine größere Aufstandsfläche, der Boden muss weniger nachgeben, und der Schlupf sinkt. Reifendruckregelanlagen, wie sie in modernen Großtraktoren und Mähdreschern verbaut sind, nutzen genau diesen Effekt, und als Nebeneffekt wird der Boden geschont."
+  },
+  "takeaway": "Schub entsteht durch Impuls, Verluste durch Strahlgeschwindigkeit. Wer viel Luft sanft beschleunigt, verschwendet weniger Energie im Abgasstrahl. Der Open Rotor treibt dieses Prinzip auf die Spitze; seine Grenzen setzen die Schallgeschwindigkeit an den Blattspitzen, der Lärm und der Einbau am Flugzeug.",
+  "sources": [
+   {
+    "label": "GE Aerospace: Open Fan",
+    "url": "https://www.geaerospace.com/news/articles/open-fan-engine-technology-aims-epic-efficiency-it-also-has-major-durability-potential"
+   },
+   {
+    "label": "Wikipedia: Propfan",
+    "url": "https://de.wikipedia.org/wiki/Propfan"
+   },
+   {
+    "label": "Wikipedia: Mantelstromtriebwerk",
+    "url": "https://de.wikipedia.org/wiki/Mantelstromtriebwerk"
+   },
+   {
+    "label": "Wikipedia: CFM International RISE",
+    "url": "https://en.wikipedia.org/wiki/CFM_International_RISE"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "when": "Mi 30.12.",
+   "cat": "markt",
+   "text": "Letzter Xetra-Handelstag bis 14 Uhr; um 20 Uhr MEZ Protokoll der Fed-Sitzung; um 22:01 Uhr MEZ beginnt die 48-stündige Feuerpause in der Ukraine."
+  },
+  {
+   "when": "Do 31.12.",
+   "cat": "agrar",
+   "text": "Antragsfrist im Reparatur-Vergleich mit John Deere; in Peking endet die Sitzung des Volkskongress-Ausschusses mit der ersten Lesung des KI-Gesetzes; Lemkens Kurzarbeit in Alpen läuft aus."
+  },
+  {
+   "when": "Fr 1.1.",
+   "cat": "tech",
+   "text": "Das US-Chip-Exportgesetz tritt in Kraft; in Deutschland steigt der Mindestlohn auf 14,60 Euro."
+  },
+  {
+   "when": "Mo 4.1.",
+   "cat": "tech",
+   "text": "Erster Medientag der CES in Las Vegas mit CES Unveiled, am 5. Januar folgen Pressekonferenzen unter anderem von Bosch, Siemens, LG und VW; zudem Frist für schriftliche Antworten der Regierung zu den Kuba-Angriffen an US-Senatoren."
+  },
+  {
+   "when": "Mi 6.1.",
+   "cat": "tech",
+   "text": "CES öffnet bis 9. Januar; ab 13 Uhr MEZ Betankungstest der Artemis-III-Rakete an Rampe 39B."
+  },
+  {
+   "when": "Mo 11.1.",
+   "cat": "agrar",
+   "text": "Global Forum for Food and Agriculture in Berlin bis 15. Januar, am 13. Januar Agrarministerkonferenz."
+  },
+  {
+   "when": "Fr 15.1.",
+   "cat": "agrar",
+   "text": "Internationale Grüne Woche in Berlin bis 24. Januar, Partnerland ist Niedersachsen; Landtechnikmesse Lamma in Birmingham folgt am 20. und 21. Januar."
+  }
+ ]
+}
