@@ -1,0 +1,758 @@
+{
+ "schema": 2,
+ "date": "2026-12-31",
+ "edition": "Donnerstagsausgabe · Meldungen der letzten 24 Stunden",
+ "brief": [
+  {
+   "cat": "tech",
+   "text": "Unbekannte haben bei Google Code von zwei Versionen der Gemini-4-Modelle aus einer Cloud-Testumgebung kopiert; ob auch Modellgewichte abgeflossen sind, lässt der Konzern offen."
+  },
+  {
+   "cat": "tech",
+   "text": "Die NASA hat erklärt, wie sie am 6. Januar mit einer verkürzten SLS-Rakete an Rampe 39B die Betankung für Artemis III probt, inklusive Countdown bis 30 Sekunden vor der Zündung."
+  },
+  {
+   "cat": "tech",
+   "text": "Die US-Luftfahrtbehörde FAA will für 254 GE-Passport-Triebwerke von Bombardier-Geschäftsreisejets ein Lebensdauerlimit für eine Turbinendichtung einführen, weil das Material zu stark kriechen könnte."
+  },
+  {
+   "cat": "tech",
+   "text": "Nach Samsung und Micron will laut Berichten auch SK hynix 2027 einen Prototyp bauen, bei dem der Arbeitsspeicher direkt auf den KI-Chip gestapelt wird."
+  },
+  {
+   "cat": "tech",
+   "text": "Der Energieversorger NRG baut für über 3 Milliarden Dollar ein 1,2-Gigawatt-Gaskraftwerk in Texas, das allein das Rechenzentrum eines KI-Konzerns versorgen soll."
+  },
+  {
+   "cat": "agrar",
+   "text": "Trump erklärt die geplante Verdopplung chinesischer Agrarkäufe in den USA für „tot“, an der Börse in Chicago geben Sojabohnen leicht nach."
+  },
+  {
+   "cat": "agrar",
+   "text": "Deutz-Fahr liefert 70 Traktoren 6180 TTV aus Lauingen an den Oberpfälzer Lohnunternehmer Köhl Harvest, einer der größten Einzelaufträge des Jahres in Deutschland."
+  },
+  {
+   "cat": "markt",
+   "text": "Der DAX hat das Börsenjahr 2026 mit 26.585 Punkten und einem Plus von 8,55 Prozent beendet, Bayer war mit über 50 Prozent der größte Gewinner, Rheinmetall mit minus 45 Prozent der größte Verlierer."
+  }
+ ],
+ "markets": {
+  "asOf": "DAX: Xetra-Schluss Mittwoch, 30.12.2026 (letzter Handelstag des Jahres). US-Indizes: Schluss Mittwoch, 30.12. Brent: Settlement 30.12. Bitcoin: Stand Donnerstag, 31.12., früher Morgen (Quellen weichen ab, Wert gerundet).",
+  "quotes": [
+   {
+    "name": "DAX",
+    "value": "26.585,06",
+    "chg": 0.35,
+    "sub": "Jahr 2026 +8,55 %"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7.331,44",
+    "chg": -0.84,
+    "sub": "Jahr rund +7 %"
+   },
+   {
+    "name": "Nasdaq Comp.",
+    "value": "24.729,82",
+    "chg": -0.83,
+    "sub": "Jahr +6,4 %"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "49.962,51",
+    "chg": -0.98,
+    "sub": "wieder unter 50.000"
+   },
+   {
+    "name": "Brent",
+    "value": "87,03 $",
+    "chg": -2.62,
+    "sub": "Jahr rund +43 %"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "rund 50.000 $",
+    "chg": 4.0,
+    "sub": "24 Std., ungefähr; Jahr rund −45 %"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": [
+      "KI",
+      "IT-Sicherheit"
+     ],
+     "title": "Einbruch bei Google: Code von Gemini-4-Modellen gestohlen",
+     "text": "Google hat bestätigt, dass ein Angreifer am 24. und 25. Dezember in eine abgeschottete Cloud-Testumgebung eingedrungen ist, in der Gemini-Modelle laufen. Er nutzte eine Schwachstelle im Zusammenhang mit den Zugangsdaten eines Mitarbeiters und kopierte Code von Versionen der beiden im November veröffentlichten Gemini-4-Modelle. Laut Google gibt es keine Hinweise auf manipulierte Modelle, Insider oder einen Zugriff auf Kunden-, Nutzer- oder Trainingsdaten. Offen bleibt, ob auch Modellgewichte abgeflossen sind; Fachleute wie Helen Toner drängen auf eine klare Antwort.",
+     "how": "Ein großes Sprachmodell besteht aus zwei Teilen: dem Code, der Training und Ausführung steuert, und den Gewichten, also Milliarden gelernter Zahlenwerte. Der Code allein verrät Architektur und Tricks, ist aber ohne Gewichte und ohne monatelanges, teures Training wenig wert. Wer die Gewichte hat, besitzt dagegen das fertige Modell.",
+     "why": "Die führenden KI-Modelle gehören zu den wertvollsten Industriegeheimnissen überhaupt. Der Fall dürfte die Debatte über Sicherheitsstandards für KI-Labore und über Exportkontrollen weiter anheizen; an der Börse legten Aktien von IT-Sicherheitsfirmen am Mittwoch deutlich zu.",
+     "sources": [
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+      },
+      {
+       "label": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Raumfahrt",
+      "Artemis"
+     ],
+     "title": "Artemis III: NASA probt die Betankung mit halber Rakete",
+     "text": "Seit dem 28. Dezember steht an Startrampe 39B in Florida eine verkürzte SLS-Rakete: Kernstufe und beide Feststoffbooster, aber ohne Oberstufen-Adapter und ohne Orion-Kapsel. Frühestens am 6. Januar soll sie vollgetankt werden. Getestet werden neu konstruierte Schnelltrennkupplungen für flüssigen Wasserstoff und Sauerstoff sowie geänderte Betankungsabläufe; die Tanks werden auf Flugdruck gebracht und auf Lecks geprüft.",
+     "how": "Flüssiger Wasserstoff ist minus 253 Grad kalt und besteht aus den kleinsten Molekülen überhaupt, er findet jede noch so feine Spalte. Beim Einfüllen schrumpfen Leitungen und Dichtungen, deshalb treten Lecks oft erst bei Betriebstemperatur auf. Bei Artemis I hatten genau solche Lecks an den Kupplungen den Start monatelang verzögert.",
+     "why": "Artemis III ist inzwischen ein rund 14-tägiger Testflug im Erdorbit, bei dem Bresnik, Douglas, Rubio und ESA-Astronaut Luca Parmitano das Andocken an Testversionen der Mondlander von SpaceX und Blue Origin erproben. Der Tanktest zeigt, ob die Rakete ihre bekannteste Schwachstelle in den Griff bekommen hat.",
+     "single": true,
+     "sources": [
+      {
+       "label": "NASA",
+       "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Luftfahrt",
+      "Triebwerke"
+     ],
+     "title": "FAA: Turbinendichtung im GE Passport kriecht zu stark",
+     "text": "Die US-Luftfahrtbehörde FAA hat am 30. Dezember eine Lufttüchtigkeitsanweisung für das Triebwerk GE Passport vorgeschlagen, das die Langstrecken-Geschäftsreisejets Bombardier Global 7500 und 8000 antreibt. Betroffen sind vier Varianten mit 254 Triebwerken an US-registrierten Flugzeugen. Die Zwischenstufendichtung am Hochdruckturbinenrotor habe eine unzureichende Kriechfestigkeit, im schlimmsten Fall drohe ein Triebwerksschaden, bei dem Teile das Gehäuse durchschlagen. Die FAA will die Dichtung auf 2.000 Flugzyklen ab Neuzustand begrenzen;",
+     "how": "Kriechen nennt man das langsame, bleibende Verformen eines Werkstoffs unter Dauerlast bei hoher Temperatur, oft weit unterhalb seiner Bruchfestigkeit. In der Hochdruckturbine ziehen Fliehkräfte an glühend heißen Bauteilen, über Tausende Stunden dehnen sie sich messbar. Ein Lebensdauerlimit tauscht das Teil aus, bevor die Verformung kritisch wird.",
+     "why": "Es ist schon der zweite Fall binnen Wochen, in dem eine Turbinendichtung bei GE nachgebessert werden muss, zuletzt beim 777X-Triebwerk GE9X. Er zeigt, wie sehr die Lebensdauer moderner Triebwerke von Werkstoffen an der Temperaturgrenze abhängt.",
+     "single": true,
+     "note": "Primärdokument der Behörde; Flugzeugtypen ergänzt",
+     "sources": [
+      {
+       "label": "Federal Register",
+       "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26571/airworthiness-directives-general-electric-company-ge-aerospace-engines"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Halbleiter",
+      "Speicher"
+     ],
+     "title": "Speicher wandert auf den KI-Chip: SK hynix zieht nach",
+     "text": "SK hynix will laut der koreanischen Zeitung Hankyung 2027 einen Prototyp von „sHBM“ bauen, bei dem DRAM-Chips direkt auf den Rechenchip gebondet werden statt daneben auf einem Zwischenträger zu sitzen. Im Verpackungswerk P&T6 in Cheongju werde dafür Prüftechnik installiert, kommerziell sei mit etwa 2030 zu rechnen. Passend dazu erwartet das Marktforschungshaus Counterpoint, dass die HBM-Nachfrage für maßgeschneiderte KI-Chips bis 2028 auf das 35-Fache steigt und Samsung 2027 mit 40 Prozent der Stückzahlen erstmals vor SK hynix liegt.",
+     "how": "Beim Hybrid-Bonding werden zwei Chips Kupferfläche auf Kupferfläche verschweißt, ohne die üblichen winzigen Lötkugeln. Das erlaubt Zehntausende Verbindungen auf kleinster Fläche und extrem kurze Signalwege. Die Herausforderung ist die Wärme: Der heiße Rechenchip sitzt direkt unter dem wärmeempfindlichen Speicher.",
+     "why": "Bei der KI-Inferenz mit langen Kontexten ist der Datentransport zwischen Speicher und Prozessor der Flaschenhals. Wer Speicher und Rechenwerk am engsten koppelt, gewinnt Energieeffizienz, das Rennen der drei Speicherhersteller entscheidet mit über die nächste Generation von KI-Beschleunigern.",
+     "note": "Berichte, vom Unternehmen nicht bestätigt",
+     "sources": [
+      {
+       "label": "TrendForce",
+       "url": "https://www.trendforce.com/news/2026/12/30/news-sk-hynix-reportedly-eyes-2027-shbm-prototype-joining-samsung-and-micron-in-3d-dram-race"
+      },
+      {
+       "label": "Seoul Economic Daily",
+       "url": "https://en.sedaily.com/economy/2026/12/30/samsung-investors-cheer-forecast-hbm-demand-to-jump-35-fold"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rechenzentren",
+      "Energie"
+     ],
+     "title": "Ein eigenes Gaskraftwerk für ein KI-Rechenzentrum",
+     "text": "Der US-Energiekonzern NRG baut in Texas ein Gaskraftwerk mit 1,2 Gigawatt Leistung, das ausschließlich ein Rechenzentrum eines nicht genannten großen Cloud- und KI-Anbieters versorgen soll. Die Investition liegt bei über 3 Milliarden Dollar, die volle Leistung soll Anfang 2030 bereitstehen. Das Kraftwerk wird trocken gekühlt und verdunstet daher kein Wasser.",
+     "how": "Bei der Trockenkühlung strömt Luft durch große Lamellen-Wärmetauscher, ähnlich einem Autokühler, statt Wasser in Kühltürmen zu verdunsten. Das spart Wasser, kostet aber Wirkungsgrad, denn Luft kühlt schlechter, und an heißen Tagen steigt die Temperatur am kalten Ende des Kraftwerksprozesses.",
+     "why": "1,2 Gigawatt entsprechen etwa einem großen Kernkraftwerksblock, für ein einziges Rechenzentrum. Der Trend zu eigenen Kraftwerken zeigt, dass das Stromnetz mit dem Wachstum der KI nicht mehr Schritt hält.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/article/nrg-energy-stock-climbs-on-new-texas-data-center-deal-with-major-hyperscaler-154707670.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Forschung",
+      "Physik"
+     ],
+     "title": "Magnetismus per Lichtblitz",
+     "text": "Physiker um Rupert Huber von der Universität Regensburg haben die Oberfläche eines eigentlich unmagnetischen Materials mit Lichtpulsen kurzzeitig magnetisiert. Starke Terahertz-Pulse treiben die Elektronen an der Oberfläche des topologischen Isolators Bismuttellurid hin und her, für Bruchteile einer Pikosekunde entsteht so Magnetismus, ganz ohne äußeres Magnetfeld. Die Richtung der Magnetisierung kehrt sich mit der Richtung des Lichtfelds um.",
+     "how": "Topologische Isolatoren leiten im Inneren keinen Strom, an der Oberfläche aber schon, und dort ist die Bewegungsrichtung eines Elektrons fest an seinen Spin gekoppelt. Schiebt das Lichtfeld die Elektronen in eine Richtung, richten sich auch ihre Spins aus, die Oberfläche wird für einen Moment zum Magneten.",
+     "why": "Schaltvorgänge im Terahertz-Takt wären rund tausendmal schneller als heutige Elektronik. Noch ist das reine Grundlagenforschung, ein Speicher oder Prozessor ist daraus nicht entstanden.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ingenieur.de",
+       "url": "https://www.ingenieur.de/physiker-erzeugen-magnetismus-mit-licht-was-das-fuer-computer-bedeutet-57108694-e7b3-4b24-aba9-62886e41ea11/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI"
+     ],
+     "title": "KI kurz notiert",
+     "points": [
+      "OpenAI schließt eine eigene Chipfabrik nicht aus: Hardware-Chef Richard Ho sagte dem Portal Semafor, man schließe diese Möglichkeit „absolut nicht aus“, nannte aber weder Plan noch Zeitrahmen. Laut The Information leiht Broadcom dem Cloudanbieter Oracle bis zu 15,7 Milliarden Dollar für den Kauf von mit OpenAI entwickelten Chips.",
+      "Laut New York Times haben SpaceX-Ingenieure über ein Jahr lang Modelle des Anbieters Anthropic genutzt, um xAIs Grok zu trainieren, was dessen Nutzungsbedingungen verbieten; die Grok-Trainer sind inzwischen dauerhaft gesperrt."
+     ],
+     "sources": [
+      {
+       "label": "Longbridge (Semafor/The Information)",
+       "url": "https://longbridge.com/en/news/310114000"
+      },
+      {
+       "label": "Electrek",
+       "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {
+      "label": "Luft- & Raumfahrt",
+      "text": "Boeing hat mit der Betankung des unbemannten Starliner-1 begonnen, Start mit einer Atlas V zur ISS frühestens am 19. Januar. Der Falcon-9-Start USSF-494 aus Vandenberg wurde wegen Wetters auf den 4. Januar verschoben; weltweit zählt ein Tracker 2026 bisher 311 Orbitalstarts.",
+      "sources": [
+       {
+        "label": "KeepTrack",
+        "url": "https://keeptrack.space/space-brief/space-brief-2026-12-30"
+       },
+       {
+        "label": "NASA",
+        "url": "https://www.nasa.gov/news/recently-published/"
+       }
+      ]
+     },
+     {
+      "label": "Batterien & E-Mobilität",
+      "text": "Stellantis verkauft seinen 49-Prozent-Anteil an den Batteriewerken StarPlus Energy in Kokomo, Indiana, für rund 760 Millionen Euro an Samsung SDI, das dort bereits stationäre Speicher fertigt. Teslas Cybercab fährt laut einem Test von MKBHD nicht auf Autobahnen, höchstens 50 Meilen pro Stunde und nicht unter minus 2 Grad.",
+      "sources": [
+       {
+        "label": "Euronews",
+        "url": "https://euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink"
+       },
+       {
+        "label": "Electrek",
+        "url": "https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/"
+       }
+      ]
+     },
+     {
+      "label": "KI & Chips",
+      "text": "TSMC soll 2027 laut Investorenerwartungen 80 bis 85 Milliarden Dollar investieren, nach 60 bis 64 Milliarden 2026; die Aktien der Anlagenbauer fallen wegen ihres China-Geschäfts dennoch. Zur CES ab 6. Januar wird Intels Core Ultra Series 4 „Nova Lake“ erwartet.",
+      "sources": [
+       {
+        "label": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/30/tsmc-could-spend-85-billion-in-2027-and-chip-equipment-stocks-are-crashing-anyway/"
+       },
+       {
+        "label": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/CES-2027-in-Las-Vegas-Dates-News-and-Product-Launches.1194081.0.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": [
+      "Agrarhandel",
+      "China"
+     ],
+     "title": "Trump: Chinas Mehrkäufe bei US-Agrargütern sind „tot“",
+     "text": "Präsident Trump lässt das Exportkontrollgesetz für KI-Chips ohne seine Unterschrift in Kraft treten und schrieb zugleich, China habe sich darauf vorbereitet, seine Käufe zu verdoppeln, „all das ist TOT“. Peking kündigte „entschlossene Gegenmaßnahmen“ an. China hat zwar fast seine gesamte Zusage von 25 Millionen Tonnen Soja für 2026/27 gekauft, schätzungsweise 10 bis 12 Millionen Tonnen sind aber noch nicht verschifft und könnten storniert oder verzögert werden. In Chicago fiel der meistgehandelte Sojakontrakt am Donnerstagmorgen um 0,08 Prozent auf 12,60 Dollar je Bushel, Mais auf 4,45 Dollar.",
+     "how": "An der Terminbörse in Chicago handeln Farmer, Händler und Fonds Lieferverträge für künftige Termine. Der Preis spiegelt Erwartungen: Drohen Großkäufer wie China wegzufallen, sinkt er schon, bevor eine einzige Ladung storniert ist. Wetterprobleme im Konkurrenzland Brasilien wirken dagegen preistreibend.",
+     "why": "Die Einkommen der US-Farmer bestimmen, wie viele Traktoren und Mähdrescher sie kaufen. Ein neuer Handelsstreit mit China würde die erhoffte Erholung des Landtechnikmarkts in Nordamerika 2027 gefährden.",
+     "sources": [
+      {
+       "label": "Farm Policy News",
+       "url": "https://farmpolicynews.illinois.edu/2026/12/expanded-china-farm-purchases-dead-after-ai-chip-crackdown-trump-says/"
+      },
+      {
+       "label": "Business Recorder (Reuters)",
+       "url": "https://www.brecorder.com/news/40456095/cbot-soybean-futures-slip"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Deutz-Fahr",
+      "Traktoren"
+     ],
+     "title": "70 Traktoren auf einen Schlag für Köhl Harvest",
+     "text": "SDF hat 70 Traktoren vom Typ Deutz-Fahr 6180 TTV an den Lohnunternehmer Köhl Harvest aus Deining in der Oberpfalz übergeben, gebaut im Werk Lauingen in Bayern. Das Unternehmen arbeitet seit 2013 eigenständig und bietet Bodenbearbeitung, Aussaat, Futterernte, Transporte und Winterdienst an. Alessandro Sapio, Geschäftsführer von SAME Deutz-Fahr Deutschland, sprach von einem „außergewöhnlichen Vertrauensbeweis“.",
+     "how": "Der 6180 TTV ist ein Sechszylinder-Traktor mit stufenlosem Getriebe. Dabei wird die Motorleistung auf einen mechanischen und einen hydrostatischen Zweig aufgeteilt und in einem Planetengetriebe wieder zusammengeführt; so lässt sich die Fahrgeschwindigkeit ohne Schaltstufen regeln, während der Motor im günstigsten Drehzahlbereich läuft.",
+     "why": "Große Lohnunternehmer kaufen zunehmend ganze Flotten und verhandeln entsprechend hart. Für Hersteller wie CLAAS mit dem Axion sind solche Kunden besonders wertvoll, weil sie neben dem Traktor auch Service, Telematik und Flottenmanagement brauchen.",
+     "single": true,
+     "sources": [
+      {
+       "label": "top agrar",
+       "url": "https://www.topagrar.com/technik/news/deutz-fahr-grossauftrag-von-kohl-harvest-b-20032286.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Erntetechnik",
+      "Innovation"
+     ],
+     "title": "Nexat drischt mit 1.100 PS in der kanadischen Prärie",
+     "text": "Auf der 12.000 Hektar großen Chute Farms nahe Moose Jaw in Saskatchewan ist ein Nexat-Trägerfahrzeug mit dem Erntemodul Nexco im Einsatz. Das System hat vier Raupenlaufwerke und zwei Dieselmotoren mit je 550 PS und dieselelektrischem Antrieb. Vorne arbeitet ein 15,24 Meter breites Bandschneidwerk MacDon FD250, der Korntank fasst bis zu 32.000 Liter und wird mit bis zu 650 Litern pro Sekunde entleert.",
+     "how": "Beim Nexat-Konzept trägt ein einziges Grundfahrzeug wechselnde Module: Bodenbearbeitung, Sämaschine, Pflanzenschutz und eben das Dreschwerk. Es fährt auf festen Spuren, sodass der Boden zwischen den Fahrgassen nie befahren wird. Der dieselelektrische Antrieb erlaubt, Laufwerke und Arbeitsorgane unabhängig voneinander und bedarfsgerecht anzutreiben.",
+     "why": "Das Konzept stellt den klassischen selbstfahrenden Mähdrescher infrage. Für CLAAS und Deere ist interessant, ob große Prärie-Betriebe Tragfahrzeug-Systeme mit Spurführung tatsächlich wirtschaftlich finden.",
+     "single": true,
+     "note": "Bericht stützt sich auf ein Video vom 15. Dezember",
+     "sources": [
+      {
+       "label": "top agrar",
+       "url": "https://www.topagrar.com/technik/news/nexat-mit-1100-ps-und-nexco-erntemodul-in-kanadischer-prarie-im-einsatz-20032610.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Agrarpolitik",
+      "Deutschland"
+     ],
+     "title": "Was sich für Landwirte ab Januar ändert",
+     "text": "Ab 1. Januar müssen berufliche Anwender Pflanzenschutzmaßnahmen elektronisch und maschinenlesbar aufzeichnen. Die Basisprämie der Gemeinsamen Agrarpolitik soll auf etwa 175 Euro je Hektar steigen, von rund 150 Euro, die Umverteilungsprämie für die ersten 40 Hektar auf etwa 83 Euro; endgültig ist das noch nicht. Der Mindestlohn steigt auf 14,60 Euro, die Minijob-Grenze auf 633 Euro, die Stromsteuer sinkt für 2027 auf 0,1 Cent je Kilowattstunde.",
+     "how": "Maschinenlesbar heißt, dass die Daten in einem strukturierten Format vorliegen müssen, nicht als Papier oder eingescanntes PDF. Moderne Spritzen mit ISOBUS-Steuerung und Telematik können Mittel, Menge, Fläche und Zeitpunkt automatisch protokollieren und exportieren.",
+     "why": "Die Dokumentationspflicht ist ein Schub für Farm-Management-Software und vernetzte Technik.",
+     "single": true,
+     "note": "Meldung vom 23. Dezember, gilt ab Freitag",
+     "sources": [
+      {
+       "label": "top agrar",
+       "url": "https://www.topagrar.com/betriebsleitung/news/pramien-minijobs-und-stromsteuer-das-andert-sich-2027-fur-landwirte-20032070.html"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {
+      "label": "John Deere",
+      "text": "Die Aktie hat 2026 rund 38 Prozent zugelegt; für 2027 erwartet Deere 4,5 bis 5,25 Milliarden Dollar Gewinn und sieht den Tiefpunkt des Zyklus erreicht, Analysten nennen den China-Streit als Risiko. Zwei X9 1000 arbeiten in Kanada neben dem Nexat.",
+      "sources": [
+       {
+        "label": "Trefis",
+        "url": "https://www.trefis.com/stock/de/articles/638366/deere-stock-a-new-trade-fight-with-china-could-hit-it-hard/2026-12-29"
+       }
+      ]
+     },
+     {
+      "label": "CNH · Case IH · New Holland · STEYR",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "AGCO · Fendt · Massey Ferguson · Valtra",
+      "text": "Keine neue Meldung; auf der Lamma am 20. und 21. Januar zeigt Massey Ferguson erstmals den MF 7S Mark 2 und Valtra die neue T-Serie, beide mit 170 bis 245 PS.",
+      "sources": [
+       {
+        "label": "top agrar",
+        "url": "https://www.topagrar.com/technik/news/das-sind-die-spannenden-landtechnikneuheiten-auf-der-lamma-2027-20032235.html"
+       }
+      ]
+     },
+     {
+      "label": "Kubota",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "Krone",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "SDF · Deutz-Fahr",
+      "text": "70 Traktoren 6180 TTV für Köhl Harvest (siehe oben).",
+      "sources": [
+       {
+        "label": "top agrar",
+        "url": "https://www.topagrar.com/technik/news/deutz-fahr-grossauftrag-von-kohl-harvest-b-20032286.html"
+       }
+      ]
+     },
+     {
+      "label": "CLAAS",
+      "text": "Keine neue Meldung über die bereits berichtete Investition in Harsewinkel hinaus.",
+      "quiet": true
+     }
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": [
+      "DAX",
+      "Jahresbilanz"
+     ],
+     "title": "DAX schließt 2026 mit 8,5 Prozent Plus",
+     "text": "Am letzten Handelstag des Jahres ist der DAX um 0,35 Prozent auf 26.585,06 Punkte gestiegen, auf Jahressicht steht ein Plus von 8,55 Prozent; den Rekord von 27.001,67 Punkten hatte er im November erreicht. Größter Gewinner war Bayer mit 50,6 Prozent, nachdem ein US-Richter den milliardenschweren Roundup-Vergleich gebilligt hatte, gefolgt von Deutscher Börse und Symrise mit je rund 46 und 45 Prozent. Am Ende stehen Rheinmetall mit minus 44,7 Prozent nach mehreren Prognosesenkungen sowie die Autobauer Mercedes-Benz, VW und BMW mit Verlusten um 33 Prozent.",
+     "why": "Das Jahr war gespalten: Versorger, Chemie und Chips gewannen, Autos und Rüstung verloren. Für die Industrie, die an der Autobranche hängt, ist das kein gutes Vorzeichen für 2027.",
+     "sources": [
+      {
+       "label": "onvista (Reuters)",
+       "url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
+      },
+      {
+       "label": "news.de (dpa)",
+       "url": "https://www.news.de/wirtschaft/860306020/die-tops-und-flops-im-dax-2026-boerse-news-der-dpa-aktuell-zu-dax/1/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Fed",
+      "Zinsen"
+     ],
+     "title": "Fed-Protokoll: Weitere Zinserhöhungen 2027 erwartet",
+     "text": "Das am Mittwoch veröffentlichte Protokoll der Fed-Sitzung vom 8. und 9. Dezember zeigt, dass „fast alle“ Teilnehmer 2027 weitere Zinserhöhungen erwarten, die Projektionen schwanken zwischen zwei und drei Schritten. Im Dezember hatte die Notenbank unter Kevin Warsh den Leitzins einstimmig auf 4,00 bis 4,25 Prozent angehoben, die zweite Erhöhung des Jahres. Die meisten Mitglieder sehen die Fortschritte bei der Inflation als „ins Stocken geraten“: Der PCE-Preisindex stieg bis November um 3,8 Prozent.",
+     "why": "Steigende Zinsen verteuern Investitionen und Maschinenfinanzierungen, in den USA auch für Farmer. Die Rendite zehnjähriger US-Anleihen liegt inzwischen über 5 Prozent.",
+     "sources": [
+      {
+       "label": "Axios",
+       "url": "https://www.axios.com/2026/12/30/fed-minutes-inflation-rate-hikes"
+      },
+      {
+       "label": "Business Standard",
+       "url": "https://www.business-standard.com/world-news/fed-december-minutes-signal-more-rate-hikes-in-2027-amid-inflation-concern-126123100141_1.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Wall Street",
+      "Tech-Aktien"
+     ],
+     "title": "Wall Street: Dritter Verlusttag, Sicherheitsaktien gefragt",
+     "text": "Die US-Börsen haben am Mittwoch den dritten Tag in Folge verloren, der Dow Jones fiel unter 50.000 Punkte. Nvidia gab 2,5 Prozent nach und liegt auf Jahressicht rund 27 Prozent im Minus. Nach dem Datendiebstahl bei Google waren IT-Sicherheitsfirmen gefragt: CrowdStrike stieg um 3,4, Rubrik um 10,2 Prozent. Heute ist der letzte Handelstag des Jahres.",
+     "sources": [
+      {
+       "label": "Finance in Time",
+       "url": "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived"
+      },
+      {
+       "label": "Eurasia Business News",
+       "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Öl",
+      "Rohstoffe"
+     ],
+     "title": "Ölpreis fällt kräftig, Jahresplus bleibt bei 43 Prozent",
+     "text": "Brent fiel am Mittwoch um 2,6 Prozent auf 87,03 Dollar je Barrel, die US-Sorte WTI um 3,3 Prozent auf 76,36 Dollar. Auslöser war ein unerwarteter Anstieg der US-Rohölvorräte um 5 Millionen Barrel, erwartet worden war ein Rückgang. Auf Jahressicht liegt Brent rund 43 Prozent im Plus, der stärkste Anstieg seit fünf Jahren; der Höchststand lag im April bei 126,41 Dollar.",
+     "sources": [
+      {
+       "label": "OK Energy Today",
+       "url": "https://okenergytoday.com/2026/12/oil-prices-dropped-another-3/"
+      },
+      {
+       "label": "AIR News",
+       "url": "https://www.airnews.in/articles/ececa6fbae-brent-ends-2026-up-43-at-87-after-april-peak-of-126-41"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Industrie",
+      "Autobranche"
+     ],
+     "title": "Börsenkonzerne: Gewinne sinken das dritte Jahr in Folge",
+     "text": "Die 100 größten börsennotierten Unternehmen Deutschlands ohne Banken und Versicherungen haben ihren Umsatz in den ersten neun Monaten 2026 laut einer EY-Studie um 3 Prozent auf rund 1,57 Billionen Euro gesteigert, das operative Ergebnis sank aber leicht auf etwa 109 Milliarden Euro, zum dritten Mal in Folge. Besonders hart traf es die Autoindustrie: Umsatz minus 4 Prozent, operatives Ergebnis minus 33 Prozent, Beschäftigung minus 5,6 Prozent.",
+     "why": "Die Schwäche der Autobranche trifft Zulieferer und Maschinenbau gleichermaßen.",
+     "single": true,
+     "sources": [
+      {
+       "label": "retail-news.de (EY)",
+       "url": "https://retail-news.de/deutsche-boersenkonzerne-umsatz-gewinn-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": [
+      "USA",
+      "Kuba"
+     ],
+     "title": "Kuba: 13 Staaten stützen die USA, die EU ist uneins",
+     "text": "Nach den US-Luftangriffen auf eine Marinewerft und Lagerhallen in Havanna in der Nacht zum 28. Dezember haben die USA und 13 Staaten der Region, darunter Argentinien, Panama und Peru, in einer Erklärung die amerikanischen Sicherheitsbedenken unterstützt. Präsident Trump wirft Kuba vor, heimlich Angriffsdrohnen und Raketen zu entwickeln, Havanna bestreitet das und hat die diplomatischen Beziehungen abgebrochen sowie Rückführungsflüge aus den USA ausgesetzt. Der UN-Sicherheitsrat war ohne Ergebnis geblieben. Eine gemeinsame EU-Erklärung scheiterte laut Reuters an der Slowakei.",
+     "sources": [
+      {
+       "label": "Fox News",
+       "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30"
+      },
+      {
+       "label": "Dawn",
+       "url": "https://www.dawn.com/news/2054345/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Ukraine",
+      "Waffenruhe"
+     ],
+     "title": "Neujahrs-Waffenruhe in Kraft, Gespräche im Januar",
+     "text": "Seit Mittwoch, 22:01 Uhr MEZ, gilt in der Ukraine die zweite von drei US-vermittelten 48-stündigen Feuerpausen, sie endet am Neujahrsabend um 22:01 Uhr; eine dritte ist für den 6. und 7. Januar geplant. In der Nacht davor griff Russland laut ukrainischer Luftwaffe mit 15 ballistischen Raketen, 40 Marschflugkörpern und rund 350 Drohnen an, in mehreren Städten fiel der Strom aus. Nach einem Telefonat von Putin und Trump kündigte der Kreml eine neue Verhandlungsrunde im Januar in Abu Dhabi an.",
+     "sources": [
+      {
+       "label": "Meduza",
+       "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
+      },
+      {
+       "label": "Meduza",
+       "url": "https://meduza.io/en/news/2026/12/30/kremlin-announces-new-round-of-ukraine-peace-talks-in-january-after-putin-calls-trump"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Iran",
+      "Schifffahrt"
+     ],
+     "title": "Straße von Hormus bleibt ein Nadelöhr",
+     "text": "Durch die Straße von Hormus fahren weiterhin rund 80 Prozent weniger Schiffe als vor dem Krieg, in der Woche bis 23. Dezember zählte die britische Seesicherheitsbehörde UKMTO 176 Passagen. Zuletzt wurde ein Tanker bei der Einfahrt von einem Projektil getroffen, ein indischer Seemann kam bei einem Drohnenangriff ums Leben. Trump sagt, Iran wolle einen Deal, Teheran fordert zuvor ein Ende der Sanktionen und der US-Seeblockade.",
+     "note": "Quellenlage dünn, Angaben teils nicht unabhängig bestätigt",
+     "sources": [
+      {
+       "label": "Straits Live",
+       "url": "https://straits.live/briefs/2026-12-30"
+      },
+      {
+       "label": "Around Prague",
+       "url": "https://aroundprague.cz/en/news/world/iran-news-today-december-30-2026-trump-blames-u-s-divisions-for-no-deal-irgc"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Außerdem"
+     ],
+     "title": "Außerdem",
+     "points": [
+      "Der jährliche Pentagon-Bericht zu Chinas Militär hält fest, dass die Volksbefreiungsarmee 2025 Elemente einer Blockade Taiwans geübt hat; die Zahl der Atomsprengköpfe liege bei 600 bis 700.",
+      "Putin hat eingeräumt, dass ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen ist, und spricht von einem technischen Defekt; Polens Premier Tusk bestätigt, dass eine über Weihnachten in Polen abgestürzte Drohne russisch war.",
+      "In den Niederlanden gilt zu Silvester erstmals ein Verbot privaten Feuerwerks."
+     ],
+     "sources": [
+      {
+       "label": "ClickOnDetroit (AP)",
+       "url": "https://www.clickondetroit.com/news/world/2026/12/30/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/"
+      },
+      {
+       "label": "Devdiscourse (Reuters)",
+       "url": "https://www.devdiscourse.com/article/international/4026706-reuters-world-news-summary"
+      },
+      {
+       "label": "t-online",
+       "url": "https://www.t-online.de/nachrichten/deutschland/gesellschaft/id_101597210/silvester-2026-2027-das-erwartet-die-polizei-durch-boeller-in-diesem-jahr.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": [
+      "Bundesregierung"
+     ],
+     "title": "Merz: „Lassen wir nicht zu, dass die Spaltung unser Land prägt“",
+     "text": "In seiner Neujahrsansprache, die heute um 19:15 Uhr im ZDF läuft, bittet Bundeskanzler Friedrich Merz um Geduld mit der Demokratie und will radikalen Kräften, Fremdenfeindlichkeit und Antisemitismus keinen Raum lassen. Reformen bei Gesundheit, Pflege und Rente kämen „in vielen kleinen Schritten“.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Leverkusen"
+     ],
+     "title": "Hauseinsturz in Leverkusen: Acht Tote",
+     "text": "Nach dem Einsturz eines Mehrfamilienhauses im Leverkusener Stadtteil Alkenrath am 28. Dezember ist am Mittwoch der letzte Vermisste tot geborgen worden, die Zahl der Toten stieg auf acht, darunter ein siebenjähriges Mädchen. Polizei und Staatsanwaltschaft ermitteln gegen einen 56-jährigen Bewohner wegen des Verdachts, eine Sprengstoffexplosion mit Todesfolge herbeigeführt zu haben; er liegt in kritischem Zustand im Krankenhaus. Oberbürgermeister Stefan Hebbel bittet, auf Silvesterfeuerwerk zu verzichten.",
+     "sources": [
+      {
+       "label": "t-online",
+       "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101596586/hauseinsturz-in-leverkusen-schwerer-verdacht-wird-laut-opfer-zahl-steigt.html"
+      },
+      {
+       "label": "HASEPOST",
+       "url": "https://hasepost.de/hauseinsturz-in-leverkusen-acht-tote-ermittlungen-laufen-792701/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Wetter",
+      "Silvester"
+     ],
+     "title": "Silvester mit Graupel, Gewittern und Sturmböen",
+     "text": "Der Deutsche Wetterdienst erwartet für den Silvestertag regional Schauer, Graupel und kurze Gewitter, im Harz und im Erzgebirge Schnee, auf dem Brocken sind Orkanböen über 100 km/h möglich. In Berlin sind 4.000 Polizisten im Einsatz. Laut Forsa sind 63 Prozent der Deutschen für ein Verbot privaten Feuerwerks, die Innenministerkonferenz konnte sich darauf nicht einigen.",
+     "sources": [
+      {
+       "label": "Berliner Zeitung",
+       "url": "https://www.berliner-zeitung.de/article/schnee-gewitter-und-boeen-von-ueber-100-kmh-das-wetter-dreht-zu-silvester-auf-10746803"
+      },
+      {
+       "label": "t-online",
+       "url": "https://www.t-online.de/nachrichten/deutschland/gesellschaft/id_101597210/silvester-2026-2027-das-erwartet-die-polizei-durch-boeller-in-diesem-jahr.html"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": [
+   "Thermodynamik",
+   "Energie",
+   "Grundlagen"
+  ],
+  "title": "Entropie: Warum die Zeit nur in eine Richtung läuft",
+  "lede": "Heute Nacht zerfällt ein Jahr in Rauch und Funken, und kein Mensch hat je gesehen, wie sich eine abgebrannte Silvesterrakete wieder zusammensetzt. Dass manche Vorgänge nur in eine Richtung laufen, ist kein Zufall, sondern Physik: Sie heißt Entropie. Sie erklärt, warum Wärme nie von selbst vom Kalten ins Warme fließt, warum jeder Motor Abwärme braucht und warum nicht jede Kilowattstunde Wärme gleich viel wert ist.",
+  "numbers": [
+   {
+    "value": "+0,83 J/K",
+    "label": "Entropiezuwachs, wenn 1 kJ Wärme von 127 °C auf 27 °C übergeht"
+   },
+   {
+    "value": "10,6 kJ",
+    "label": "Arbeitsfähigkeit, die verloren geht, wenn man 1 Liter 80-grädiges mit 1 Liter 20-grädigem Wasser mischt"
+   },
+   {
+    "value": "≈ 9 %",
+    "label": "Anteil der Wärme in 80 °C warmem Wasser, der sich bei 20 °C Umgebung höchstens in Arbeit verwandeln lässt"
+   },
+   {
+    "value": "62 % / 19 %",
+    "label": "Carnot-Grenze für Abgas mit 500 °C und Kühlwasser mit 90 °C bei 20 °C Umgebung"
+   }
+  ],
+  "parts": [
+   {
+    "heading": "Energie geht nie verloren, aber sie verliert an Wert",
+    "text": "Der erste Hauptsatz der Thermodynamik sagt: Energie bleibt erhalten. Wenn ein Traktor einen Liter Diesel verbrennt, ist die Energie danach nicht weg, sie steckt in warmem Abgas, warmem Kühlwasser, erwärmter Luft und ein wenig im Boden, den der Pflug bewegt hat. Und doch kann man mit dieser Energie nichts mehr anfangen, denn sie ist über die Umgebung verteilt und kaum wärmer als ihre Umgebung. Was möglich ist und was nicht, regelt erst der zweite Hauptsatz, und seine Hauptfigur ist die Entropie."
+   },
+   {
+    "heading": "Was Entropie misst",
+    "text": "Rudolf Clausius führte die Entropie 1865 als Rechengröße ein: Fließt eine Wärmemenge Q bei der absoluten Temperatur T in einen Körper, so steigt seine Entropie um Q geteilt durch T. Der Clou steckt im Nenner. Gibt ein heißer Körper mit 400 Kelvin, also 127 Grad Celsius, ein Kilojoule Wärme ab, verliert er 2,5 Joule pro Kelvin Entropie. Nimmt ein kühler Körper mit 300 Kelvin dasselbe Kilojoule auf, gewinnt er 3,33 Joule pro Kelvin. Unterm Strich hat die Entropie um 0,83 Joule pro Kelvin zugenommen. Der umgekehrte Weg würde sie senken, und das verbietet der zweite Hauptsatz."
+   },
+   {
+    "heading": "Boltzmann: Unordnung heißt Wahrscheinlichkeit",
+    "text": "Was steckt anschaulich dahinter? Ludwig Boltzmann zeigte, dass Entropie zählt, auf wie viele Arten die Teilchen eines Systems angeordnet sein können, ohne dass man von außen einen Unterschied bemerkt. Ein Gas, das sich im ganzen Raum verteilt, hat unvorstellbar viel mehr mögliche Anordnungen als eines, das sich in einer Ecke drängt. Der Zeitpfeil, den wir erleben, ist also ein statistischer: Systeme wandern von wenigen möglichen Zuständen zu sehr vielen, nie umgekehrt."
+   },
+   {
+    "heading": "Exergie: der nutzbare Teil der Energie",
+    "text": "Ingenieure übersetzen Entropie in eine handfestere Größe, die Exergie. Sie gibt an, wie viel Arbeit man aus einer Energiemenge im Zusammenspiel mit der Umgebung höchstens gewinnen kann. Ein Liter Wasser von 80 Grad enthält gegenüber 20 Grad Umgebung rund 251 Kilojoule Wärme, aber nur etwa 23 Kilojoule Exergie, gut 9 Prozent. Der Rest ist Anergie, Energie ohne Arbeitsfähigkeit. Je heißer eine Wärmequelle ist, desto größer ist ihr Exergieanteil, deshalb sind 500 Grad heißes Abgas wertvoller als die gleiche Wärmemenge im 90 Grad warmen Kühlwasser."
+   },
+   {
+    "heading": "Jede Reibung, jedes Mischen kostet",
+    "text": "Der Satz von Gouy und Stodola macht die Rechnung komplett: Die verlorene Arbeit ist gleich der Umgebungstemperatur mal der erzeugten Entropie. Im Beispiel mit dem einen Kilojoule Wärme, das von 400 auf 300 Kelvin fließt, gehen bei 300 Kelvin Umgebung genau 250 Joule Arbeitsfähigkeit unwiederbringlich verloren. Mischt man einen Liter 80 Grad warmes mit einem Liter 20 Grad kaltem Wasser, entstehen zwei Liter mit 50 Grad, die Energie ist vollständig erhalten. Doch die Entropie wächst um 36 Joule pro Kelvin, und rund 10,6 Kilojoule Arbeitsfähigkeit sind dahin."
+   },
+   {
+    "heading": "Warum das für Maschinenbauer zählt",
+    "text": "Ein guter Konstrukteur jagt daher nicht nur Energieverluste, sondern Entropiequellen: Wärmetauscher mit kleinen Temperaturdifferenzen und großen Flächen, Pumpen und Turbinen ohne Strömungsablösung, Hydraulik ohne unnötige Drosselung. Auch der Carnot-Wirkungsgrad und die Wärmepumpe aus früheren Ausgaben folgen aus diesem einen Prinzip."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Entropieänderung (Clausius)",
+    "expr": "dS = δQ_{rev} / T",
+    "legend": "S Entropie in J/K, δQ_{rev} reversibel übertragene Wärme in J, T absolute Temperatur in K"
+   },
+   {
+    "label": "Zweiter Hauptsatz",
+    "expr": "ΔS_{gesamt} ≥ 0",
+    "legend": "Im abgeschlossenen System nimmt die Entropie nie ab; Gleichheit nur bei idealen, umkehrbaren Prozessen"
+   },
+   {
+    "label": "Boltzmann",
+    "expr": "S = k_{B} · ln W",
+    "legend": "k_{B} = 1,381 · 10^{-23} J/K Boltzmann-Konstante, W Zahl der möglichen Mikrozustände"
+   },
+   {
+    "label": "Verlorene Arbeit (Gouy-Stodola)",
+    "expr": "W_{verl} = T_{0} · S_{erz}",
+    "legend": "T_{0} Umgebungstemperatur in K, S_{erz} im Prozess erzeugte Entropie in J/K"
+   }
+  ],
+  "practice": {
+   "heading": "Im Traktor und im Mähdrescher",
+   "text": "Ein moderner Traktordiesel setzt gut 40 Prozent der Kraftstoffenergie in Arbeit um, der Rest verlässt den Motor als Wärme, grob je zur Hälfte im Abgas und im Kühlwasser. Thermodynamisch sind beide sehr verschieden: Abgas mit 500 Grad könnte bei 20 Grad Umgebung theoretisch noch bis zu 62 Prozent seiner Wärme in Arbeit verwandeln, Kühlwasser mit 90 Grad nur 19 Prozent. Deshalb nutzt der Turbolader das Abgas, und deshalb sind Konzepte zur Abwärmenutzung mit einem Dampfkreislauf fast immer auf der Abgasseite angesiedelt."
+  },
+  "takeaway": "Energie bleibt immer erhalten, ihr Wert aber nicht: Entropie misst, wie viel Arbeitsfähigkeit bei jedem realen Vorgang unwiederbringlich verloren geht. Gute Technik erkennt man daran, dass sie wenig davon erzeugt.",
+  "sources": [
+   {
+    "label": "Wikipedia: Entropie",
+    "url": "https://de.wikipedia.org/wiki/Entropie"
+   },
+   {
+    "label": "Wikipedia: Exergie",
+    "url": "https://de.wikipedia.org/wiki/Exergie"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "when": "Fr 1.1.",
+   "cat": "tech",
+   "text": "Das US-Exportkontrollgesetz für KI-Chips tritt in Kraft; in Deutschland steigen Mindestlohn (14,60 Euro) und Deutschlandticket-Preis, Landwirte müssen Pflanzenschutz elektronisch dokumentieren. Um 22:01 Uhr MEZ endet die Waffenruhe in der Ukraine."
+  },
+  {
+   "when": "Mo 4.1.",
+   "cat": "tech",
+   "text": "Neuer Termin für den Falcon-9-Start USSF-494 aus Vandenberg (01:11 Uhr MEZ); Medientage der CES beginnen."
+  },
+  {
+   "when": "Di 5.1.",
+   "cat": "markt",
+   "text": "Vorläufige Inflationsrate für Dezember vom Statistischen Bundesamt um 14 Uhr, die Länderwerte ab 10 Uhr."
+  },
+  {
+   "when": "Mi 6.1.",
+   "cat": "tech",
+   "text": "CES in Las Vegas öffnet bis 9. Januar; frühester Termin für den Betankungstest der Artemis-III-Rakete an Rampe 39B; dritte 48-Stunden-Feuerpause in der Ukraine geplant (6./7.1.)."
+  },
+  {
+   "when": "Fr 8.1.",
+   "cat": "markt",
+   "text": "US-Arbeitsmarktbericht für Dezember um 14:30 Uhr MEZ."
+  },
+  {
+   "when": "Mo 11.1.",
+   "cat": "agrar",
+   "text": "Global Forum for Food and Agriculture in Berlin bis 15. Januar, am 13. Januar Agrarministerkonferenz; am 14. Januar Jahresausblick von TSMC."
+  },
+  {
+   "when": "Fr 15.1.",
+   "cat": "agrar",
+   "text": "Internationale Grüne Woche in Berlin bis 24. Januar, Partnerland Niedersachsen; am 19. Januar frühester Starttermin für Boeings Starliner-1, am 20. und 21. Januar Landtechnikmesse Lamma in Birmingham."
+  }
+ ]
+}
