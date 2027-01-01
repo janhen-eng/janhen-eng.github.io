@@ -1,0 +1,760 @@
+{
+ "schema": 2,
+ "date": "2027-01-01",
+ "edition": "Freitagsausgabe · Neujahr · Meldungen der letzten 24 Stunden",
+ "brief": [
+  {
+   "cat": "tech",
+   "text": "Fünf US-Behörden nennen erstmals die Verschlüsselungsverfahren, die nach Entdeckungen von KI-Laboren am stärksten gefährdet sind: DSA, veraltete Diffie-Hellman-Gruppen und paarungsbasierte Kryptografie sollen sofort ersetzt werden, P-256 und Ed25519 schneller als geplant."
+  },
+  {
+   "cat": "tech",
+   "text": "Die US-Regulierungsbehörde FCC erlaubt dem Start-up Starcloud bis zu 88.000 Satelliten, die im Orbit als Rechenzentren arbeiten sollen, die zweite solche Genehmigung nach SpaceX."
+  },
+  {
+   "cat": "tech",
+   "text": "Der Versorger Xcel Energy baut für einen nicht genannten Hyperscaler rund 4.400 Megawatt neue Kraftwerksleistung und investiert dafür etwa 8 Milliarden Dollar, abgesichert durch einen 20-Jahres-Vertrag."
+  },
+  {
+   "cat": "tech",
+   "text": "Die NASA fördert in der zweiten Phase einen Venus-Ballon, der sein Traggas selbst aus dem Kohlendioxid der Venusatmosphäre nachproduziert und so im Prinzip unbegrenzt schweben könnte."
+  },
+  {
+   "cat": "tech",
+   "text": "China bestätigt offiziell einen Rekord von 99 Raketenstarts im Jahr 2026, davon 66 kommerzielle; 2027 sollen es mehr als 100 werden."
+  },
+  {
+   "cat": "agrar",
+   "text": "Seit dem 30. Dezember gilt die EU-Entwaldungsverordnung; für die meisten deutschen Rinderhalter, Sojaanbauer und Waldbesitzer werden die Pflichten aber erst ab Mitte 2027 praktisch relevant."
+  },
+  {
+   "cat": "agrar",
+   "text": "Sojabohnen in Chicago steuern auf ein Jahresplus von gut 20 Prozent zu, Weizen und Mais auf ihre ersten Jahresgewinne seit vier Jahren."
+  },
+  {
+   "cat": "markt",
+   "text": "Brent ist am letzten Handelstag des Jahres um 7,1 Prozent auf 90,33 Dollar gesprungen, weil Trump neue Angriffe auf Iran erwägt; er selbst sagt inzwischen, es sei „nichts unmittelbar“ geplant."
+  }
+ ],
+ "markets": {
+  "asOf": "DAX: Xetra-Schluss Mittwoch, 30.12.2026 (am 31.12. und heute kein Handel). US-Indizes: Schluss Donnerstag, 31.12.2026. Brent: Settlement 31.12. Bitcoin: Jahresschluss 31.12. laut Coinbase, gerundet. Nächster Handelstag: Montag, 4. Januar.",
+  "quotes": [
+   {
+    "name": "DAX",
+    "value": "26.585,06",
+    "chg": 0.35,
+    "sub": "Jahr 2026 +8,55 %"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7.265,61",
+    "chg": -0.9,
+    "sub": "Jahr +6,1 %"
+   },
+   {
+    "name": "Nasdaq Comp.",
+    "value": "24.493,17",
+    "chg": -0.96,
+    "sub": "Jahr +5,4 %"
+   },
+   {
+    "name": "Dow Jones",
+    "value": "49.520,78",
+    "chg": -0.88,
+    "sub": "Jahr +3,0 %"
+   },
+   {
+    "name": "Brent",
+    "value": "90,33 $",
+    "chg": 7.13,
+    "sub": "Jahr rund +47 %"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "rund 49.300 $",
+    "chg": null,
+    "sub": "Jahr 2026 −43,6 %"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "cat": "tech",
+   "items": [
+    {
+     "tags": [
+      "IT-Sicherheit",
+      "KI"
+     ],
+     "title": "Diese Verschlüsselung soll zuerst weg",
+     "text": "NSA, CISA, die Normungsbehörde NIST, das Büro des Nationalen Cyber-Direktors und der Geheimdienstkoordinator ODNI haben am Mittwoch in einer gemeinsamen Erklärung konkretisiert, welche Verfahren nach den im Dezember gemeldeten Entdeckungen von KI-Laboren am stärksten gefährdet sind. Sofort ersetzt werden sollen der Signaturalgorithmus DSA, veraltete Diffie-Hellman-Gruppen und paarungsbasierte Elliptische-Kurven-Kryptografie. Schneller als geplant abgelöst werden sollen elliptische Kurven über Primkörpern unterhalb von P-384, darunter die weit verbreiteten P-256 und Ed25519. NIST erklärt Kurven unter 384 Bit ab sofort für veraltet und will sie ab 2028 bis auf Altanwendungen verbieten; RSA und größere Kurven gelten ab Anfang 2029 als veraltet.",
+     "how": "Fast jede sichere Internetverbindung beruht auf Public-Key-Verfahren: Zwei Rechner einigen sich über eine mathematische Einwegfunktion auf einen gemeinsamen Schlüssel, und Zertifikate beweisen per Signatur, wer am anderen Ende sitzt. Bei elliptischen Kurven wie P-256 ist die Einwegfunktion das wiederholte Addieren eines Punktes auf einer Kurve; rückwärts zu rechnen, wie oft addiert wurde, gilt als praktisch unmöglich. Findet jemand eine Abkürzung, fällt die Sicherheit. Post-Quanten-Verfahren wie ML-KEM nutzen stattdessen Gitterprobleme.",
+     "why": "Die genauen Schwachstellen bleiben geheim, aber die Behörden ziehen den Fahrplan für den Umstieg deutlich vor. Das betrifft Webserver, VPNs, Industrie-Steuerungen und Telematik gleichermaßen; Google Chrome vertraut Zertifizierungsstellen mit P-256-Schlüsseln schon ab 15. März 2027 nicht mehr. OpenAI und Anthropic haben ihre eigene Umstellung auf die erste Jahreshälfte 2027 vorgezogen.",
+     "sources": [
+      {
+       "label": "SecurityWeek",
+       "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
+      },
+      {
+       "label": "The Inference",
+       "url": "https://theinference.org/article/five-us-agencies-name-the-encryption-ai-puts-at-risk-and-date-the-bill-to-2027"
+      },
+      {
+       "label": "Dark Reading",
+       "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rechenzentren",
+      "Raumfahrt"
+     ],
+     "title": "88.000 Rechenzentren im Orbit genehmigt",
+     "text": "Die FCC hat dem US-Start-up Starcloud unter Auflagen erlaubt, bis zu 88.000 Satelliten als Rechenzentren zu betreiben, verteilt auf fünf je 50 Kilometer breite sonnensynchrone Bahnschalen in 600 bis 850 Kilometer Höhe. Die Satelliten sollen untereinander vor allem per Laser kommunizieren; Funk im Ka-Band ist nur für Reserve und Telemetrie vorgesehen. Der erste Satellit muss bis Ende 2033 in Betrieb sein, die Hälfte bis Ende 2038 und alle bis Ende 2040. Einsprüche, unter anderem der Organisation DarkSky International, wies die Behörde zurück.",
+     "how": "Auf einer sonnensynchronen Dämmerungsbahn liefern Solarzellen fast ununterbrochen Strom, weil der Satellit kaum in den Erdschatten taucht. Die Abwärme der Chips muss allerdings vollständig über Radiatoren abgestrahlt werden, denn im Vakuum gibt es weder Konvektion noch Kühlwasser.",
+     "why": "Es ist nach SpaceX im November die zweite Genehmigung dieser Art; Rechenzentren am Boden stoßen zunehmend auf Widerstand wegen Strom- und Wasserbedarf. Starcloud wirbt mit Energiekosten von umgerechnet rund 0,5 Cent pro Kilowattstunde, das ist eine Unternehmensangabe. Bisher ist erst ein Testsatellit geflogen.",
+     "note": "Kostenangabe des Unternehmens",
+     "sources": [
+      {
+       "label": "Fox Business",
+       "url": "https://www.foxbusiness.com/fox-news-air-space/fcc-approves-starclouds-88000-satellite-constellation-orbital-data-centers"
+      },
+      {
+       "label": "Securities.io",
+       "url": "https://www.securities.io/starcloud-wins-fcc-approval-for-up-to-88-000-data-center-satellites/"
+      },
+      {
+       "label": "CTV News (AFP)",
+       "url": "https://www.ctvnews.ca/world/article/us-fcc-grants-second-authorization-for-space-data-centres/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Energie",
+      "Rechenzentren"
+     ],
+     "title": "4,4 Gigawatt für einen einzigen Kunden",
+     "text": "Xcel Energy hat im Dezember einen 20-jährigen Stromliefervertrag mit einem Hyperscaler geschlossen, dessen Namen der Versorger nicht nennt. Für das Rechenzentrum entstehen rund 4.400 Megawatt neue Erzeugungsleistung: 3.000 Megawatt in eigenen Kraftwerken und 1.400 Megawatt über Abnahmeverträge mit Dritten. Xcel rechnet mit zusätzlichen Investitionen von etwa 8 Milliarden Dollar; der Kunde trägt laut Pflichtmitteilung die Mehrkosten über die gesamte Laufzeit, abgesichert durch Kreditgarantien. Die Genehmigungsanträge bei den Regulierern sollen 2027 folgen.",
+     "how": "Rechenzentren laufen rund um die Uhr mit nahezu konstanter Last, der Versorger muss also gesicherte Leistung vorhalten, die auch bei Flaute und Dunkelheit bereitsteht. Damit normale Kunden nicht über höhere Netzentgelte mitzahlen, garantiert der Großkunde die Kosten vertraglich.",
+     "why": "4,4 Gigawatt entsprechen grob der Leistung von vier großen Kernkraftwerksblöcken. Der Vertrag zeigt, in welcher Größenordnung KI-Konzerne inzwischen Strom einkaufen, und wie Versorger das Risiko ungenutzter Kraftwerke auf die Kunden abwälzen.",
+     "sources": [
+      {
+       "label": "SEC (Xcel 8-K)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm"
+      },
+      {
+       "label": "Investing.com",
+       "url": "https://www.investing.com/news/sec-filings/xcel-energy-signs-20year-power-deal-with-hyperscaler-for-major-data-center-93CH-5108632"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Raumfahrt",
+      "Venus"
+     ],
+     "title": "Ein Ballon, der sein Traggas selbst macht",
+     "text": "Die NASA fördert das Konzept EVE (Exploring Venus with Electrolysis) in der zweiten Phase ihres Programms für visionäre Ideen NIAC mit bis zu 750.000 Dollar über zwei Jahre. Projektleiter ist Michael Hecht vom Planetary Science Institute, der zuvor am MIT das Sauerstoffexperiment MOXIE auf dem Marsrover Perseverance leitete. Der Ballon soll mit einem Festoxid-Elektrolyseur Kohlendioxid aus der Venusatmosphäre in Kohlenmonoxid und Sauerstoff zerlegen und damit verlorenes Traggas ersetzen. In Phase I zeigte das Team, dass der Prozess Schwefeldioxid in der Atmosphäre verträgt; rückwärts betrieben soll die Zelle als Brennstoffzelle nachts Strom liefern.",
+     "how": "Aus zwei CO2-Molekülen werden zwei CO-Moleküle und ein O2-Molekül. Die mittlere Molmasse sinkt dadurch von 44 auf rund 29 Gramm pro Mol, etwa so viel wie irdische Luft, und das Gemisch ist leichter als die Umgebung. Mehr dazu im Wissensbeitrag.",
+     "why": "Ballone in rund 55 Kilometer Höhe gelten als aussichtsreichster Weg, die Venus zu erkunden; ihr Problem war bisher die Lebensdauer, denn jedes Leck beendet die Mission. Bis zu einem Flug ist es aber noch ein weiter Weg.",
+     "sources": [
+      {
+       "label": "Orbital Wire",
+       "url": "https://orbital-wire.com/agency-program-news/nasa-funds-self-refilling-venus-balloon-study/"
+      },
+      {
+       "label": "Around Prague",
+       "url": "https://aroundprague.cz/en/news/science/this-balloon-could-refill-itself-from-the-skies-of-venus-and-nasa-is-funding-it"
+      },
+      {
+       "label": "NASA (Phase I)",
+       "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/exploring-venus-with-electrolysis-eve"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Raumfahrt",
+      "China"
+     ],
+     "title": "China bestätigt 99 Starts im Jahr 2026",
+     "text": "Die chinesische Raumfahrtbehörde CNSA hat den Rekord offiziell gemacht: 99 Raketenstarts im Jahr 2026, davon 66 kommerzielle, ebenfalls ein Höchstwert. Bisher lagen nur Zählungen unabhängiger Tracker vor. Behördenchef Shan Zhongde sagte, der kommerzielle Sektor gehe zu Starts in großer Zahl und vernetztem Betrieb über. Für 2027 erwartet die Behörde mehr als 100 Starts; Schwerpunkte sind wiederverwendbare und schwere Träger sowie Infrastruktur für Start, Bergung und Bahnverfolgung.",
+     "how": "Kommerzielle Starts in China stammen von privat finanzierten Firmen wie Landspace oder Galactic Energy und von kommerziellen Töchtern der Staatskonzerne. Treiber sind vor allem die beiden großen Breitband-Konstellationen Guowang und Qianfan, die Tausende Satelliten brauchen, ähnlich wie Starlink in den USA.",
+     "why": "Zwei Drittel kommerzielle Starts zeigen, dass Chinas Raumfahrt nicht mehr nur staatlich ist; im Wettlauf um Satelliten-Internet ist China klar die Nummer zwei hinter SpaceX.",
+     "single": true,
+     "sources": [
+      {
+       "label": "Anadolu Agency",
+       "url": "https://aa.com.tr/en/asia-pacific/china-carries-out-record-99-space-launches-in-2026/4174969"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Robotik",
+      "Humanoide"
+     ],
+     "title": "1X liefert die ersten Haushaltsroboter aus",
+     "text": "Das von OpenAI unterstützte Unternehmen 1X hat in einem Jahresend-Update mitgeteilt, dass es mit der Auslieferung seines humanoiden Haushaltsroboters NEO begonnen hat. Die ersten Geräte gehen an Freunde und Familie des Teams mit Vorbestellung in der San Francisco Bay Area; wie viele es sind, sagt 1X nicht, Entwickler kommen erst 2027 an die Reihe. NEO kostet 20.000 Dollar oder 499 Dollar im Monat und läuft auf Nvidias Thor-Rechner. Das Werk in Hayward soll bis zu 10.000 Roboter im Jahr bauen können, bis Ende 2027 will 1X auf 100.000 pro Jahr kommen.",
+     "how": "Ein humanoider Haushaltsroboter verbindet ein KI-Modell, das Kamerabilder und Sprache in Bewegungen übersetzt, mit weichen, seilzugbetriebenen Gelenken, die bei Kontakt nachgeben. Bisher musste NEO bei unbekannten Aufgaben oft von einem Menschen aus der Ferne gesteuert werden; diesen Fernsteuerungsmodus hat 1X aus dem Kernprodukt genommen.",
+     "why": "Es sind die ersten humanoiden Roboter, die tatsächlich in private Haushalte gehen, wenn auch in sehr kleiner Zahl. Tesla erwartet externe Optimus-Auslieferungen erst gegen Ende 2027.",
+     "sources": [
+      {
+       "label": "EV (eletric-vehicles.com)",
+       "url": "https://eletric-vehicles.com/humanoid-robots/1x/tesla-optimus-rival-1x-delivers-first-neo-robots-to-friends-and-family/"
+      },
+      {
+       "label": "Humanoids Daily",
+       "url": "https://www.humanoidsdaily.com/news/weekly-newsletter-agibot-nora-ubtech-5000-december-29"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "KI",
+      "Chips"
+     ],
+     "title": "US-Exportgesetz für KI-Chips gilt ab heute",
+     "text": "Mit dem Jahreswechsel ist das vom Kongress beschlossene Gesetz zur Modernisierung der Exportkontrollen in Kraft getreten, das Präsident Trump ohne seine Unterschrift hat Gesetz werden lassen. Es schreibt die bisher per Verordnung geregelten Beschränkungen für leistungsfähige KI-Chips gesetzlich fest, verschärft Strafen und verbietet den Verkauf von Nvidias Blackwell-Chips nach China. Peking hat Gegenmaßnahmen angekündigt.",
+     "why": "Für Chipdesigner, Anlagenbauer und Rechenzentrumsbetreiber werden die Regeln damit langfristig berechenbarer, aber auch starrer, denn ändern kann sie nur noch der Kongress.",
+     "sources": [
+      {
+       "label": "Sidley Austin",
+       "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways"
+      },
+      {
+       "label": "TechRepublic",
+       "url": "https://www.techrepublic.com/article/news-us-ai-chip-export-controls-apac-china/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Technik-Radar",
+    "rows": [
+     {
+      "label": "Robotik & Industrie",
+      "text": "AgiBot zeigt mit NORA einen 1,74 Meter großen Humanoiden-Konzeptroboter mit bis zu 103 Freiheitsgraden, davon 29 allein im Kopf für Mimik; eine kommerzielle Version soll 2027 kommen, ein Preis steht nicht fest.",
+      "sources": [
+       {
+        "label": "Humanoids Daily",
+        "url": "https://www.humanoidsdaily.com/news/weekly-newsletter-agibot-nora-ubtech-5000-december-29"
+       }
+      ]
+     },
+     {
+      "label": "Luft- & Raumfahrt",
+      "text": "Am Sonntag um 03:33 Uhr MEZ erreicht die Erde ihren sonnennächsten Punkt mit 0,9833 Astronomischen Einheiten; die Venus steht am selben Tag in größter westlicher Elongation am Morgenhimmel. Die Sternschnuppen der Quadrantiden erreichen ihr Maximum am Montag gegen 4 Uhr MEZ mit bis zu 80 Meteoren pro Stunde unter idealen Bedingungen.",
+      "sources": [
+       {
+        "label": "New Space Economy (Universe Today)",
+        "url": "https://newspaceeconomy.ca/2026/12/31/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "agrar",
+   "items": [
+    {
+     "tags": [
+      "Agrarpolitik",
+      "EUDR"
+     ],
+     "title": "Entwaldungsverordnung ist gestartet",
+     "text": "Seit dem 30. Dezember gilt die EU-Verordnung für entwaldungsfreie Lieferketten: Wer Kakao, Kaffee, Palmöl, Kautschuk, Soja, Holz oder Rinder in der EU in Verkehr bringt, muss nachweisen, dass dafür kein Wald gerodet oder geschädigt wurde. Leder und Rinderhäute sind nach der Reform herausgenommen, Instantkaffee kam hinzu; Kleinst- und Kleinunternehmen haben sechs Monate mehr Zeit. In Deutschland trat das Durchführungsgesetz ebenfalls am 30. Dezember in Kraft; für die meisten Höfe greifen die Pflichten laut top agrar erst ab 30. Juni 2027.",
+     "how": "Erzeuger geben einmalig eine Sorgfaltserklärung in einem EU-System ab und erhalten eine Referenznummer, die mit der Ware weiterwandert. Rinder melden die Geburtsbetriebe über die HIT-Datenbank, voraussichtlich ab Mitte Juni 2027; Sojaanbauer nutzen ebenfalls HIT, kleine Waldbesitzer das EU-System Traces, wo eine Postadresse statt Geodaten reicht.",
+     "why": "Für deutsche Betriebe hält sich der Aufwand nach den Vereinfachungen in Grenzen, doch Futtermittelhändler und Schlachthöfe verlangen die Nummern. Beim Import von Soja aus Südamerika dürfte die Verordnung spürbarer werden, was sich auf Futterpreise auswirken kann.",
+     "sources": [
+      {
+       "label": "ORF",
+       "url": "https://orf.at/stories/3451012/"
+      },
+      {
+       "label": "top agrar",
+       "url": "https://www.topagrar.com/betriebsleitung/news/eudr-ab-2027-neue-pflichten-fur-rinderhalter-sojaanbauer-und-waldbesitzer-20031493.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Agrarmärkte"
+     ],
+     "title": "Soja mit dem stärksten Jahr seit Langem",
+     "text": "Sojabohnen an der Börse in Chicago lagen am letzten Handelstag des Jahres bei rund 12,64 Dollar je Scheffel und damit gut 20 Prozent über dem Vorjahresschluss, das zweite Jahresplus in Folge. Weizen stand bei etwa 5,52 Dollar und rund 9 Prozent im Plus, Mais bei 4,44 Dollar knapp im Plus; für beide wären es die ersten Jahresgewinne seit vier Jahren. China hat für das laufende Vermarktungsjahr 25 Millionen Tonnen US-Soja zugesagt, das US-Agrarministerium meldete am 31. Dezember weitere 339.000 Tonnen Verkäufe nach China.",
+     "how": "Der Sojapreis in Chicago ist Weltleitpreis. Käufe Chinas, des größten Importeurs, treiben ihn, Rekordernten in Brasilien drücken ihn. Die Werte stammen aus dem frühen Handel des 31. Dezember.",
+     "why": "Für europäische Tierhalter bedeuten höhere Sojapreise teureres Eiweißfutter, für Ackerbauern mit Raps und Leguminosen eher bessere Erlöse. Der Chip-Streit zwischen Washington und Peking bleibt das größte Risiko für die Nachfrage.",
+     "note": "Kurse aus dem frühen Handel",
+     "single": true,
+     "sources": [
+      {
+       "label": "Business Recorder (Reuters)",
+       "url": "https://www.brecorder.com/news/40456155/chicago-soybeans-wheat-and-corn-set-for-annual-gains"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Fendt",
+      "Messe"
+     ],
+     "title": "Fendt bringt den MT1167 mit 680 PS zur Lamma",
+     "text": "Auf der britischen Landtechnikmesse Lamma am 20. und 21. Januar in Birmingham zeigt Fendt erstmals den Raupentraktor MT1167. Er leistet 680 PS aus einem 16,2-Liter-Motor von MAN und entwickelt 3.100 Newtonmeter bei 1.500 Umdrehungen; die drei kleineren Modelle der Baureihe nutzen 15,2 Liter Hubraum. Die großen Modelle bekommen die Kabine des MT900 und das Bedienkonzept FendtOne, übertragen wird über ein stufenloses Vario-Getriebe.",
+     "how": "Raupentraktoren verteilen ihr Gewicht auf zwei lange Gummibänder statt auf vier Reifen. Die Aufstandsfläche ist mehrfach größer, der Bodendruck sinkt, und die Zugkraft kommt mit weniger Schlupf auf den Boden.",
+     "why": "Das Segment der Großtraktoren über 600 PS ist klein, aber prestigeträchtig und gerade in Nordamerika, Osteuropa und Australien umkämpft. Fendt setzt damit John Deeres 9RX und den Raupen von Case IH und CLAAS ein neues Spitzenmodell entgegen.",
+     "sources": [
+      {
+       "label": "top agrar",
+       "url": "https://www.topagrar.com/technik/news/lamma-2027-auf-diese-landtechnikneuheiten-sollten-sie-achten-20032240.html"
+      },
+      {
+       "label": "Farmers Weekly",
+       "url": "https://www.fwi.co.uk/events/lamma/lamma-2027-the-latest-new-kit-to-look-out-for-part-one"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Messe",
+      "Präzisionslandwirtschaft"
+     ],
+     "title": "Lamma-Vorschau: Pressen, Drillen und KI-Spritzen",
+     "text": "Kverneland zeigt auf der Lamma erstmals Rundballenpressen unter eigenem Namen, die bisher nur über die Vertriebsnetze von Vicon und Kubota verkauft wurden: die Festkammerpresse 6500F mit 18 Walzen, die Densus-Serie mit variabler Ballengröße und die FastBale, die ohne Anhalten presst und wickelt. Pöttinger bringt die pneumatische Anbausämaschine Aerosem M mit bis zu 2.000 Liter Tank im Verhältnis 60 zu 40 und Dual-Disc-Scharen, Väderstad die Einzelkornsämaschine Tempo T 6 bis 7 mit per Hebel und Hydraulik verstellbarem Reihenabstand. Opico stellt die Rumex-Technik zur gezielten Unkrautbekämpfung vor, deren Spitzenmodell RXF900 mit sechs Kameras und 222 einzeln geschalteten Düsen im 4-Zentimeter-Abstand arbeitet.",
+     "how": "Bei der kamerabasierten Punktspritzung erkennt ein KI-Modell in jedem Bild Unkräuter wie den Ampfer zwischen dem Gras und öffnet nur die Düsen direkt darüber, gesteuert über schnell schaltende Magnetventile. Je enger der Düsenabstand, desto kleiner die behandelte Fläche pro Pflanze.",
+     "why": "Die Lamma ist die erste große Landtechnikmesse des Jahres. Dass Kverneland eigene Pressen anbietet, verschärft den Wettbewerb mit Krone, CLAAS, McHale und Kuhn im Grünland.",
+     "sources": [
+      {
+       "label": "top agrar (Teil 2)",
+       "url": "https://www.topagrar.com/technik/news/das-sind-die-spannenden-landtechnikneuheiten-auf-der-lamma-2027-20032235.html"
+      },
+      {
+       "label": "Farmers Weekly (Teil 2)",
+       "url": "https://www.fwi.co.uk/machinery/lamma-2027-latest-new-kit-to-look-out-for-part-two"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "CLAAS",
+      "Vertrieb"
+     ],
+     "title": "CLAAS-Händler genAG expandiert in die USA",
+     "text": "Der kanadische Landtechnikhändler genAG, gegründet in Manitoba, hat in Aberdeen im US-Bundesstaat South Dakota einen neuen Standort eröffnet. Er verkauft dort Mähdrescher, Traktoren, Pressen und Futtererntetechnik von CLAAS sowie Sä-, Bodenbearbeitungs- und Pflanzenschutztechnik von HORSCH, samt Ersatzteilen und Service. Weitere US-Standorte in Minot und Bismarck in North Dakota sind in Vorbereitung; in Süd-Manitoba betreibt genAG bereits drei Betriebe.",
+     "how": "In Nordamerika verkaufen Hersteller fast ausschließlich über unabhängige Händler, die Vorführung, Finanzierung, Werkstatt und Ersatzteillager übernehmen. Ein dichtes Händlernetz ist deshalb oft wichtiger für den Marktanteil als die Technik selbst.",
+     "why": "In den nördlichen Great Plains dominieren John Deere und Case IH. Neue, eigenständige CLAAS-Standorte in Getreide- und Ölsaatenregionen helfen, die Lücken im Vertriebsnetz zu schließen, die CLAAS in Nordamerika als wichtigsten Wachstumsmarkt hat.",
+     "single": true,
+     "sources": [
+      {
+       "label": "High Plains Journal",
+       "url": "https://hpj.com/2026/12/30/genag-opens-near-aberdeen/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "title": "Wettbewerber im Blick",
+    "rows": [
+     {
+      "label": "CLAAS",
+      "text": "Neuer Händlerstandort von genAG in South Dakota (siehe oben).",
+      "sources": [
+       {
+        "label": "High Plains Journal",
+        "url": "https://hpj.com/2026/12/30/genag-opens-near-aberdeen/"
+       }
+      ]
+     },
+     {
+      "label": "John Deere",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "CNH · Case IH · New Holland · STEYR",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "AGCO · Fendt · Massey Ferguson · Valtra",
+      "text": "Fendt zeigt den Raupentraktor MT1167 mit 680 PS auf der Lamma (siehe oben).",
+      "sources": [
+       {
+        "label": "top agrar",
+        "url": "https://www.topagrar.com/technik/news/lamma-2027-auf-diese-landtechnikneuheiten-sollten-sie-achten-20032240.html"
+       }
+      ]
+     },
+     {
+      "label": "Kubota",
+      "text": "Die Tochter Kverneland bringt Rundballenpressen erstmals unter eigenem Namen (siehe oben).",
+      "sources": [
+       {
+        "label": "top agrar",
+        "url": "https://www.topagrar.com/technik/news/das-sind-die-spannenden-landtechnikneuheiten-auf-der-lamma-2027-20032235.html"
+       }
+      ]
+     },
+     {
+      "label": "Krone",
+      "text": "Keine neue Meldung gefunden.",
+      "quiet": true
+     },
+     {
+      "label": "HORSCH",
+      "text": "Über genAG jetzt auch in South Dakota vertreten (siehe oben).",
+      "sources": [
+       {
+        "label": "High Plains Journal",
+        "url": "https://hpj.com/2026/12/30/genag-opens-near-aberdeen/"
+       }
+      ]
+     },
+     {
+      "label": "Pöttinger · Väderstad",
+      "text": "Aerosem M und Tempo T 6 bis 7 auf der Lamma (siehe oben).",
+      "sources": [
+       {
+        "label": "top agrar",
+        "url": "https://www.topagrar.com/technik/news/das-sind-die-spannenden-landtechnikneuheiten-auf-der-lamma-2027-20032235.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cat": "markt",
+   "items": [
+    {
+     "tags": [
+      "Börse",
+      "USA"
+     ],
+     "title": "Wall Street: Schwächstes Jahr seit 2022",
+     "text": "Die US-Börsen haben das Jahr mit dem vierten Verlusttag in Folge beendet: Der S&P 500 fiel am Donnerstag um 0,9 Prozent auf 7.265,61 Punkte, der Dow Jones um 0,9 Prozent auf 49.520,78 und die Nasdaq um 1 Prozent auf 24.493,17 Punkte. Auf Wochensicht verlor der S&P 500 2,2 Prozent. Über das ganze Jahr steht beim S&P 500 ein Plus von 6,1 Prozent, das schwächste seit 2022; der Dow legte 3 Prozent zu, die Nasdaq 5,4 Prozent. Heute bleiben die Börsen geschlossen.",
+     "why": "Nach drei starken Jahren hat 2026 mit Iran-Krieg, steigenden Zinsen und Zweifeln an den KI-Investitionen die Kurse gebremst. Die Frankfurter Börse hatte schon am Mittwoch geschlossen, der DAX kam 2026 auf 8,55 Prozent.",
+     "single": true,
+     "sources": [
+      {
+       "label": "ABC News (AP)",
+       "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Rohstoffe",
+      "Iran"
+     ],
+     "title": "Ölpreis springt zum Jahresende um 7 Prozent",
+     "text": "Brent ist am letzten Handelstag des Jahres um 6,01 Dollar oder 7,1 Prozent auf 90,33 Dollar je Barrel gestiegen, die US-Sorte WTI um 5,9 Prozent auf 80,87 Dollar. Händler preisten mögliche neue US-Angriffe auf Iran ein; zusätzlich meldete Saudi-Arabien das Abfangen einer Huthi-Rakete. Über das Jahr gewann Brent rund 47 Prozent, der stärkste Anstieg seit 2021. In einer Reuters-Umfrage erwarten Analysten für 2027 im Schnitt 82 Dollar für Brent, die Internationale Energieagentur rechnet mit einem Überangebot von 2,5 Millionen Barrel pro Tag.",
+     "why": "Der Ölpreis bleibt der direkteste Kanal, über den die Lage am Golf bei Industrie, Landwirtschaft und Verbrauchern ankommt. In Deutschland fällt der Sprung mit dem Ende des Tankrabatts zusammen.",
+     "sources": [
+      {
+       "label": "Tilt",
+       "url": "https://tilt.now/news/story/2026-12-31-brent-surges-7-1-to-settle-at-90-33-to-close-2026-on-iran-6zsdkvrn2izlcarnpssbbsgg7"
+      },
+      {
+       "label": "EnergyNow",
+       "url": "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      },
+      {
+       "label": "Forbes",
+       "url": "https://www.forbes.com/sites/gauravsharma/2026/12/31/oil-futures-end-2026-up-47-in-london-whats-in-store-for-2027/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Krypto"
+     ],
+     "title": "Bitcoin beendet das zweite Verlustjahr",
+     "text": "Bitcoin hat 2026 bei rund 49.310 Dollar auf der Plattform Coinbase beendet und damit 43,6 Prozent an Wert verloren, das zweite Verlustjahr in Folge. Gegenüber dem Jahresende 2024 liegt der Kurs 47 Prozent tiefer. Am Donnerstagmorgen hatte er kurzzeitig noch über 50.800 Dollar gelegen.",
+     "why": "Nach dem Rekordhoch ist mehr als die Hälfte des Werts verloren gegangen; steigende Zinsen und die Sorge um die Sicherheit der Kryptografie haben auf der Anlageklasse gelastet.",
+     "sources": [
+      {
+       "label": "TokenPost",
+       "url": "https://www.tokenpost.com/news/investing/84949"
+      },
+      {
+       "label": "Fortune",
+       "url": "https://fortune.com/article/price-of-bitcoin-12-31-2026/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Maschinenbau",
+      "Konjunktur"
+     ],
+     "title": "Maschinenbauer hoffen auf 2027, erhöhen aber Preise",
+     "text": "Nach vier Jahren Rückgang erwarten die deutschen Maschinenbauer für 2027 erstmals wieder ein leichtes Branchenwachstum von 0,4 Prozent, für das eigene Unternehmen sogar 4,2 Prozent. Das zeigt eine PwC-Umfrage unter 150 Führungskräften. 56 Prozent wollen im ersten Quartal die Preise anheben, im Vorquartal waren es 29 Prozent; 87 Prozent nennen den Kostendruck als größtes Wachstumshemmnis, erwartet werden rund 8 Prozent höhere Energie- und 4,5 Prozent höhere Personalkosten. PwC-Experte Bernd Jung mahnt, ein positiver Ausblick sei „noch kein Auftragseingang“.",
+     "why": "Die Stimmung im Maschinenbau ist ein Frühindikator für Investitionen in der gesamten Industrie, auch für Zulieferer der Landtechnik. Preiserhöhungen dürften Kunden wie Landwirte und Lohnunternehmer 2027 spüren.",
+     "single": true,
+     "sources": [
+      {
+       "label": "PwC",
+       "url": "https://www.pwc.de/de/pressemitteilungen/2026/deutscher-maschinenbau-2027-wachstum-hoehere-kosten-und-steigende-preise.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "welt",
+   "items": [
+    {
+     "tags": [
+      "Iran",
+      "USA"
+     ],
+     "title": "Trump: Gegen Iran „nichts unmittelbar“ geplant",
+     "text": "Nach Beratungen mit Vizepräsident Vance, Außenminister Rubio, Verteidigungsminister Hegseth, Generalstabschef Caine und CIA-Chef Ratcliffe in Mar-a-Lago hat Präsident Trump vor einer Silvesterfeier gesagt, es sei „nichts unmittelbar“ geplant, Iran benehme sich aber daneben. Als mögliches Ziel wird eine unterirdische Anlage genannt, in der ein Teil des angereicherten Urans lagern soll. Irans Außenminister Araghchi schrieb, die Streitkräfte seien bereit, auf jede Aggression „sofort und entschlossen“ zu antworten. Berichte über Explosionen bei Bandar Abbas wies das Weiße Haus als Falschmeldung zurück, es habe keine US-Angriffe gegeben.",
+     "why": "Die Drohung hat den Ölpreis zum Jahresende kräftig steigen lassen. Am 3. Januar jährt sich die Tötung des iranischen Generals Soleimani, was die Lage zusätzlich anspannt.",
+     "sources": [
+      {
+       "label": "Daily Jagran",
+       "url": "https://www.thedailyjagran.com/world/news/us-iran-war-donald-trump-signals-no-immediate-strikes-against-misbehaving-tehran-threatens-decisive-response-10342086"
+      },
+      {
+       "label": "Times of Israel (31.12.)",
+       "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
+      },
+      {
+       "label": "Times of Israel (1.1.)",
+       "url": "https://www.timesofisrael.com/liveblog-january-1-2027/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Ukraine",
+      "Russland"
+     ],
+     "title": "Neujahrs-Waffenruhe hält weitgehend, Gefangene getauscht",
+     "text": "Die zweite von drei US-vermittelten 48-Stunden-Feuerpausen hält nach Angaben beider Seiten weitgehend, auch wenn sie sich gegenseitig Verstöße vorwerfen; die Ukraine meldet drei getötete Zivilisten, Russland 420 Verstöße. Am Donnerstag tauschten beide Seiten je 350 Gefangene aus, insgesamt 1.400 Soldaten in zwei Tagen, ein weiterer Austausch von je 500 ist um den 7. Januar geplant. Präsident Selenskyj sagte in seiner Neujahrsansprache, ein Friedensabkommen sei zu „90 Prozent“ fertig, man wolle ein Ende des Krieges, „aber nicht das Ende der Ukraine“. Die Feuerpause endet heute um 22:01 Uhr MEZ.",
+     "why": "Am 3. Januar treffen sich die Sicherheitsberater der Unterstützerstaaten in der Ukraine, am 6. Januar die europäischen Regierungschefs in Paris. Laut einer AFP-Auswertung hat Russland 2026 weniger als 70 Quadratkilometer erobert, so wenig wie in keinem Jahr seit 2022.",
+     "sources": [
+      {
+       "label": "The New Arab (AFP)",
+       "url": "https://www.newarab.com/news/russia-ukraine-new-year-truce-appears-hold"
+      },
+      {
+       "label": "RFE/RL",
+       "url": "https://www.rferl.org/amp/ukraine-zelenskyy-russia-coalition-trump/33637408.html"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Kuba",
+      "USA"
+     ],
+     "title": "Trump: Kubanische Drohnen könnten Mar-a-Lago treffen",
+     "text": "Präsident Trump sagte dem Sender NBC, er sei über israelische Geheimdienstinformationen unterrichtet worden, wonach kubanische Drohnen sein Anwesen in Florida angreifen könnten. Irans Außenamtssprecher Baghaei nannte die Behauptung eine „absolute Lüge“. Die USA hatten in der Nacht zum 28. Dezember eine Marinewerft in Havanna bombardiert und begründen das mit einem angeblich geheimen Drohnen- und Raketenprogramm Kubas; unabhängige Experten bezweifeln die Angaben.",
+     "why": "Die Begründung für weitere Schritte gegen Kuba stützt sich bislang vor allem auf Angaben der US-Regierung. Kuba hat die diplomatischen Beziehungen zu den USA abgebrochen.",
+     "sources": [
+      {
+       "label": "Times of Israel (1.1.)",
+       "url": "https://www.timesofisrael.com/liveblog-january-1-2027/"
+      },
+      {
+       "label": "Chattanooga Times Free Press (AP)",
+       "url": "https://www.timesfreepress.com/news/2026/dec/28/a-military-menace-or-a-garage-experiment-experts-question-us-claims-about-cuban-drones/"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Außerdem"
+     ],
+     "title": "Außerdem",
+     "points": [
+      "Litauen hat heute für sechs Monate den Vorsitz im Rat der EU übernommen; Schwerpunkte sind Sicherheit, Verteidigung und der EU-Beitritt der Ukraine.",
+      "Das Mandat der UN-Friedenstruppe UNIFIL im Südlibanon ist am 31. Dezember ausgelaufen."
+     ],
+     "sources": [
+      {
+       "label": "LRT",
+       "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+      },
+      {
+       "label": "Times of Israel (31.12.)",
+       "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cat": "de",
+   "items": [
+    {
+     "tags": [
+      "Verkehr",
+      "Energie"
+     ],
+     "title": "Tankrabatt ist weg, Preisdeckel kommt am Mittwoch",
+     "text": "Seit heute gilt der Tankrabatt nicht mehr, der die Energiesteuer um 14,04 Cent je Liter gesenkt hatte, inklusive Mehrwertsteuer rund 16,7 Cent. Zugleich ist die 12-Uhr-Regel ausgelaufen, Tankstellen dürfen die Preise also wieder jederzeit erhöhen, und die Treibhausgasquote steigt von 12 auf 17,5 Prozent. Der Tankstellenverband bft hält einen Anstieg um 23 bis 24 Cent gegenüber Dezember für möglich. Ab Mittwoch, 6. Januar, greift der vom Bundesrat gebilligte Spritpreisdeckel: Die Markttransparenzstelle berechnet werktags Höchstpreise für Super E5, E10 und Diesel, an Autobahnen darf es bis zu 35 Cent mehr sein.",
+     "why": "Der Ölpreissprung vom Donnerstag trifft Autofahrer und Landwirte damit in einer Woche, in der der Rabatt schon weg und der Deckel noch nicht da ist. Der erste Höchstpreis soll am 5. Januar veröffentlicht werden.",
+     "single": true,
+     "sources": [
+      {
+       "label": "inFranken",
+       "url": "https://www.infranken.de/ratgeber/karriere-geld/spritpreisdeckel-start-am-6-januar-bundesrat-tankrabatt-12-uhr-regel-hoechstpreis-art-6417215"
+      }
+     ]
+    },
+    {
+     "tags": [
+      "Silvester"
+     ],
+     "title": "Erste Bilanzen der Silvesternacht",
+     "text": "Aus vielen Städten kommen erste Bilanzen einer vergleichsweise ruhigen Nacht. In Stuttgart spricht die Polizei von einem weitgehend friedlichen und störungsfreien Jahreswechsel in der Innenstadt, wo Feuerwerk im Cityring verboten war. Die Feuerwehr Bochum zählte bis 2 Uhr 155 Einsätze, etwa so viele wie in Vorjahren, darunter sieben Verletzungen durch Feuerwerk an Händen oder Gesicht; Angriffe auf Einsatzkräfte gab es dort bis dahin keine. In Kiel rückte die Feuerwehr bis 2 Uhr zu 21 Brand- und 28 Rettungseinsätzen aus, meist brennende Feuerwerksbatterien und Mülltonnen.",
+     "why": "Bundesweite Zahlen, auch aus Berlin, lagen am frühen Morgen noch nicht vor; die Einsatzkräfte haben ausführliche Bilanzen für den Vormittag angekündigt.",
+     "sources": [
+      {
+       "label": "Presseportal (Feuerwehr Bochum)",
+       "url": "https://www.presseportal.de/blaulicht/pm/115868/6418746"
+      },
+      {
+       "label": "Presseportal (Feuerwehr Kiel)",
+       "url": "https://www.presseportal.de/blaulicht/pm/82765/6418739"
+      },
+      {
+       "label": "Newslocker (Polizei Stuttgart)",
+       "url": "https://www.newslocker.com/de-de/branche/polizei/pol-s-polizei-zieht-positive-bilanz-der-silvesternacht/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "wissen": {
+  "tags": [
+   "Strömungslehre",
+   "Thermodynamik",
+   "Raumfahrt"
+  ],
+  "title": "Auftrieb in Gasen: Warum Luft auf der Venus ein Traggas ist",
+  "lede": "Auf der Erde füllt man Ballone mit Helium oder heißer Luft, auf der Venus würde gewöhnliche Atemluft genügen. Der Grund ist derselbe, aus dem ein Stall ohne Ventilator lüftet und warme Luft im Getreidetrockner nach oben zieht: Archimedes und die Gasgleichung. Die NASA fördert gerade einen Venus-Ballon, der genau diesen Effekt nutzt und sein Traggas selbst herstellt.",
+  "numbers": [
+   {
+    "value": "1,06 kg",
+    "label": "Tragkraft je Kubikmeter Helium auf Meereshöhe bei 15 °C"
+   },
+   {
+    "value": "0,28 kg",
+    "label": "Tragkraft je Kubikmeter Heißluft von 100 °C bei 15 °C Außentemperatur"
+   },
+   {
+    "value": "0,31 kg",
+    "label": "Tragkraft je Kubikmeter CO-O2-Gemisch in rund 55 km Höhe auf der Venus"
+   },
+   {
+    "value": "3,3 Pa",
+    "label": "Druckunterschied, den 15 °C warme Stallluft gegen 0 °C kalte Außenluft über 5 m Höhe erzeugt"
+   }
+  ],
+  "parts": [
+   {
+    "heading": "Archimedes gilt auch für Luft",
+    "text": "Jeder Körper, der in ein Fluid eintaucht, erfährt eine Auftriebskraft, die genau dem Gewicht des verdrängten Fluids entspricht. Das hat Archimedes für Wasser beschrieben, es gilt aber für Gase genauso. Der Grund ist der Druck: In einer ruhenden Atmosphäre nimmt er mit der Höhe ab, weil jede Luftschicht das Gewicht der darüberliegenden tragen muss. An der Unterseite eines Ballons drückt die Luft deshalb etwas stärker als an der Oberseite, und die Summe dieser Druckkräfte ist der Auftrieb. Ob der Ballon steigt, entscheidet die Bilanz: Auftrieb minus Gewicht der Hülle, der Nutzlast und des Gases im Inneren. Ein Kubikmeter Luft wiegt auf Meereshöhe bei 15 Grad rund 1,225 Kilogramm, also erzeugt jeder Kubikmeter Ballonvolumen 1,225 Kilogramm Auftrieb. Was davon als Tragkraft übrig bleibt, hängt allein davon ab, wie leicht die Füllung ist."
+   },
+   {
+    "heading": "Die Gasgleichung entscheidet",
+    "text": "Für ein ideales Gas gilt, dass die Dichte proportional zum Druck und zur Molmasse und umgekehrt proportional zur Temperatur ist. Daraus folgen die zwei Wege zum Schweben. Erstens ein leichteres Gas: Helium hat eine Molmasse von 4 Gramm pro Mol, Luft von knapp 29. Bei gleichem Druck und gleicher Temperatur wiegt ein Kubikmeter Helium deshalb nur 0,17 Kilogramm, und es bleiben 1,06 Kilogramm Tragkraft. Wasserstoff trägt mit 1,14 Kilogramm nur wenig mehr, ist aber brennbar. Zweitens dieselbe Luft, nur wärmer: Auf 100 Grad erhitzt sinkt ihre Dichte im Verhältnis der absoluten Temperaturen, also 288 zu 373 Kelvin, auf 0,95 Kilogramm pro Kubikmeter. Das ergibt nur 0,28 Kilogramm Tragkraft je Kubikmeter, ein Viertel des Heliumwerts. Darum sind Heißluftballone so groß: Für eine Last von 500 Kilogramm braucht man rund 1.800 Kubikmeter Hülle."
+   },
+   {
+    "heading": "Auf der Venus ist Luft leicht",
+    "text": "Die Venusatmosphäre besteht zu rund 96 Prozent aus Kohlendioxid mit einer Molmasse von 44 Gramm pro Mol. In etwa 55 Kilometer Höhe herrschen dort rund 0,5 bar und knapp 30 Grad; die Dichte des Kohlendioxids liegt damit bei etwa 0,93 Kilogramm pro Kubikmeter. Ein Gas mit der Molmasse irdischer Luft ist in dieser Umgebung um ein Drittel leichter als das Umgebungsgas und trägt rund 0,32 Kilogramm pro Kubikmeter, mehr als ein Heißluftballon auf der Erde. Helium käme auf 0,84 Kilogramm. Deshalb haben Ingenieure schon oft vorgeschlagen, auf der Venus Habitate oder Sonden in Hüllen mit normaler Atemluft schweben zu lassen. In dieser Höhe ist der Druck erträglich und die Temperatur mild, während am Boden 90 bar und über 460 Grad herrschen."
+   },
+   {
+    "heading": "Nachtanken aus der Umgebung",
+    "text": "Hier setzt das Konzept EVE an. Ein Festoxid-Elektrolyseur, verwandt mit dem Gerät MOXIE, das auf dem Mars Sauerstoff erzeugt hat, spaltet Kohlendioxid bei hoher Temperatur: Aus zwei CO2-Molekülen entstehen zwei Moleküle Kohlenmonoxid und eines Sauerstoff. Die Masse bleibt erhalten, aber aus zwei Teilchen werden drei. Die mittlere Molmasse des Produktgases sinkt deshalb auf 88 geteilt durch 3, also rund 29,3 Gramm pro Mol, fast genau wie Luft. Nach der Gasgleichung nimmt dieses Gemisch bei gleichem Druck und gleicher Temperatur 1,5-mal so viel Volumen ein wie das Kohlendioxid, aus dem es entstand. Ein Ballon mit 10 Meter Durchmesser, also 524 Kubikmetern, könnte damit rund 160 Kilogramm tragen, mit Helium wären es gut 440. Der Vorteil ist nicht die Tragkraft, sondern die Ausdauer: Jedes Leck lässt sich mit Strom aus Solarzellen ausgleichen."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Auftrieb nach Archimedes",
+    "expr": "F_{A} = ρ_{U} · V · g",
+    "legend": "F_{A} Auftriebskraft in N, ρ_{U} Dichte des umgebenden Gases in kg/m³, V verdrängtes Volumen in m³, g Fallbeschleunigung in m/s² (Erde 9,81, Venus 8,87)"
+   },
+   {
+    "label": "Dichte eines idealen Gases",
+    "expr": "ρ = p · M / (R · T)",
+    "legend": "p Druck in Pa, M Molmasse in kg/mol, R = 8,314 J/(mol·K), T absolute Temperatur in K"
+   },
+   {
+    "label": "Tragkraft je Kubikmeter",
+    "expr": "m / V = ρ_{U} − ρ_{G} = ρ_{U} · (1 − M_{G} / M_{U})",
+    "legend": "m tragbare Masse in kg, ρ_{G} Dichte des Traggases; die zweite Form gilt bei gleichem Druck und gleicher Temperatur innen und außen"
+   },
+   {
+    "label": "Kamineffekt",
+    "expr": "Δp = g · h · (ρ_{außen} − ρ_{innen})",
+    "legend": "Δp Auftriebsdruck in Pa, h Höhe zwischen Zu- und Abluftöffnung in m"
+   }
+  ],
+  "practice": {
+   "heading": "Stalllüftung und Trockner: Auftrieb auf dem Hof",
+   "text": "Derselbe Effekt treibt die Schwerkraftlüftung in Kuh- und Schweineställen. Ist die Stallluft im Winter 15 Grad warm und draußen herrscht Frost, ist sie um 0,067 Kilogramm pro Kubikmeter leichter. Über fünf Meter Höhe zwischen Seitenöffnung und First ergibt das nach der Kaminformel 3,3 Pascal Druckunterschied, genug für eine Strömung von rechnerisch gut 2 Metern pro Sekunde durch eine verlustfreie Öffnung; in der Praxis bremsen Reibung und Einlaufverluste deutlich. Je höher der First und je größer der Temperaturunterschied, desto stärker zieht der Stall, im Sommer dagegen fehlt der Antrieb, dann müssen Ventilatoren oder Wind helfen. In Satz- und Durchlauftrocknern für Getreide unterstützt der thermische Auftrieb die warme Luft auf dem Weg durch die Körnerschicht, die eigentliche Arbeit leistet aber das Gebläse, denn der Strömungswiderstand einer mehrere Meter hohen Schüttung ist um Größenordnungen höher als der Auftriebsdruck."
+  },
+  "takeaway": "Auftrieb entsteht immer durch den Dichteunterschied zwischen Füllung und Umgebung. Auf der Erde ist Luft das Maß aller Dinge und nur Helium, Wasserstoff oder Hitze tragen; in der schweren Kohlendioxid-Atmosphäre der Venus wird dagegen schon ein Gas mit der Molmasse von Luft zum Traggas, und ein Ballon kann es sich aus der Umgebung selbst herstellen.",
+  "sources": [
+   {
+    "label": "Orbital Wire",
+    "url": "https://orbital-wire.com/agency-program-news/nasa-funds-self-refilling-venus-balloon-study/"
+   },
+   {
+    "label": "NASA NIAC: EVE",
+    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/exploring-venus-with-electrolysis-eve"
+   },
+   {
+    "label": "phys.org",
+    "url": "https://phys.org/news/2025-01-balloon-mission-explore-venus-indefinitely.html"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "when": "Fr 1.1.",
+   "cat": "welt",
+   "text": "Neujahr, Börsen weltweit geschlossen; Litauen übernimmt den EU-Ratsvorsitz; um 22:01 Uhr MEZ endet die Neujahrs-Feuerpause in der Ukraine."
+  },
+  {
+   "when": "So 3.1.",
+   "cat": "tech",
+   "text": "Erde im Perihel (03:33 Uhr MEZ), Venus in größter westlicher Elongation; Sicherheitsberater der Ukraine-Unterstützer treffen sich in der Ukraine; Jahrestag der Tötung Soleimanis."
+  },
+  {
+   "when": "Mo 4.1.",
+   "cat": "markt",
+   "text": "Erster Handelstag des Jahres in Frankfurt und New York; Maximum der Quadrantiden gegen 4 Uhr MEZ; Falcon-9-Start USSF-494 aus Vandenberg geplant; Medientage der CES."
+  },
+  {
+   "when": "Di 5.1.",
+   "cat": "de",
+   "text": "Vorläufige Inflationsrate für Dezember um 14 Uhr; Markttransparenzstelle veröffentlicht den ersten Spritpreisdeckel."
+  },
+  {
+   "when": "Mi 6.1.",
+   "cat": "tech",
+   "text": "CES in Las Vegas öffnet bis 9. Januar; Spritpreisdeckel greift; frühester Betankungstest für Artemis III; Europa-Treffen zur Ukraine in Paris und dritte Feuerpause (6./7.1.), um den 7. Januar Gefangenenaustausch 500 gegen 500."
+  },
+  {
+   "when": "Fr 8.1.",
+   "cat": "markt",
+   "text": "US-Arbeitsmarktbericht für Dezember um 14:30 Uhr MEZ."
+  },
+  {
+   "when": "Mo 11.1.",
+   "cat": "agrar",
+   "text": "Global Forum for Food and Agriculture in Berlin bis 15. Januar; ab 15. Januar Grüne Woche, 19. Januar frühester Start von Starliner-1, 20. und 21. Januar Landtechnikmesse Lamma in Birmingham."
+  }
+ ]
+}

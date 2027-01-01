@@ -1,5 +1,11 @@
 [
 {
+"date": "2027-01-01",
+"edition": "Freitagsausgabe · Neujahr · Meldungen der letzten 24 Stunden",
+"wissen": "Auftrieb in Gasen: Warum Luft auf der Venus ein Traggas ist",
+"brief": "Fünf US-Behörden nennen erstmals die Verschlüsselungsverfahren, die nach Entdeckungen von KI-Laboren am stärksten gefährdet sind: DSA, veraltete Diffie-Hellman-Gruppen und paarungsbasierte Kryptografie sollen sofort ersetzt werden, P-256 und Ed25519 schneller als geplant."
+},
+{
 "date": "2026-12-31",
 "edition": "Donnerstagsausgabe · Meldungen der letzten 24 Stunden",
 "wissen": "Entropie: Warum die Zeit nur in eine Richtung läuft",
